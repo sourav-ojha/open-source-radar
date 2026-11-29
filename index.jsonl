@@ -377,3 +377,7 @@
 {"slug": "dbtrail-mysql-postgres-htap", "repo_url": "https://github.com/dbtrail/dbtrail", "name": "DBTrail", "status": "PROTOTYPE", "score": 8.3, "last_reviewed": "2026-11-28", "current_version": "v0.151.0", "aliases": []}
 {"slug": "patent-prior-art-cli", "repo_url": "https://github.com/r14dd/patent", "name": "patent", "status": "PROTOTYPE", "score": 7.8, "last_reviewed": "2026-11-28", "current_version": "v0.14.3", "aliases": []}
 {"slug": "kronotop-foundationdb-document-db", "repo_url": "https://github.com/kronotop/kronotop", "name": "Kronotop", "status": "STUDY", "score": 7.2, "last_reviewed": "2026-11-28", "current_version": "v2026.11-3", "aliases": []}
+{"slug": "clearflask-feedback-roadmap", "repo_url": "https://github.com/clearflask/clearflask", "name": "ClearFlask", "status": "PROTOTYPE", "score": 7.6, "last_reviewed": "2026-11-29", "current_version": "2.7.4", "aliases": []}
+{"slug": "haben-german-selfhosted-bookkeeping", "repo_url": "https://github.com/Speicherstadt/haben", "name": "Haben", "status": "STUDY", "score": 6.9, "last_reviewed": "2026-11-29", "current_version": "v0.15.1", "aliases": []}
+{"slug": "dayotter-multicalendar-scheduler", "repo_url": "https://github.com/Dayotter/dayotter", "name": "DayOtter", "status": "PROTOTYPE", "score": 7.3, "last_reviewed": "2026-11-29", "current_version": "v0.5.0", "aliases": []}
+{"slug": "invio-selfhosted-invoicing", "repo_url": "https://github.com/kittendevv/Invio", "name": "Invio", "status": "USE NOW", "score": 6.8, "last_reviewed": "2026-11-29", "current_version": "v2.6.0", "aliases": []}
