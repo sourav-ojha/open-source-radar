@@ -34,8 +34,9 @@ Could underpin a concrete recurring MSSP service line: cross-provider cert/token
 expiration monitoring and auto-renewal as a billable offering.
 
 ## Agent / Automation Opportunities
-Machine API tokens + an executor job API could let an agent trigger/verify renewal jobs
-programmatically; no MCP server is documented, so this would need a thin wrapper.
+v0.19.0 added a native MCP server plus PagerDuty incident controls, so an agent can now
+query/act on expiring certs, tokens, and licenses directly via MCP instead of needing a
+thin wrapper around the executor job API.
 
 ## Integration
 Docker Compose or Kubernetes/Helm for the control plane; a separate outbound-only agent
@@ -87,3 +88,6 @@ Initial discovery and cataloguing.
 
 ### 2026-10-26
 Meaningful update. v0.18.0 added guided Vault-backed certificate distribution and Active Directory Certificate Services (AD CS) enrollment for Windows/IIS machines, extending CertOps beyond ACME/DNS-01 into enterprise/Windows PKI environments a client might actually run — a genuine scope expansion, not a routine patch. Grew from 43 to 57 stars with 7 contributors (up from a thinner base at first review). Score raised 7.5 → 7.6.
+
+### 2026-11-30
+Meaningful update. v0.19.0 shipped a native MCP server plus PagerDuty incident controls — closing the agent-integration gap this entry previously flagged ("no MCP server is documented, so this would need a thin wrapper"). v0.18.2/v0.19.1 were lifecycle/reliability patches; v0.20.0 added reviewed Linux certificate rollouts alongside the existing Windows/IIS AD CS path, inventory filters, and adaptive renewal scheduling. Grew from 57 to 69 stars since last review. Score raised 7.6 → 7.8 on the strength of the new MCP integration.
