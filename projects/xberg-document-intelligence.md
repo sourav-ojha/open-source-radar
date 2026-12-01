@@ -56,3 +56,14 @@ MIT. Verified against LICENSE file (Kreuzberg, Inc.). No restrictions on commerc
 ## Change History
 ### 2026-09-19
 First discovered and reviewed. Verified via GitHub API and LICENSE file: MIT, current version v1.2.5 (2026-09-18), pypi/npm versions cross-checked. README confirms this is the successor to Kreuzberg (already partially tracked as kreuzberg-html-to-markdown, a narrower sibling repo for just HTML→Markdown).
+
+### 2026-12-01
+Meaningful update (security hardening + deployment improvement): v1.2.5 → v1.5.5.
+v1.4.1 shipped "security hardening for the REST API and MCP server" — remote callers
+could previously choose server filesystem paths, loosen operator limits, or run an LLM
+stage on the server's own environment; all closed. v1.5.0 reworked the experimental
+model inventory into a single pin store. v1.5.4 added precompiled per-platform CLI
+binaries shipped inside npm packages, removing a from-source build step for most
+installs. v1.5.1-v1.5.3 were packaging-failure fixups for the 1.5.0 release train.
+Recommendation stays USE NOW; the security fixes in v1.4.1 are reason enough that
+anyone running an older version via the REST API or MCP server mode should upgrade.

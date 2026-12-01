@@ -56,3 +56,16 @@ every agent — this let 3-9% of destructive commands requiring the embedded-scr
 reader (e.g. `watch 'git reset' --hard`) bypass the guard. Confirmed via GitHub release
 notes. Anyone running dcg should upgrade immediately; recommendation stays USE NOW but
 this is exactly the kind of regression worth flagging loudly given the tool's job.
+
+### 2026-12-01
+Meaningful update (coverage gaps closed): v0.15.2 → v0.17.2. v0.16.0 closed commands
+that previously ran unguarded via IFS-splitting, shell-variable or `git rev-parse`-based
+redirections, and upper-case program names. v0.17.0 closed PowerShell
+`Tee-Object`/`Out-File` truncation, `builtin`-wrapped commands, zsh precommand
+modifiers, and macOS launcher indirection. v0.17.1 hardened the guardrail-proof
+tri-state logic. v0.17.2 added a new opt-in `system.processes` pack for machines shared
+by several agents (denies a kill that would pick its target by pattern rather than
+exact PID). For a tool whose entire value is "catches the destructive command before it
+runs," each of these is a real gap in coverage being closed, not routine maintenance —
+meaningful per this radar's own standard. Recommendation stays USE NOW; upgrade to at
+least v0.17.2.

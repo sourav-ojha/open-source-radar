@@ -53,3 +53,14 @@ PROTOTYPE — worth wiring into a small internal tool or a coding-agent side pro
 ## Change History
 ### 2026-09-22
 Initial discovery and review. Rotation slot 7 (experimental/hidden gems), surfaced via GitHub search for "wasm sandbox agent."
+
+### 2026-12-01
+Meaningful update (major performance improvement + security hardening): v0.2.21 →
+v0.4.9 (latest stable; a v0.5.0-rc series is in prerelease as of this review).
+v0.4.9 added opt-in Wasm `exnref` exception handling and claims a 4x faster VM cycle
+time with 10x higher VM throughput — a substantial perf claim worth validating
+hands-on given it's central to the "cheaper than a sandbox provider" pitch. The
+0.5.0-rc series upgrades the bundled V8 and explicitly "hardens executor security
+boundaries," relevant given this runs untrusted agent-generated code in-process.
+Still pre-1.0 and still PROTOTYPE; the perf and security direction both reinforce
+rather than change the original recommendation.

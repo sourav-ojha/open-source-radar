@@ -46,3 +46,15 @@ PROTOTYPE. The combination of verified OpenID certification, a Rust single-binar
 ## Change History
 ### 2026-10-29
 Initial discovery and review. Slot 2 run (product infrastructure, APIs, backend components). Found via GitHub Search API `topic:rbac created:>2026-07-01`. OpenID Foundation certification claim independently verified against openid.net's certification registry.
+
+### 2026-12-01
+Meaningful update (new functionality): v0.1.24 → v0.2.10. Added durable realm-scoped
+webhooks for user/admin events with Keycloak-shaped versioned payloads, event filters,
+HMAC-SHA256 signatures, and idempotency keys — a new API surface this entry didn't
+have before. Also added Keycloak-compatible password verification and import
+(Argon2id, PBKDF2-HMAC-SHA256/512, directly from Keycloak credential exports), which
+materially strengthens the "lighter Keycloak replacement" case made at initial review
+by making an actual password migration (not just a config-shape migration) possible
+without forcing a user password reset. Client attributes in declarative provisioning
+rounded out the release train. Recommendation stays PROTOTYPE; still young, but the
+Keycloak-migration story is now more concrete than at first review.
