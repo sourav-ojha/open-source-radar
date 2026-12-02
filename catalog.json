@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "projects": [
     {
       "name": "Xberg",
@@ -17492,7 +17492,7 @@
         "developer productivity"
       ],
       "status": "PROTOTYPE",
-      "relevance_score": 8.2,
+      "relevance_score": 8.3,
       "maturity": "emerging",
       "integration_effort": "low",
       "license": "MIT",
@@ -17514,7 +17514,8 @@
         "retroactively audit an existing agent session history for what would have been denied or held",
         "gate an agent's unsandboxed retries behind a human approval that is itself part of the signed record",
         "add the same tamper-evident record to a LangChain/LangGraph/CrewAI/MCP-based internal agent without switching frameworks",
-        "Block an agent mid-session from running a destructive database drop/reset command (new policy TK-A055), on top of Tracekit's existing tamper-evident audit trail"
+        "Block an agent mid-session from running a destructive database drop/reset command (new policy TK-A055), on top of Tracekit's existing tamper-evident audit trail",
+        "FLEET view (experimental) rolls up agent calls, issues, tokens/cost, tool latency and approver-agreement rate over 24h/7d/30d from verified runs — a ready-made ops dashboard instead of building one from raw .tkb files"
       ],
       "product_opportunities": [
         "an auditable-agent-actions feature for an MSSP admin portal: a signed, independently-verifiable record of every action AI tooling took on a client's systems"
@@ -17531,16 +17532,16 @@
         "dev-mode quickstart runs the signer under the agent's own user, which the README says an agent could defeat - production tamper-evidence requires isolating the signer"
       ],
       "first_seen": "2026-11-04",
-      "last_reviewed": "2026-11-18",
-      "last_meaningful_update": "2026-11-18",
-      "current_version": "v1.7.2 (PyPI tracekit-ai)",
-      "latest_release_date": "2026-11-18",
+      "last_reviewed": "2026-12-02",
+      "last_meaningful_update": "2026-12-02",
+      "current_version": "v1.8.1 (PyPI tracekit-ai)",
+      "latest_release_date": "2026-11-28",
       "source_links": [
         "https://github.com/Cygnux-Labs/Tracekit",
         "https://pypi.org/project/tracekit-ai/"
       ],
       "aliases": [],
-      "notes": "407 stars / 59 forks / 3 subscribers / 50 open issues at review. Stars:subscribers ratio (~136:1) flagged for tracking but corroborated by real fork/issue engagement and a detailed published proof section (480 trials: 8/8 tamper attacks caught, 788/788 harmful calls stopped), unlike prior star-inflation cases rejected from this catalog. 2026-11-11 update: v1.5.3->v1.6.0 added hooks for Kilo Code and Qwen Code (Windows/PowerShell) plus experimental Devin CLI/Desktop support; new policy TK-A055 blocks destructive database drop/reset commands and TK-F009/F015 flag PowerShell-profile writes as harness-setting changes; added 'model receipts' verifying weights files written during a call; Go verifier now reaches the same mutation-testing parity as the Python/TypeScript verifiers. Meaningful per §10 (new policy enforcement + new agent integrations). | 2026-11-18: v1.6.0->v1.7.2 added Autotrace recording of model calls made through AWS Bedrock Runtime (boto3) — extends audit coverage to Bedrock-routed calls, directly relevant to an AWS-heavy stack.",
+      "notes": "407 stars / 59 forks / 3 subscribers / 50 open issues at review. Stars:subscribers ratio (~136:1) flagged for tracking but corroborated by real fork/issue engagement and a detailed published proof section (480 trials: 8/8 tamper attacks caught, 788/788 harmful calls stopped), unlike prior star-inflation cases rejected from this catalog. 2026-11-11 update: v1.5.3->v1.6.0 added hooks for Kilo Code and Qwen Code (Windows/PowerShell) plus experimental Devin CLI/Desktop support; new policy TK-A055 blocks destructive database drop/reset commands and TK-F009/F015 flag PowerShell-profile writes as harness-setting changes; added 'model receipts' verifying weights files written during a call; Go verifier now reaches the same mutation-testing parity as the Python/TypeScript verifiers. Meaningful per §10 (new policy enforcement + new agent integrations). | 2026-11-18: v1.6.0->v1.7.2 added Autotrace recording of model calls made through AWS Bedrock Runtime (boto3) — extends audit coverage to Bedrock-routed calls, directly relevant to an AWS-heavy stack. | 2026-12-02: v1.7.2->v1.8.1 added FLEET (experimental agent-activity analytics: calls/issues/tokens/cost/latency by day/week/month), package-runner-aware command decisions (npx/bunx/pnpm/yarn/bun dlx/exec forms are now decided as the command they run, closing a policy-evasion gap), and TK-A021 now holds `aws configure export-credentials` (prints the resolved AWS access key, secret and session token in every format) — directly relevant given an AWS-heavy stack. Meaningful per §10 (new capability + closed credential-leak gap).",
       "acted_on": false
     },
     {
@@ -21035,7 +21036,7 @@
         "safety tooling"
       ],
       "status": "PROTOTYPE",
-      "relevance_score": 7.8,
+      "relevance_score": 7.9,
       "maturity": "emerging",
       "integration_effort": "medium",
       "license": "Apache-2.0",
@@ -21073,16 +21074,16 @@
         "Per-harness enforcement depth is uneven — check the support matrix for harnesses actually in use"
       ],
       "first_seen": "2026-11-18",
-      "last_reviewed": "2026-11-18",
-      "last_meaningful_update": "2026-11-18",
-      "current_version": "v3.59.0",
-      "latest_release_date": "2026-11-04",
+      "last_reviewed": "2026-12-02",
+      "last_meaningful_update": "2026-12-02",
+      "current_version": "v3.61.0",
+      "latest_release_date": "2026-11-23",
       "source_links": [
         "https://github.com/hashgraph-online/hol-guard",
         "https://hol.org"
       ],
       "aliases": [],
-      "notes": "2026-11-18: initial discovery. Overlaps already-catalogued Destructive Command Guard, SkillSpector, and cisco-mcp-scanner on individual surfaces; catalogued on breadth/unification rather than any single novel capability.",
+      "notes": "2026-11-18: initial discovery. Overlaps already-catalogued Destructive Command Guard, SkillSpector, and cisco-mcp-scanner on individual surfaces; catalogued on breadth/unification rather than any single novel capability. | 2026-12-02: v3.59.0->v3.61.0 closed a shell heredoc scanner-evasion family (a greedy `<<-`/quoted-delimiter construction could previously hide a command from text review; scan state now spans lines and a backslash inside single quotes is read literally) plus package-command parsing hardening (`uvx --from`/`--with`, redacting credential-bearing URLs and alternate-index environment variable values) and a Windows-native hook-verdict fix (previously raised KeyError instead of returning a real verdict on non-Unix platforms). Meaningful per §10 (real security-bypass fix, not just internal refactoring).",
       "acted_on": false
     },
     {
@@ -21098,7 +21099,7 @@
         "AI testing"
       ],
       "status": "PROTOTYPE",
-      "relevance_score": 7.9,
+      "relevance_score": 8.0,
       "maturity": "emerging",
       "integration_effort": "low",
       "license": "Apache-2.0",
@@ -21134,16 +21135,16 @@
         "Elevated stars:subscribers ratio (489:1), though NVIDIA org affiliation and 475 forks reduce the usual astroturfing concern"
       ],
       "first_seen": "2026-09-30",
-      "last_reviewed": "2026-11-18",
-      "last_meaningful_update": "2026-11-18",
-      "current_version": "v1.0.1",
-      "latest_release_date": "2026-11-18",
+      "last_reviewed": "2026-12-02",
+      "last_meaningful_update": "2026-12-02",
+      "current_version": "v1.4.0",
+      "latest_release_date": "2026-12-02",
       "source_links": [
         "https://github.com/NVIDIA/SkillEvaluator",
         "https://docs.nvidia.com/skills/skillevaluator/"
       ],
       "aliases": [],
-      "notes": "First seen 2026-09-30 (held to Worth Watching pending a lighter-weight standalone use case), re-checked 2026-11-04 and 2026-11-11 with no change. Promoted to PROTOTYPE on 2026-11-18 following v1.0.1's standalone HarnessCheck.",
+      "notes": "First seen 2026-09-30 (held to Worth Watching pending a lighter-weight standalone use case), re-checked 2026-11-04 and 2026-11-11 with no change. Promoted to PROTOTYPE on 2026-11-18 following v1.0.1's standalone HarnessCheck. | 2026-12-02: v1.0.1->v1.4.0 added native bundle evaluation for skill packages containing only hooks/LSP servers/settings (previously only full skill packages were evaluable), `--trial-retries` to re-run an evaluation when every trial failed only on a network-reachability error, SARIF upload to GitHub Code Scanning from the reusable Tier 1 workflow, and `validate --skillspector-baseline-for` to reuse a reviewed SkillSpector baseline for a bundle scan unit — a direct integration point with the already-catalogued SkillSpector. Meaningful per §10 (new evaluation capability + cross-tool integration).",
       "acted_on": false
     },
     {
@@ -24383,6 +24384,387 @@
       ],
       "aliases": [],
       "notes": "Academic paper backing (ACM, VLDB Journal references) verified by link, not independently re-read in full.",
+      "acted_on": false
+    },
+    {
+      "name": "Agent Toolkit for AWS",
+      "slug": "aws-agent-toolkit-for-aws",
+      "repo_url": "https://github.com/aws/agent-toolkit-for-aws",
+      "website": "https://docs.aws.amazon.com/agent-toolkit/latest/userguide/",
+      "description": "AWS's official, GA MCP server, agent skills and coding-agent plugins for building, deploying and managing applications on AWS. One managed MCP server exposes all 300+ AWS APIs plus sandboxed script execution and live documentation search; plugins bundle that server with curated skills for Claude Code, Codex, Cursor, Devin, Kiro and fx covering core AWS usage, Bedrock/AgentCore agent-building, data/analytics, DevSecOps (AWS DevOps Agent, AWS Security Agent), security-risk remediation (AWS Continuum) and startup architecture guidance.",
+      "category": [
+        "AI & agent infrastructure",
+        "product building blocks",
+        "developer productivity",
+        "cloud/AWS tooling"
+      ],
+      "status": "USE NOW",
+      "relevance_score": 8.9,
+      "maturity": "mature",
+      "integration_effort": "low",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0, no restrictions on the toolkit/skills themselves. The AWS MCP Server is a managed AWS service, not something self-hosted. Some bundled plugins (aws-agents-for-devsecops, aws-continuum) front paid AWS services (AWS DevOps Agent, AWS Security Agent, AWS Continuum) that bill separately from the free, open toolkit.",
+      "deployment": [
+        "CLI (`aws configure agent-toolkit`)",
+        "Claude Code/Codex/Cursor/Devin plugin install",
+        "Kiro/fx MCP config + skills install",
+        "skills install via `npx skills add` for any MCP-compatible agent"
+      ],
+      "interfaces": [
+        "MCP (managed, AWS-hosted)",
+        "CLI",
+        "agent skills",
+        "plugin marketplaces (Claude Code official marketplace, Codex, Cursor, Devin)"
+      ],
+      "use_cases": [
+        "Give Claude Code/Codex direct, documented access to all 300+ AWS APIs plus live AWS docs search via one MCP server, instead of hand-rolling boto3/AWS CLI wrapper scripts for an agent",
+        "aws-core plugin covers CDK/CloudFormation/serverless/containers/storage/observability/billing/SDK usage/deployment — directly overlaps an S3/EC2/ECR/CloudFront/Lambda/SQS/IAM/EB/ALB/EKS stack",
+        "aws-agents plugin for building agents on Bedrock/AgentCore if moving agent workloads onto AWS-native infra rather than a self-hosted LLM gateway",
+        "aws-agents-for-devsecops / aws-continuum plugins for incident investigation, code review, vulnerability scanning and pentest workflows from inside the coding agent — directly relevant to the MSSP/PTaaS secondary context",
+        "IAM condition keys that distinguish agent actions from human actions, so an agent's MCP calls can be scoped read-only even when the underlying IAM role can write — a real guardrail pattern for a security-conscious setup",
+        "CloudTrail audit logging + CloudWatch metrics for every agent-originated AWS call, which a self-built MCP wrapper would not give for free"
+      ],
+      "product_opportunities": [
+        "The IAM-condition-key pattern distinguishing agent actions from human actions is worth copying into any internal AWS-facing agent tooling built for the MSSP admin portal."
+      ],
+      "alternatives": [
+        "awslabs' earlier MCP servers/skills/plugins (predecessor, AWS states it will migrate the best of these over time)",
+        "Hand-rolled boto3/AWS CLI wrapper scripts exposed as a custom MCP server (status quo)",
+        "Generic cloud-agnostic infra MCP servers (narrower AWS API coverage, no IAM agent/human action distinction)"
+      ],
+      "why_it_matters": "Official, AWS-maintained MCP server with full API coverage, real IAM-level agent/human action separation, and CloudTrail/CloudWatch visibility — replaces a bespoke AWS MCP wrapper that would otherwise need building and keeping patched against new AWS API surface.",
+      "why_not_build_it_myself": "Full coverage of 300+ AWS APIs through one authenticated MCP endpoint, plus IAM condition keys for agent-specific policies and CloudTrail audit logging for every request, is a nontrivial amount of plumbing AWS already maintains and keeps current.",
+      "risks": [
+        "Vendor-specific to AWS — no portability to GCP or other clouds",
+        "Some bundled plugins (DevSecOps, Continuum) front paid AWS services, so 'free toolkit' does not mean every workflow inside it is free",
+        "No tagged GitHub release; plugin versions track each agent's marketplace independently, so pinning an exact toolkit version for reproducibility is unclear"
+      ],
+      "first_seen": "2026-12-02",
+      "last_reviewed": "2026-12-02",
+      "last_meaningful_update": "2026-12-02",
+      "current_version": "Unclear based on available documentation — no tagged GitHub release; plugins are versioned independently through each agent's marketplace (Claude Code official marketplace, Codex, Cursor). README badge reports GA status.",
+      "latest_release_date": "Unclear based on available documentation",
+      "source_links": [
+        "https://github.com/aws/agent-toolkit-for-aws",
+        "https://docs.aws.amazon.com/agent-toolkit/latest/userguide/",
+        "https://docs.aws.amazon.com/agent-toolkit/latest/userguide/understanding-mcp-server-tools.html"
+      ],
+      "aliases": [],
+      "notes": "Successor to the awslabs MCP servers/skills/plugins released in 2025 (github.com/awslabs); AWS states AWS Labs tooling keeps working but migrates over time. Created 2026-04-23; 3,742 stars/510 forks/30 subscribers/123 open issues at review — healthy, proportionate engagement for an official AWS repo, not inflated.",
+      "acted_on": false
+    },
+    {
+      "name": "Ratel",
+      "slug": "ratel-ai-agent-observability",
+      "repo_url": "https://github.com/ratel-ai/ratel",
+      "website": "https://www.ratel.sh/",
+      "description": "Self-hosted platform for AI agents: your agent sends OTLP traces plus its tool/skill catalog, and Ratel's console shows what the agent gets wrong, what people ask it for, and which catalog/description changes would make it find and finish more tasks. Runs as one app + one Postgres database (durable job queue inside Postgres, no separate worker/scheduler), with an MCP server for querying it and TypeScript/Python SDKs.",
+      "category": [
+        "AI & agent infrastructure",
+        "LLM observability",
+        "agent evaluation",
+        "developer productivity"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 8.1,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "Apache-2.0 (ratel-ai-core engine, now in ratel-ai/ratel-sdk) + MIT (platform application, SDKs, telemetry, examples)",
+      "commercial_use_notes": "Both Apache-2.0 and MIT are permissive and commercial-friendly; the Apache-2.0 engine gives an explicit patent grant, useful if embedding it. An `ee/` directory manifests Enterprise modules (open-core signal) — check scope before relying on anything under it.",
+      "deployment": [
+        "Docker Compose (one-command installer or manual)",
+        "self-hosted VM via deploy.sh + OpenTofu/Terraform (AWS/GCP/Azure/DigitalOcean/Hetzner)",
+        "one-click cloud templates (AWS CloudFormation, Azure, GCP Cloud Shell)",
+        "single Docker image + external Postgres"
+      ],
+      "interfaces": [
+        "REST/OTLP ingest API",
+        "MCP server (/api/mcp)",
+        "TypeScript SDK",
+        "Python SDK",
+        "web console"
+      ],
+      "use_cases": [
+        "Point an agent's OTLP traces + tool/skill catalog at Ratel to see what it gets wrong (failed tool calls, self-corrections, retries) without building a traces dashboard from scratch",
+        "Catalog page's 'Test a search' ranks a prompt against the live tool/skill catalog — useful for debugging why an agent picks the wrong tool, directly relevant when building MCP tools for a product",
+        "Self-hosted on a single Postgres database with no separate worker infra — fits a solo-dev/small-team operational budget better than a full OTel+Tempo+Grafana stack",
+        "MCP integration lets an agent itself query Ratel ('why did I fail this task') as part of a self-correcting agent loop",
+        "Backing store is plain Postgres, so backup/restore is just pg_dump — consistent with existing Postgres experience"
+      ],
+      "product_opportunities": [
+        "The intent-clustering + catalog-search-quality measurement approach is a reusable pattern for improving any internal tool/skill catalog built for an MSSP agent product."
+      ],
+      "alternatives": [
+        "Langfuse/LangSmith/Helicone (mainstream LLM observability, assumed known, more generic LLM-call tracing than agent-specific tool/catalog health)",
+        "AgentSight (already catalogued, eBPF-based, no-SDK agent process observability — complementary: AgentSight watches the process, Ratel watches the traces the agent/SDK sends it)"
+      ],
+      "why_it_matters": "Gives a ready-made 'what does my agent get wrong' dashboard — tool-catalog search quality, self-correction detection, intent clustering — for any MCP-tool-based product, instead of writing ad hoc trace analysis.",
+      "why_not_build_it_myself": "A durable Postgres-backed job queue, OTLP ingestion, tool-catalog ranking/testing UI and an MCP server for querying it all is a multi-week build; here it is `docker compose up` away.",
+      "risks": [
+        "Created Nov 2025, about a year old — young for a 'before you ship' QA gate",
+        "Experimental features (Tasks, Ship, session replay, improvement-loop MCP tools) are explicitly off by default and not yet proven",
+        "`ee/` Enterprise-modules directory signals an open-core trajectory to watch",
+        "Console has no login by default — must sit behind an authenticated proxy before exposing it"
+      ],
+      "first_seen": "2026-12-02",
+      "last_reviewed": "2026-12-02",
+      "last_meaningful_update": "2026-12-02",
+      "current_version": "v0.11.0",
+      "latest_release_date": "2026-12-02",
+      "source_links": [
+        "https://github.com/ratel-ai/ratel",
+        "https://www.ratel.sh/docs",
+        "https://github.com/ratel-ai/ratel-sdk"
+      ],
+      "aliases": [],
+      "notes": "582 stars/36 forks/2 subscribers/34 open issues at review — modest subscriber count for the star count, but an active Discord, real docs, and a distinct Apache/MIT split with a published ADR explaining the licensing rationale argue against inflation.",
+      "acted_on": false
+    },
+    {
+      "name": "Gas City",
+      "slug": "gascity-coding-agent-software-factory",
+      "repo_url": "https://github.com/gastownhall/gascity",
+      "website": "https://gascity.com",
+      "description": "Open-source platform for running teams of coding agents (Claude Code, Codex, Gemini and others) on a repository: work is broken into tasks via 'formulas' (declarative graphs of fan-out/gate/review steps), agents run on them in parallel, each step is gated on review, and everything is tracked in a web dashboard. Built on the already-catalogued Beads (Dolt-backed agent task graph) from the same org.",
+      "category": [
+        "AI & agent infrastructure",
+        "coding agents",
+        "agent orchestration",
+        "developer productivity"
+      ],
+      "status": "STUDY",
+      "relevance_score": 7.8,
+      "maturity": "emerging",
+      "integration_effort": "high",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, no restrictions. Depends on Dolt (Apache-2.0) via the already-catalogued Beads for its task-graph storage.",
+      "deployment": [
+        "Homebrew (macOS/Linux)",
+        "self-hosted background supervisor service",
+        "local web dashboard (http://127.0.0.1:8372)"
+      ],
+      "interfaces": [
+        "CLI (`gc`)",
+        "web dashboard",
+        "Dolt-backed task graph (via Beads)"
+      ],
+      "use_cases": [
+        "A model for running several coding-agent sessions (Claude Code/Codex/Gemini) against the same codebase in parallel with built-in review gating, if ever needing to scale past solo-agent use",
+        "The 'formula' abstraction (declarative graphs of fan-out/gate/review steps) is a reusable orchestration pattern worth studying even without adopting the tool wholesale",
+        "Built directly on the already-catalogued Beads task graph — concrete evidence of what a production consumer of that tracker looks like"
+      ],
+      "product_opportunities": [
+        "The formula-graph + review-gate pattern could inform an internal multi-agent pipeline for the MSSP portal's own automation, if that ever needs more than one agent working at once."
+      ],
+      "alternatives": [
+        "Hivemill (volekerb/hivemill, held to Worth Watching this run — narrower, Claude-Code-only, thinner external traction)",
+        "Running multiple coding-agent CLI sessions by hand in separate tmux panes (status quo)"
+      ],
+      "why_it_matters": "Demonstrates a concrete, working 'software factory' architecture (task graph + parallel agents + mandatory review/judge gates + dashboard) built by the same team behind the already-catalogued Beads, rather than a one-off side project.",
+      "why_not_build_it_myself": "A supervisor daemon, Dolt-backed task graph, parallel-agent dispatch, dependency-gated review steps and a web dashboard is a substantial build; here the architecture is already proven and documented.",
+      "risks": [
+        "Heavier infra footprint than a solo developer typically needs day-to-day (Homebrew + Dolt + tmux + a background supervisor) — high integration effort for the likely payoff on a one-person workflow",
+        "Created Feb 2026, under a year old; 1,962 open issues against 1,611 stars is a high ratio worth re-checking before adopting rather than just studying",
+        "Depends on the still-PROTOTYPE-status Beads project for its core data model"
+      ],
+      "first_seen": "2026-12-02",
+      "last_reviewed": "2026-12-02",
+      "last_meaningful_update": "2026-12-02",
+      "current_version": "v1.5.1",
+      "latest_release_date": "2026-10-24",
+      "source_links": [
+        "https://github.com/gastownhall/gascity",
+        "https://docs.gascity.com",
+        "https://github.com/gastownhall/beads"
+      ],
+      "aliases": [],
+      "notes": "Same org (gastownhall / Gas City, Inc.) as the already-catalogued Beads task tracker; Gas City is the orchestrator layer built on top of it, not a duplicate.",
+      "acted_on": false
+    },
+    {
+      "name": "SkillTotal",
+      "slug": "skilltotal-component-security-scanner",
+      "repo_url": "https://github.com/pezhik/skilltotal",
+      "website": "https://www.skilltotal.ai",
+      "description": "Static security scanner for npm/PyPI packages, MCP servers, agent skills/plugins, VS Code extensions and git repositories. Runs locally, never executes the scanned code, makes no LLM call, and every finding cites a file and line. Detects shell execution, filesystem/sensitive-path access, network egress, install-time execution, dynamic code execution, obfuscation, MCP-specific risks, prompt-injection phrasing, and post-exploitation indicators.",
+      "category": [
+        "security tooling",
+        "AI & agent infrastructure",
+        "developer productivity",
+        "CI/CD"
+      ],
+      "status": "USE NOW",
+      "relevance_score": 7.9,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0, no restrictions.",
+      "deployment": [
+        "pipx/pip install (local CLI)",
+        "Claude Code plugin",
+        "GitHub Action",
+        "MCP server + agent hooks for non-Claude agents",
+        "hosted try-it-online at skilltotal.ai (optional, not required)"
+      ],
+      "interfaces": [
+        "CLI",
+        "GitHub Action",
+        "MCP server",
+        "Claude Code plugin",
+        "agent hooks"
+      ],
+      "use_cases": [
+        "Scan an npm/PyPI package, MCP server, agent skill, VS Code extension, or git repo for shell-exec/filesystem/network/obfuscation/prompt-injection/post-exploitation patterns before an agent installs it",
+        "Gate CI on new findings in a dependency bump (`skilltotal diff --fail-on-new`) on any Node/Python service repo",
+        "Claude Code plugin intercepts installs inside an agent session and blocks/warns before `npm install` or similar runs",
+        "Fleet-wide check of every MCP server/plugin/skill/editor extension already installed on a machine, exportable as an AI-BOM/SIEM feed — relevant to the MSSP side for auditing client or internal dev machines",
+        "Zero runtime dependencies and no LLM call — can run inside an airgapped or security-sensitive CI pipeline with no outbound network requirement for the scan itself"
+      ],
+      "product_opportunities": [
+        "The AI-BOM export + fleet-scan mode is a feature pattern worth studying for the MSSP admin-portal SaaS — a 'what AI components are installed across our managed endpoints' report is a plausible paid feature."
+      ],
+      "alternatives": [
+        "patient-zero (already catalogued) — narrower, IoC-database-driven detection of known npm/PyPI supply-chain attacks rather than general static pattern analysis",
+        "Cisco MCP Scanner (already catalogued) — heavier, multi-engine (YARA + LLM behavioral + VirusTotal + sandboxed execution), needs more setup and API keys; SkillTotal is the lighter, zero-dependency, no-LLM alternative for a quick local/CI gate"
+      ],
+      "why_it_matters": "A zero-dependency, no-LLM, local static scanner covering npm, PyPI, MCP servers, agent skills and VS Code extensions in one tool closes a real gap before adopting any of the many MCP servers and agent skills this radar surfaces weekly.",
+      "why_not_build_it_myself": "Maintaining an up-to-date set of static detection rules (obfuscation, install-time execution, MCP tool-poisoning patterns, prompt-injection phrasing) across five component types is ongoing work better left to a dedicated maintained tool.",
+      "risks": [
+        "Young project (created June 2026), 16 stars/1 subscriber — low external validation so far despite an OpenSSF Scorecard badge and real CI",
+        "Static analysis only — will miss anything that only manifests at runtime or behind dynamic code generation it cannot statically resolve",
+        "The Claude Code plugin ecosystem for this is new; verify hook ordering against any other security plugin (e.g. SkillSpector) already in use"
+      ],
+      "first_seen": "2026-12-02",
+      "last_reviewed": "2026-12-02",
+      "last_meaningful_update": "2026-12-02",
+      "current_version": "v1.22.0",
+      "latest_release_date": "2026-12-02",
+      "source_links": [
+        "https://github.com/pezhik/skilltotal",
+        "https://pypi.org/project/skilltotal/",
+        "https://www.skilltotal.ai"
+      ],
+      "aliases": [],
+      "notes": "Complements the already-catalogued SkillSpector (NVIDIA, skill-specific, part of NVIDIA's Verified Skills signing pipeline) and MCP Scanner (Cisco, heavier multi-engine) — SkillTotal's niche is the fast, dependency-free, pre-install local gate across a broader set of component types (npm/PyPI/MCP/skills/VS Code extensions/archives) rather than skill-specific or sandboxed-execution depth.",
+      "acted_on": false
+    },
+    {
+      "name": "webclaw",
+      "slug": "webclaw-web-extraction",
+      "repo_url": "https://github.com/0xMassi/webclaw",
+      "website": "https://webclaw.io",
+      "description": "Turns a URL into clean markdown/JSON/LLM-ready content: handles blocked pages, login walls, empty app shells and boilerplate-heavy HTML that a naive scrape returns raw. Ships as a Rust CLI, MCP server, REST API, SDKs and a self-hostable OSS server; webclaw.io is the maintainers' hosted version of the same engine.",
+      "category": [
+        "data/search/documents/RAG",
+        "product building blocks",
+        "developer productivity"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.6,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "AGPL-3.0",
+      "commercial_use_notes": "AGPL-3.0 — flagged loudly. Self-hosting the OSS server inside an internal tool is fine; offering it (modified or not) as a network-accessible service to third parties requires releasing source under AGPL. The hosted webclaw.io SaaS is presumably how the maintainers monetize around this; embedding the OSS core directly into a commercial product/SaaS needs a closer read of their terms before shipping.",
+      "deployment": [
+        "CLI binary (Homebrew/prebuilt binaries for macOS/Linux/Windows)",
+        "MCP server (`npx create-webclaw`)",
+        "self-hosted server (OSS)",
+        "hosted API (webclaw.io, not self-hosted)"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP server",
+        "REST API",
+        "SDKs"
+      ],
+      "use_cases": [
+        "Clean markdown/JSON extraction from a URL for RAG ingestion or feeding page content to an LLM, instead of hand-rolling a readability/boilerplate-stripping pass over raw HTML",
+        "Wire directly into Claude Code/Cursor/Codex via its MCP server for 'fetch and summarize this page' tasks",
+        "Mermaid diagram preservation/recovery from docs sites — relevant when scraping technical documentation into an internal knowledge base",
+        "Self-host the OSS server for a document-ingestion pipeline where sending URLs to a third-party hosted API is not acceptable"
+      ],
+      "product_opportunities": [
+        "A self-hosted URL-to-clean-markdown step is a natural building block for any internal docs/knowledge-base or RAG feature — avoids writing and maintaining boilerplate-stripping heuristics."
+      ],
+      "alternatives": [
+        "get-md (today's Small but High-Leverage Utility, catalogued below) — narrower (HTML/PDF/DOCX file conversion, no live URL fetching/crawling, no hosted API), MIT-licensed and lighter; webclaw is the heavier, AGPL, crawl-capable option when live web fetching matters",
+        "Firecrawl-style hosted scraping APIs (assumed known, usually not self-hostable at this quality for free)"
+      ],
+      "why_it_matters": "Removes a recurring 'strip this webpage down to clean text for an LLM' task that otherwise means maintaining Readability/Cheerio-style heuristics by hand, with a CLI/MCP/REST surface that drops straight into an existing coding-agent or RAG pipeline.",
+      "why_not_build_it_myself": "Handling login walls, empty app shells, ad/nav stripping and clean markdown conversion robustly across arbitrary sites is a long tail of edge cases a dedicated Rust extraction engine has already absorbed.",
+      "risks": [
+        "AGPL-3.0 — see commercial_use_notes before embedding in anything client-facing or hosted",
+        "Created March 2026, under a year old",
+        "A hosted commercial SaaS alongside the OSS repo plus a Trendshift badge is a pattern worth basic scrutiny, though 2,468 stars/245 forks/13 subscribers is a proportionate, non-inflated ratio"
+      ],
+      "first_seen": "2026-12-02",
+      "last_reviewed": "2026-12-02",
+      "last_meaningful_update": "2026-12-02",
+      "current_version": "v0.7.6",
+      "latest_release_date": "2026-12-02",
+      "source_links": [
+        "https://github.com/0xMassi/webclaw",
+        "https://webclaw.io",
+        "https://webclaw.io/docs"
+      ],
+      "aliases": [],
+      "notes": "",
+      "acted_on": false
+    },
+    {
+      "name": "get-md",
+      "slug": "get-md-llm-markdown-converter",
+      "repo_url": "https://github.com/Nano-Collective/get-md",
+      "website": "https://nanocollective.org",
+      "description": "Fast (<100ms), lightweight HTML/PDF/DOCX/Markdown-to-Markdown converter optimized for LLM consumption, as a TypeScript library or CLI. Handles Mermaid diagrams four ways (preserve, recover from rendered SVG, best-effort reconstruct from a PDF via a vision model, or validate) — a case most HTML-to-Markdown converters drop entirely.",
+      "category": [
+        "small high-leverage utilities",
+        "document processing",
+        "data/search/documents/RAG"
+      ],
+      "status": "USE NOW",
+      "relevance_score": 7.3,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "MIT per the LICENSE file, no restrictions. Note: GitHub's API license field reports NOASSERTION — confirmed MIT by reading LICENSE directly, consistent with the standing rule to never trust the API's license guess alone.",
+      "deployment": [
+        "npm library (`@nanocollective/get-md`)",
+        "CLI (`npx`)"
+      ],
+      "interfaces": [
+        "TypeScript/JS library",
+        "CLI"
+      ],
+      "use_cases": [
+        "Convert HTML, PDF, DOCX or Markdown into clean Markdown for LLM consumption in under 100ms, as a library call inside a Node service or a one-off CLI invocation",
+        "Mermaid diagram handling (preserve/recover/reconstruct/validate) when converting documentation sites or PDFs that contain diagrams",
+        "Drop into an existing Node/Express ingestion pipeline for a RAG or document-processing feature without adding a Python dependency"
+      ],
+      "product_opportunities": [
+        "Useful as the document-normalization step in any internal knowledge-base or document-ingestion feature."
+      ],
+      "alternatives": [
+        "webclaw (catalogued above) — adds live URL fetching/crawling and a hosted API but is AGPL and Rust-based; get-md is the lighter, MIT, pure-TS converter for files already in hand",
+        "Pandoc (assumed known, heavier, not LLM-output-optimized by default)"
+      ],
+      "why_it_matters": "A single small, fast, MIT-licensed TypeScript dependency replaces a recurring 'strip this PDF/DOCX/HTML down to clean Markdown for an LLM prompt' chore, with Mermaid-diagram handling most converters skip entirely.",
+      "why_not_build_it_myself": "Correct PDF/DOCX parsing plus Mermaid diagram recovery from rendered SVG is enough edge-case work that reusing a maintained library beats a one-off script.",
+      "risks": [
+        "Small team/community project (Nano Collective), 97 stars/1 subscriber — modest external validation",
+        "AI-powered conversion mode needs a local LLM model, adding complexity if used beyond the default fast path"
+      ],
+      "first_seen": "2026-12-02",
+      "last_reviewed": "2026-12-02",
+      "last_meaningful_update": "2026-12-02",
+      "current_version": "1.7.0 (npm); v1.7.0 tag published 2026-07-26, main branch has moved since",
+      "latest_release_date": "2026-07-26",
+      "source_links": [
+        "https://github.com/Nano-Collective/get-md",
+        "https://www.npmjs.com/package/@nanocollective/get-md"
+      ],
+      "aliases": [],
+      "notes": "",
       "acted_on": false
     }
   ]

@@ -119,3 +119,16 @@ prices (improving cost-accounting accuracy without an extra API round-trip), and
 the viewer reports when a blocked or unanswered tool call ran anyway rather than silently
 showing it as handled. Score unchanged (8.2) pending a closer look at the Bedrock
 integration specifically; recommendation unchanged (PROTOTYPE).
+
+### 2026-12-02
+Meaningful update: v1.7.2 -> v1.8.1. Added FLEET (experimental), a `tracekit view` tab
+rolling up agent calls, issues by rule, agents, tokens and cost, tool latency, and
+AI-approver/human agreement rate over the last 24h/7d/30d from verified runs — a ready-made
+ops dashboard instead of building one from raw `.tkb` files. Policy now reads more of what
+a call does: a command run through a package runner or manager (`npx`, `bunx`, `pnpm dlx`,
+`uvx`, etc.) is decided as the command it actually runs rather than the wrapper, closing a
+policy-evasion gap, and an MCP tool's delete can now be chosen by an argument rather than
+only its name. `TK-A021` now holds `aws configure export-credentials` (which prints the
+resolved AWS access key, secret and session token in every format) — directly relevant
+given an AWS-heavy stack. `tracekit audit` also now reads Codex Code Mode's nested tool
+calls. Score raised 8.2 -> 8.3; recommendation unchanged (PROTOTYPE).

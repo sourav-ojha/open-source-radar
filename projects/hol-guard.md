@@ -45,3 +45,15 @@ PROTOTYPE — worth testing alongside (not necessarily instead of) the already-c
 ## Change History
 ### 2026-11-18
 Initial discovery and review. v3.59.0 at review time.
+
+### 2026-12-02
+Meaningful update: v3.59.0 -> v3.61.0. Closed a shell heredoc scanner-evasion family — a
+greedy `<<-` operator previously let a quoted delimiter hide a command from the text
+review that decides it; the scan state now spans lines (so a quote opened earlier is no
+longer forgotten) and a backslash inside single quotes is read literally instead of
+consuming the closing quote. This is a real security-bypass fix, not just internal
+refactoring. Also hardened package-command parsing (`uvx --from`/`--with`, redacting
+credential-bearing URLs and alternate-index environment-variable values) and fixed a
+Windows-native hook-verdict bug that previously raised `KeyError` and replaced the real
+verdict with a generic exception on non-Unix platforms. Score raised 7.8 -> 7.9;
+recommendation unchanged (PROTOTYPE).

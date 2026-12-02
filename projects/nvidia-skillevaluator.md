@@ -45,3 +45,14 @@ PROTOTYPE — the standalone HarnessCheck subset clears the bar that kept this o
 ## Change History
 ### 2026-11-18
 Promoted from Worth Watching (held 2026-09-30, re-checked 2026-11-04 and 2026-11-11 with no change) to PROTOTYPE following v1.0.1, which added standalone HarnessCheck — resolving the original "needs NVIDIA's full pipeline" objection.
+
+### 2026-12-02
+Meaningful update: v1.0.1 -> v1.4.0. Native bundle evaluation now accepts skill packages
+containing only hooks, LSP servers, or supported settings (previously only full skill
+packages with runnable code were evaluable), naming unsupported components and refusing or
+falling back per-agent rather than failing outright. Added `--trial-retries 0..5` to
+re-run an evaluation when every trial of every arm failed only because an agent's setup
+could not reach the network, and SARIF upload to GitHub Code Scanning from the reusable
+Tier 1 workflow. `validate --skillspector-baseline-for` lets a bundle scan unit reuse a
+reviewed SkillSpector baseline — a direct integration point with the already-catalogued
+SkillSpector. Score raised 7.9 -> 8.0; recommendation unchanged (PROTOTYPE).
