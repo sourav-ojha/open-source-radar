@@ -76,3 +76,20 @@ Recommendation unchanged (PROTOTYPE), score unchanged (8.0) pending hands-on tes
 
 ### 2026-11-10
 Meaningful update. v1.16.0 → v1.18.0. v1.17.0 added a genuinely new capability beyond schema-filtering: the schema exposed as a property graph (`schemagate graph`, `Catalog.graph(principal)`) — tables, views, columns, and concepts joined by foreign keys, scoped so nothing a caller may not see becomes a node or edge — plus query-log-mined join inference (reads `pg_stat_statements`/`performance_schema`/etc. to infer foreign keys from repeated joins) and an Oracle 23ai+ `CREATE PROPERTY GRAPH` generator (schemagate never runs it, only writes it for review). v1.18.0 reworked the rank-fusion algorithm (a column-level lexical channel, confidence-scaled lexical voting, a corrected fusion constant) and independently improved LiveSQLBench-Large recall@10 from 48.2→64.9 (hashed embedder) and 51.9→73.9 (all-MiniLM-L6-v2) — a substantial, benchmarked accuracy jump, not a cosmetic release. Also added a `schemagate certify --golden` self-test command that auto-generates a per-table/foreign-key/view golden question set. Score raised 8.0 → 8.2.
+
+### 2026-12-04
+Meaningful update. v1.18.0 → v1.23.0. Added saved-connection reuse: the registry install flow
+now asks for database type/host/port/user/password/database from a pick list and builds the
+URL safely through SQLAlchemy's `URL.create` (so passwords containing `@`/`/`/`:`/`#` work);
+separately, `SCHEMAGATE_DB_CONNECTION` reuses a connection already saved in VS Code (SQL
+Server/PostgreSQL/SQLTools extensions) or Oracle SQL Developer/SQLcl, reading host/port/user
+from the tool's own shared store, with the password stored once in the system keychain via
+`keyring` (a new dependency) rather than retyped. Two new MCP tools, `list_connections` and
+`connect_database`, let the model list and switch between saved connections in chat without
+reinstalling, never exposing passwords. Also fixed two real bugs: bare `postgres://`/
+`mysql://`/`mariadb://`/`sqlserver://` URLs failing with every driver installed (no
+SQLAlchemy dialect for some of these schemes), and a Windows-only deadline bug where a
+short value-sampling budget could run past its limit because `time.monotonic()` advances only
+every ~15.6ms on Windows (now `time.perf_counter()`). This lowers the integration-friction
+score for teams already using VS Code/SQL Developer saved connections, without changing the
+core schema-filtering value proposition. Score raised 8.2 → 8.3.

@@ -6346,7 +6346,7 @@
         "security"
       ],
       "status": "PROTOTYPE",
-      "relevance_score": 8.2,
+      "relevance_score": 8.3,
       "maturity": "emerging",
       "integration_effort": "low",
       "license": "Apache-2.0",
@@ -6386,17 +6386,17 @@
         "Narrow scope by design: this controls what enters the prompt, not a replacement for database-level RLS/grants, which should stay in place as defense in depth"
       ],
       "first_seen": "2026-10-10",
-      "last_reviewed": "2026-11-10",
-      "last_meaningful_update": "2026-11-10",
-      "current_version": "v1.18.0",
-      "latest_release_date": "2026-11-09",
+      "last_reviewed": "2026-12-04",
+      "last_meaningful_update": "2026-12-04",
+      "current_version": "v1.23.0",
+      "latest_release_date": "2026-12-04",
       "source_links": [
         "https://github.com/ashishsinha1602/schemagate",
         "https://pypi.org/project/schemagate/",
         "https://ashishsinha1602.github.io/schemagate/"
       ],
       "aliases": [],
-      "notes": "GitHub API verified: Apache-2.0, 8 stars, created 2026-09-06, pushed 2026-10-10 (five releases v0.1.58->v1.3.0 in under three weeks). PyPI confirms 1.3.0 matching the GitHub tag. Solo-maintained (248 of 252 commits from the author). 2026-10-24 update: v1.3.0 -> v1.10.0 (8 releases in 10 days), stars grew to 105. Now publishes BIRD Mini-Dev EX benchmark scores (SQLite 81.0 / PostgreSQL 72.6 / MySQL 72.4) and a UniQL Oracle score (64.5% first try) as badges, ships an in-browser demo, and adds a \"Coming from Vanna\" comparison doc. The MCP Registry listing was already in place at first review, not new. Meaningful update: published, reproducible benchmark numbers are new verifiable evidence of quality, not just patch churn. 2026-10-28: v1.10.0 -> v1.14.0 added a LlamaIndex retriever integration (alongside the existing LangChain one), a new deep_answer MCP tool that lets the model inspect sample rows before answering (opt-in via SCHEMAGATE_MCP_DEEP=1), reranker summary-width tuning for wide/terse-column tables, and a bounded-timeout fix for hung catalogue re-reads under SCHEMAGATE_CATALOG_MAX_AGE — meaningful: new RAG-framework integration plus a new agent-facing capability. 2026-11-07: v1.14.0 -> v1.16.0. Three security advisories fixed (GHSA-r77g-5v43-wh54 hidden-query-in-string on PostgreSQL, GHSA-xp79-wpv4-qj59 restricted-table leak via FK expansion, GHSA-5fcm-hgr8-... unauthorized web page driving a local Studio session), confirmed #1 on the live BIRD Mini-Dev leaderboard across all three dialects, and added a Pydantic AI capability (SchemagateCapability/select_schema tool). Meaningful given this is an access-control tool and the fixes are real security advisories, not patch churn. | 2026-11-10: v1.16.0->v1.18.0 added schema-as-a-property-graph export (`schemagate graph`, permission-scoped JSON/GraphML), query-log-mined join inference, and an Oracle 23ai+ CREATE PROPERTY GRAPH generator (v1.17.0) — a genuinely new capability beyond schema-filtering — plus a reworked rank-fusion algorithm in v1.18.0 that lifted LiveSQLBench-Large recall@10 from 48.2->64.9 (hashed embedder) and 51.9->73.9 (all-MiniLM-L6-v2), independently benchmarked. Score raised 8.0->8.2.",
+      "notes": "GitHub API verified: Apache-2.0, 8 stars, created 2026-09-06, pushed 2026-10-10 (five releases v0.1.58->v1.3.0 in under three weeks). PyPI confirms 1.3.0 matching the GitHub tag. Solo-maintained (248 of 252 commits from the author). 2026-10-24 update: v1.3.0 -> v1.10.0 (8 releases in 10 days), stars grew to 105. Now publishes BIRD Mini-Dev EX benchmark scores (SQLite 81.0 / PostgreSQL 72.6 / MySQL 72.4) and a UniQL Oracle score (64.5% first try) as badges, ships an in-browser demo, and adds a \"Coming from Vanna\" comparison doc. The MCP Registry listing was already in place at first review, not new. Meaningful update: published, reproducible benchmark numbers are new verifiable evidence of quality, not just patch churn. 2026-10-28: v1.10.0 -> v1.14.0 added a LlamaIndex retriever integration (alongside the existing LangChain one), a new deep_answer MCP tool that lets the model inspect sample rows before answering (opt-in via SCHEMAGATE_MCP_DEEP=1), reranker summary-width tuning for wide/terse-column tables, and a bounded-timeout fix for hung catalogue re-reads under SCHEMAGATE_CATALOG_MAX_AGE — meaningful: new RAG-framework integration plus a new agent-facing capability. 2026-11-07: v1.14.0 -> v1.16.0. Three security advisories fixed (GHSA-r77g-5v43-wh54 hidden-query-in-string on PostgreSQL, GHSA-xp79-wpv4-qj59 restricted-table leak via FK expansion, GHSA-5fcm-hgr8-... unauthorized web page driving a local Studio session), confirmed #1 on the live BIRD Mini-Dev leaderboard across all three dialects, and added a Pydantic AI capability (SchemagateCapability/select_schema tool). Meaningful given this is an access-control tool and the fixes are real security advisories, not patch churn. | 2026-11-10: v1.16.0->v1.18.0 added schema-as-a-property-graph export (`schemagate graph`, permission-scoped JSON/GraphML), query-log-mined join inference, and an Oracle 23ai+ CREATE PROPERTY GRAPH generator (v1.17.0) — a genuinely new capability beyond schema-filtering — plus a reworked rank-fusion algorithm in v1.18.0 that lifted LiveSQLBench-Large recall@10 from 48.2->64.9 (hashed embedder) and 51.9->73.9 (all-MiniLM-L6-v2), independently benchmarked. Score raised 8.0->8.2. [2026-12-04] v1.18.0 -> v1.23.0: added saved-connection reuse for VS Code/SQLTools/SQL Server extensions and Oracle SQL Developer/SQLcl (via dbtools.properties), with keyring-based system credential storage; two new MCP tools (list_connections, connect_database) let the model switch saved connections in chat; a pick-list install flow building connection URLs through SQLAlchemy's URL.create (handles special characters in passwords safely); plus real bug fixes (bare postgres:///mysql://mariadb://sqlserver:// URL schemes failing with every driver installed; a Windows timer deadline bug from using time.monotonic() instead of time.perf_counter()). Score 8.2 -> 8.3.",
       "acted_on": false
     },
     {
@@ -24765,6 +24765,331 @@
       ],
       "aliases": [],
       "notes": "",
+      "acted_on": false
+    },
+    {
+      "name": "DataCat",
+      "slug": "datacat-self-hosted-observability",
+      "repo_url": "https://github.com/replit/datacat",
+      "website": "",
+      "description": "Self-hosted observability in one Node.js/TypeScript app: metrics, logs, distributed traces, dashboards, infrastructure maps and alerts. Stores data in PostgreSQL or ClickHouse, accepts OpenTelemetry (OTLP) traffic natively, and also accepts the Datadog Agent's own intake protocol, so an existing Datadog Agent install can point at it directly.",
+      "category": [
+        "infrastructure, observability, deployment",
+        "self-hosted SaaS alternatives",
+        "product building blocks"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 8.3,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0, confirmed via LICENSE file. No restrictions on commercial or SaaS use. README explicitly disclaims Datadog affiliation — 'Datadog' is referenced only to describe protocol compatibility, not endorsement.",
+      "deployment": [
+        "docker / docker compose",
+        "self-hosted",
+        "from source (Node.js 22+, pnpm)"
+      ],
+      "interfaces": [
+        "Web UI",
+        "REST API",
+        "OTLP/HTTP (OpenTelemetry)",
+        "Datadog Agent-compatible intake",
+        "Node.js/Python instrumentation libraries"
+      ],
+      "use_cases": [
+        "Replace a Grafana+Prometheus+Loki+Tempo stack (or a paid Datadog/New Relic bill) with one self-hosted app covering metrics, logs, traces, dashboards and alerts",
+        "Point existing OpenTelemetry instrumentation at DataCat with no code changes, since it accepts OTLP/HTTP natively",
+        "Trial a Datadog-to-self-hosted migration by pointing an already-deployed Datadog Agent at DataCat's compatible intake endpoint before re-instrumenting anything",
+        "Single-process observability backend for a client's self-hosted deployment where four separate services (Prometheus/Loki/Tempo/Grafana) is more operational surface than the project needs"
+      ],
+      "product_opportunities": [
+        "Bundled observability layer inside a self-hosted product offering (e.g. the MSSP admin-portal) instead of integrating a third-party SaaS",
+        "White-labelable monitoring add-on for a client's self-hosted deployment"
+      ],
+      "agent_opportunities": [
+        "OTLP endpoint that any already-catalogued agent-observability tool (Ratel, AgentSight) could point traces at for a fully self-hosted pipeline",
+        "`GET /api/v1/intake/stats` gives a scriptable health signal an ops script or agent could poll"
+      ],
+      "alternatives": [
+        "Grafana + Prometheus + Loki + Tempo (assumed known; more moving parts, no Datadog-agent compatibility)",
+        "SigNoz (established self-hosted OTel-native observability platform, not independently vetted this run) — more mature but ClickHouse-only and more operational surface",
+        "Monoscope (already catalogued) — narrower scope, natural-language querying focus rather than DataCat's broader Datadog-replacement framing"
+      ],
+      "why_it_matters": "A single deployable TypeScript/Node app that is simultaneously an OpenTelemetry collector target and a drop-in Datadog Agent intake endpoint, covering metrics/logs/traces/alerts/dashboards in one Postgres- or ClickHouse-backed service — removes the need to assemble or pay for a 3-4 tool observability stack.",
+      "why_not_build_it_myself": "A Datadog-protocol-compatible intake layer plus a trace waterfall UI and an alerting engine is months of work to get right; this ships it with CI-verified end-to-end correctness checks and published benchmarks for both storage backends.",
+      "risks": [
+        "Pre-1.0 — CHANGELOG lists 0.1.0 as 'unreleased'/first public release, no tagged GitHub release yet; evaluate stability before depending on it for anything production-critical",
+        "1 subscriber on the repo despite 637 stars / 69 forks within 2 weeks of creation — an elevated engagement ratio typical of a freshly-launched repo, though the Replit org itself is independently verified (not a fake/spoofed org)",
+        "Agent binaries and SDK packages are separate release assets you must download and self-host (serve from downloads/) — one more moving part in a from-scratch install"
+      ],
+      "first_seen": "2026-12-04",
+      "last_reviewed": "2026-12-04",
+      "last_meaningful_update": "2026-12-04",
+      "current_version": "0.1.0 (unreleased/first public release per CHANGELOG; no tagged GitHub release yet)",
+      "latest_release_date": "Unclear based on available documentation — no GitHub release tag exists yet",
+      "source_links": [
+        "https://github.com/replit/datacat",
+        "https://github.com/replit/datacat/blob/develop/docs/SELF_HOSTING.md",
+        "https://github.com/replit/datacat/blob/develop/CHANGELOG.md"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: Apache-2.0, 637 stars, 69 forks, 1 subscriber, 1 open issue, created 2026-11-17, pushed 2026-11-30. Confirmed 'replit' org is the genuine Replit (blog: replit.com, 3,615 followers, created 2011). README states it is 'Built using Replit Missions'. Default branch is 'develop', not 'main'.",
+      "acted_on": false
+    },
+    {
+      "name": "fast-anything",
+      "slug": "fast-anything-hotpath-rust-porting",
+      "repo_url": "https://github.com/EL4CTEO/fast-anything",
+      "website": "https://www.npmjs.com/package/@el4cteo/fast-anything",
+      "description": "CLI that profiles a running app, has a coding agent (Claude, Codex, or any agent reading a prompt on stdin) port only the hot, deterministic, pure-data functions to Rust, replay-verifies the port against real recorded calls plus held-out cases and edge cases, and swaps it in only if every case matches and it's actually faster. Covers Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R and PowerShell.",
+      "category": [
+        "developer productivity",
+        "AI & agent infrastructure",
+        "performance / profiling"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 8.5,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "MIT OR Apache-2.0",
+      "commercial_use_notes": "Dual MIT/Apache-2.0, no restrictions on commercial or embedded use.",
+      "deployment": [
+        "npm global install",
+        "cargo install",
+        "CLI",
+        "Claude Code plugin",
+        "MCP server"
+      ],
+      "interfaces": [
+        "CLI",
+        "Claude Code plugin",
+        "MCP server"
+      ],
+      "use_cases": [
+        "Find and port the one slow function in a Node/Python service to Rust (via napi-rs/PyO3 bindings) without hand-writing FFI glue",
+        "Get a correctness-verified speed win on a hot loop (the README's own examples show 14x-116x on data-heavy functions) instead of a multi-day manual Rust-rewrite side project",
+        "Use `fast-anything bench` for an A/A-noise-controlled before/after comparison when deciding whether a rewrite is worth shipping",
+        "Run `fast-anything scan --explain` as a one-off profiling/triage step even without ever running the port step"
+      ],
+      "product_opportunities": [
+        "Could anchor a 'performance audit' add-on service for client codebases given the agent does the triage and porting work"
+      ],
+      "agent_opportunities": [
+        "The tool itself is an agent-orchestration CLI — it drives Claude/Codex/any stdin-prompt agent through the profile/port/verify loop",
+        "Ships a Claude Code plugin and MCP server out of the box"
+      ],
+      "alternatives": [
+        "Manual profiling (py-spy/perf/Chrome DevTools) plus hand-written Rust FFI/PyO3/napi-rs bindings — the status quo this replaces",
+        "Hyperfine-style micro-benchmarking tools — narrower, measurement only, no porting/verification loop",
+        "Generic coding-agent prompting ('rewrite this function in Rust') with no automated correctness harness — the failure mode this project's replay-verification step specifically guards against"
+      ],
+      "why_it_matters": "Automates the whole profile → identify hot function → agent-port to Rust → replay-verify correctness → swap-in loop, with a 1-in-5 call holdout so the agent can't special-case what it was shown. Turns a multi-day manual optimization task into one CLI command, with the safety net most agent-driven rewrites skip.",
+      "why_not_build_it_myself": "The replay-verification harness (500 real calls plus edge cases plus held-out calls plus A/A noise-controlled benchmarking across 11 languages) is the hard, easy-to-get-wrong part; building a trustworthy correctness harness for a generated Rust port is itself a multi-day project, done once here across the whole language matrix.",
+      "risks": [
+        "Elevated star:subscriber ratio (5,895 stars / 16 subscribers, ~368:1) matching the inflated-engagement pattern flagged repeatedly in this catalog — though real npm downloads (~8k/month), a published crates.io package, passing CI, and 18 npm releases in under 2 weeks corroborate genuine activity rather than a pure star farm",
+        "Only 13 days old (created 2026-11-21) — no long-term track record; review agent-generated ports the same as any other agent-generated code before merging",
+        "Ports only deterministic, pure-data-in/pure-data-out top-level functions — not applicable to stateful or I/O-heavy hot paths"
+      ],
+      "first_seen": "2026-12-04",
+      "last_reviewed": "2026-12-04",
+      "last_meaningful_update": "2026-12-04",
+      "current_version": "1.5.1 (npm @el4cteo/fast-anything)",
+      "latest_release_date": "2026-12-03",
+      "source_links": [
+        "https://github.com/EL4CTEO/fast-anything",
+        "https://www.npmjs.com/package/@el4cteo/fast-anything",
+        "https://crates.io/crates/fast-anything"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: Apache-2.0 (dual MIT/Apache-2.0 per README), 5,895 stars, 461 forks, 16 subscribers, 3 open issues, created 2026-11-21, pushed 2026-12-03. npm registry confirmed 18 published versions, latest 1.5.1, created 2026-11-21, last modified 2026-12-03; npm downloads 8,045 in the trailing month. crates.io confirms a published 'fast-anything' crate. Carries a Trendshift 'Rust repository of the day' badge.",
+      "acted_on": false
+    },
+    {
+      "name": "agentest",
+      "slug": "agentest-agentic-eval-framework",
+      "repo_url": "https://github.com/srpadmanabhuni/agentest",
+      "website": "https://srpadmanabhuni.github.io/agentest/",
+      "description": "AiEnsured's offline, deterministic agentic-AI evaluation framework: reads OpenTelemetry GenAI traces, A2A AgentCards, and MCP tool lists, and judges them against 165 rule-based tests — catching unauthorized tool calls, prompt injection, unearned success claims and PII leaks without an LLM judge. pip install agentest-ai; pytest and CI integrations included.",
+      "category": [
+        "AI & agent infrastructure",
+        "AI testing",
+        "developer productivity"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 8.0,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0 per GitHub API license field (PyPI's own license metadata was empty at time of review — trust the GitHub LICENSE file). No restrictions on commercial use.",
+      "deployment": [
+        "pip install (agentest-ai)",
+        "CLI",
+        "pytest plugin",
+        "CI (GitHub Actions-compatible)"
+      ],
+      "interfaces": [
+        "CLI",
+        "Python library (agentest.record())",
+        "pytest integration",
+        "reads OpenTelemetry GenAI traces / A2A AgentCards / MCP tool lists"
+      ],
+      "use_cases": [
+        "CI gate that fails a pull request when an agent's recorded run claims success without the tool calls that would actually earn it",
+        "Catch prompt injection, unauthorized tool calls, retry storms, or PII leaks in a recorded agent trace without writing custom assertions per failure mode",
+        "Judge any OpenTelemetry GenAI-instrumented agent — not tied to one framework or vendor — against 165 built-in rule-based checks",
+        "Pytest-based regression suite for an internal agent/MCP-tool product before shipping a prompt or tool-catalog change"
+      ],
+      "product_opportunities": [
+        "Could be the evaluation layer behind an internal 'agent QA' gate before deploying an MCP-tool or prompt update to clients"
+      ],
+      "agent_opportunities": [
+        "Directly evaluates MCP tool-call traces and A2A AgentCards — a native fit for auditing any MCP server or agent built in-house",
+        "No LLM judge needed — deterministic, so usable as a hard CI gate rather than an advisory score"
+      ],
+      "alternatives": [
+        "Reticle (already catalogued) — verifies a running app in real time during development, versus agentest's offline evaluation of recorded traces after the fact",
+        "DvalinCode (already catalogued) — re-runs tests/scans itself rather than judging a trace against a rule library",
+        "Tracekit (already catalogued) — tamper-evident audit log of tool calls, with no built-in rule-based evaluation layer"
+      ],
+      "why_it_matters": "165 pre-built, deterministic checks (unearned success claims, unauthorized tool calls, prompt injection, PII leaks, retry storms, ambient-authority misuse) covering failure modes that would otherwise need bespoke per-project assertions, read directly from the OpenTelemetry GenAI semantic convention rather than one vendor's proprietary trace format.",
+      "why_not_build_it_myself": "Enumerating and maintaining 165 rule-based agent-failure checks against a semantic-convention-aligned trace format is ongoing taxonomy work, not a one-off script.",
+      "risks": [
+        "Fork count (52) is unusually close to star count (60) for a 6-week-old repo — worth independent corroboration over time, though 10 contributors, 12 releases in six weeks, a Discord, a Hugging Face demo space and a Colab notebook all point to genuinely maintained tooling rather than a star farm",
+        "Rule-based checks are necessarily finite — will miss failure modes outside its 165 predefined tests; not a substitute for task-specific assertions",
+        "Young (created 2026-10-23); no multi-month production track record yet"
+      ],
+      "first_seen": "2026-12-04",
+      "last_reviewed": "2026-12-04",
+      "last_meaningful_update": "2026-12-04",
+      "current_version": "3.8.0 (PyPI agentest-ai)",
+      "latest_release_date": "2026-11-26",
+      "source_links": [
+        "https://github.com/srpadmanabhuni/agentest",
+        "https://pypi.org/project/agentest-ai/",
+        "https://srpadmanabhuni.github.io/agentest/"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: Apache-2.0, 60 stars, 52 forks, 1 subscriber, 65 open issues, created 2026-10-23, pushed 2026-12-03, 10 contributors, 12 releases. PyPI confirms agentest-ai 3.8.0. Built by Dr. Srinivas Padmanabhuni (AiEnsured).",
+      "acted_on": false
+    },
+    {
+      "name": "ephyra",
+      "slug": "ephyra-agentic-property-testing",
+      "repo_url": "https://github.com/datadog-labs/ephyra",
+      "website": "",
+      "description": "A property-based testing library for Rust from Datadog Systems Research, purpose-built for agentic use: given a set of properties, it writes a test-case generator, measures code coverage, then optimizes the generator (hill-climbing, inductive rather than mutation-based) to reach new, uncovered regions of the code — the kind of loop a coding agent can run autonomously and unattended.",
+      "category": [
+        "developer productivity",
+        "AI & agent infrastructure",
+        "testing"
+      ],
+      "status": "STUDY",
+      "relevance_score": 7.8,
+      "maturity": "experimental",
+      "integration_effort": "high",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, no restrictions.",
+      "deployment": [
+        "cargo install (CLI)",
+        "crate (library)"
+      ],
+      "interfaces": [
+        "Rust macro (#[ephyra::test])",
+        "CLI (`ephyra`)",
+        "local results server"
+      ],
+      "use_cases": [
+        "Study the hill-climbing-optimized-generator plus coverage-guided approach as a design pattern, independent of adopting the Rust library directly",
+        "Point it at any Rust component in the stack (including output from fast-anything's porting loop, also found this run) for property-based regression testing",
+        "Reference design for 'let a coding agent write test harnesses autonomously' workflows — ships a ready-to-paste STARTUP.md prompt, applicable as a pattern in any language"
+      ],
+      "product_opportunities": [],
+      "agent_opportunities": [
+        "Explicit design for autonomous-agent-driven test-writing: the README's own prompt tells a coding agent to write and optimize generators and report bugs unattended"
+      ],
+      "alternatives": [
+        "proptest / quickcheck (established Rust property-testing libraries, assumed known within the Rust ecosystem) — ephyra adds coverage-guided hill-climbing generator optimization and the explicit agent-driven workflow that neither has",
+        "fast-check (JS/TS property-based testing, not independently evaluated this run) — the closest conceptual analogue in the Node ecosystem, worth comparing before applying this pattern in TypeScript"
+      ],
+      "why_it_matters": "A genuinely novel hybrid (inductive generator-optimization rather than mutation-based fuzzing) with real, independently checkable results: 70+ SQLite bugs, 20 PostgreSQL bugs, and bugs in FoundationDB, TigerBeetle and Lean, each with a public upstream report. Backed by Datadog Systems Research, not a hobby repo.",
+      "why_not_build_it_myself": "A coverage-guided, agent-optimized property-test generator with shrinking, mutation and replay is a research-grade project; the published trophy case represents multiple person-years of validated results across a dozen target systems.",
+      "risks": [
+        "Rust-only (macro-based) — no direct path to using it against Node/TS code without first writing a Rust harness against that code",
+        "crate version 0.0.1; the repo explicitly states 'almost all of the code in this repository is experimental and subject to change' — not a stable dependency to build on yet",
+        "No GitHub releases/tags — version pinning for reproducibility is on commit SHA only today"
+      ],
+      "first_seen": "2026-12-04",
+      "last_reviewed": "2026-12-04",
+      "last_meaningful_update": "2026-12-04",
+      "current_version": "0.0.1 (crates.io)",
+      "latest_release_date": "Unclear based on available documentation — no GitHub release tag exists",
+      "source_links": [
+        "https://github.com/datadog-labs/ephyra",
+        "https://crates.io/crates/ephyra"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: MIT, 660 stars, 23 forks, 1 subscriber, 63 open issues, created 2026-10-16, pushed 2026-12-03. Confirmed 'datadog-labs' org is a genuine Datadog org (blog: datadoghq.com; description explicitly disclaims Datadog MSA/support coverage for the org's experimental repos). crates.io confirms published crate at 0.0.1.",
+      "acted_on": false
+    },
+    {
+      "name": "rashomon (AutoSteer)",
+      "slug": "rashomon-autosteer-claude-code",
+      "repo_url": "https://github.com/altrace-dev-role/rashomon",
+      "website": "",
+      "description": "A Claude Code steering and verification layer: before a turn, briefs the agent with the repository's own architecture/dependency graph, applicable conventions, and the checks to run before 'done'; after the turn, independently checks — from its own local record, not the agent's account — whether a test or build actually ran and passed. Local-only, no network calls, no telemetry.",
+      "category": [
+        "AI & agent infrastructure",
+        "developer productivity",
+        "coding-agent verification"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.6,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0, no restrictions.",
+      "deployment": [
+        "install script (macOS/Linux)",
+        "Claude Code plugin (marketplace)",
+        "go install (build from source)"
+      ],
+      "interfaces": [
+        "Claude Code plugin/hook",
+        "CLI (rashomon)",
+        "local file-based store"
+      ],
+      "use_cases": [
+        "Brief Claude Code with repo-specific architecture, dependency and convention context before it starts a task, for a Go or Python repo with the graph indexed",
+        "Catch the specific failure mode of an agent claiming 'done' when no test or build actually ran after its last edit, inside a live Claude Code session",
+        "Import and approve a 'lesson' at a terminal to feed back into future agent briefings, building a team's conventions over time"
+      ],
+      "product_opportunities": [],
+      "agent_opportunities": [
+        "Purpose-built as a Claude Code plugin/steering layer — directly usable in an existing Claude Code workflow with no wrapping",
+        "Local-only, no network calls, no telemetry — safe to run against client codebases under NDA"
+      ],
+      "alternatives": [
+        "Tracekit (already catalogued) — tamper-evident cryptographic audit trail of tool calls, with no proactive context-briefing feature",
+        "DvalinCode (already catalogued) — independent re-run verification of a claimed fix, with no repo-graph briefing",
+        "Reticle (already catalogued) — verifies a running app's real state rather than the agent's tool-call record"
+      ],
+      "why_it_matters": "Combines two things none of the already-catalogued agent-verification tools do together: briefing the agent with repo-specific architecture/convention context before it writes code, and independently checking after whether a claimed 'done' actually ran a test or build — closing both ends of the same failure mode (an agent missing context it should have used, and claiming success it didn't earn) in one local, no-telemetry tool.",
+      "why_not_build_it_myself": "The repository-graph indexing (via the companion `pgraph` tool) and the end-of-turn verification hook into Claude Code's session lifecycle are meaningful integration work; this ships both pre-wired to the Claude Code plugin system.",
+      "risks": [
+        "Early stage — 'what works today' is explicitly limited: Go and Python get full repo-graph-aware briefing, other languages (including the operator's primary Node/TS stack) only get the baseline note+verify, not graph-aware briefing yet",
+        "Requires a specific pinned Claude Code version (2.1.280+) — tool-version coupling to track as Claude Code updates",
+        "Needs Go 1.25+ installed to build the `pgraph` companion tool for repository-graph indexing"
+      ],
+      "first_seen": "2026-12-04",
+      "last_reviewed": "2026-12-04",
+      "last_meaningful_update": "2026-12-04",
+      "current_version": "1.0-AutoSteer",
+      "latest_release_date": "2026-11-21",
+      "source_links": [
+        "https://github.com/altrace-dev-role/rashomon"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: Apache-2.0, 183 stars, 8 forks, 3 subscribers, 34 open issues, created 2026-09-18, pushed 2026-12-03, 5 releases.",
       "acted_on": false
     }
   ]
