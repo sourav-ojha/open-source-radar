@@ -81,3 +81,9 @@ page-evidence loop behave as advertised before relying on either.
 Initial discovery and review. GitHub API verified: MIT, 171 stars, 17 forks, 2
 subscribers, created 2026-01-28, pushed_at 2026-11-14, not archived. Default branch is
 `develop`, not `main`.
+
+### 2026-12-05
+Meaningful update: v3.8.2 added a self-hosted embedding backend
+(`[embedding] backend = "openai"` pointed at a locally-run server such as llama-server)
+instead of only a built-in/cloud embedder — real new self-hosting capability. v3.8.3 is a
+security-only release clearing filelock advisories (no behavior change). Score 8.2 → 8.3.

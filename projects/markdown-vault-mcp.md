@@ -56,3 +56,9 @@ SQLite database instead of in-memory numpy files, keeping semantic search usable
 vault grows. v6.1.0 (2026-11-02) added a terminal client that searches/reads/explores a
 server-published vault over MCP with a bearer token and no local vault copy. Score raised
 7.1 → 7.3.
+
+### 2026-12-05
+Meaningful update: v7.0.0 moved to full Open Knowledge Format (OKF) 0.3 spec compliance
+for reading/writing vault bundles (review-trust-tier and date-grammar rules now follow the
+spec). v7.1.0 added a `replace_text` write tool that applies one literal-text or regex
+change across many notes at once and shows a diff before writing. Score raised 7.3 → 7.5.
