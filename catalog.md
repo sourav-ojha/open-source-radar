@@ -1,6 +1,6 @@
 # Catalog
 
-_407 projects tracked. Last updated 2026-12-05._
+_410 projects tracked. Last updated 2026-12-06._
 
 | Project | Status | Score | Category | License | Integration | Last reviewed |
 |---|---|---|---|---|---|---|
@@ -73,6 +73,7 @@ _407 projects tracked. Last updated 2026-12-05._
 | [DBTrail](https://github.com/dbtrail/dbtrail) | PROTOTYPE | 8.3/10 | data infrastructure, AWS-adjacent infra, product building blocks | Apache-2.0 | medium | 2026-11-28 |
 | [Openship](https://github.com/oblien/openship) | PROTOTYPE | 8.3/10 | product building blocks, infrastructure, AI & agent infrastructure | Apache-2.0 for Openship-authored code — confirmed via the repo's LICENSE file. Flagged per AGENT.md §14: the bundled iRedMail mail engine (used for the built-in SMTP server) is GPL-licensed and is included in several control-plane distributions even when mail setup is not used; review docs/licensing.md before embedding a full distribution in a commercial product. | low | 2026-11-30 |
 | [DataCat](https://github.com/replit/datacat) | PROTOTYPE | 8.3/10 | infrastructure, observability, deployment, self-hosted SaaS alternatives, product building blocks | Apache-2.0 | low | 2026-12-04 |
+| [BureauCat](https://github.com/bureaucatorg/bureaucat) | PROTOTYPE | 8.3/10 | self-hosted SaaS alternatives, product building blocks, AI & agent infrastructure | AGPL-3.0 | low | 2026-12-06 |
 | [SIMURG](https://github.com/doofzoff/SIMURG) | PROTOTYPE | 8.2/10 | AI & agent infrastructure, LLM observability | Apache-2.0 | medium | 2026-09-01 |
 | [OpenNotebookLM](https://github.com/tom1030507/OpenNotebookLM) | PROTOTYPE | 8.2/10 | RAG infrastructure, document processing, product building blocks, self-hosted SaaS alternative | MIT | low | 2026-09-05 |
 | [mcpsnoop](https://github.com/kerlenton/mcpsnoop) | USE NOW | 8.2/10 | AI & agent infrastructure, developer productivity, AI agent debugging/tracing, MCP tooling | MIT | low | 2026-09-08 |
@@ -90,6 +91,7 @@ _407 projects tracked. Last updated 2026-12-05._
 | [Coral](https://github.com/withcoral/coral) | PROTOTYPE | 8.2/10 | AI & agent infrastructure, product infrastructure, security | Apache-2.0 (confirmed via LICENSE file) | medium | 2026-11-24 |
 | [Usertour](https://github.com/usertour/usertour) | PROTOTYPE | 8.2/10 | product building blocks, micro-SaaS component, AI agent infrastructure | MIT (core) with Elastic-style "enterprise"-tagged directories under a separate commercial license (LICENSE.enterprise) for feature/permission/role/plan-gating code | low | 2026-11-22 |
 | [Louvain Engine](https://github.com/louvain-ai/louvain-engine) | PROTOTYPE | 8.2/10 | AI & agent infrastructure, RAG infrastructure, product building blocks, authorization | Apache-2.0 | medium | 2026-12-05 |
+| [Notifuse](https://github.com/Notifuse/notifuse) | PROTOTYPE | 8.2/10 | product building blocks, self-hosted SaaS alternatives | BSL-1.1 (custom terms, not pure AGPL) | medium | 2026-12-06 |
 | [mex](https://github.com/mex-memory/mex) | PROTOTYPE | 8.1/10 | developer productivity, AI agent infrastructure, documentation, code search | MIT | low | 2026-09-04 |
 | [Temps](https://github.com/gotempsh/temps) | PROTOTYPE | 8.1/10 | product infrastructure, self-hosted SaaS alternative, AI agent tooling | Apache-2.0 | medium | 2026-09-09 |
 | [Semble](https://github.com/MinishLab/semble) | PROTOTYPE | 8.1/10 | AI & agent infrastructure, developer productivity, code search / RAG | MIT | low | 2026-09-11 |
@@ -137,6 +139,7 @@ _407 projects tracked. Last updated 2026-12-05._
 | [S3 Encryption Gateway](https://github.com/cloud37/s3-encryption-gateway) | PROTOTYPE | 8.0/10 | infrastructure, security, product infrastructure, object storage | MIT | low | 2026-11-26 |
 | [agentest](https://github.com/srpadmanabhuni/agentest) | PROTOTYPE | 8.0/10 | AI & agent infrastructure, AI testing, developer productivity | Apache-2.0 | low | 2026-12-04 |
 | [OpenDocKit](https://github.com/hyeonsang010716/OpenDocKit) | PROTOTYPE | 8.0/10 | document processing, AI & agent infrastructure, RAG infrastructure | MIT | low | 2026-12-05 |
+| [Scrumboy](https://github.com/markrai/scrumboy) | USE NOW | 8.0/10 | self-hosted SaaS alternatives, developer productivity, AI & agent infrastructure | AGPL-3.0 | low | 2026-12-06 |
 | [VT Code](https://github.com/vinhnx/VTCode) | PROTOTYPE | 7.9/10 | AI agent infrastructure, developer productivity | Apache-2.0 | medium | 2026-09-02 |
 | [DvalinCode](https://github.com/arthurpanhku/dvalincode) | PROTOTYPE | 7.9/10 | developer productivity, security tooling, AI agent infrastructure, CI/CD | MIT | low | 2026-09-22 |
 | [LodeDB](https://github.com/Egoist-Machines/LodeDB) | PROTOTYPE | 7.9/10 | data infrastructure, AI agent infrastructure, RAG infrastructure | Apache-2.0 (core) | low | 2026-09-05 |
@@ -275,7 +278,7 @@ _407 projects tracked. Last updated 2026-12-05._
 | [Atomic](https://github.com/kenforthewin/atomic) | PROTOTYPE | 7.5/10 | self-hosted SaaS alternatives, data/search/documents/RAG, AI & agent infrastructure | MIT | low | 2026-10-25 |
 | [GuardianWAF](https://github.com/GuardianWAF/GuardianWAF) | PROTOTYPE | 7.5/10 | security tooling, product infrastructure, self-hosted SaaS alternative | MIT | low | 2026-10-27 |
 | [ThinkWatch](https://github.com/ThinkWatchProject/ThinkWatch) | PROTOTYPE | 7.5/10 | AI & agent infrastructure, product infrastructure, security, observability | BSL-1.1 | low | 2026-11-23 |
-| [DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | PROTOTYPE | 7.5/10 | product building blocks, AI & agent infrastructure, self-hosted SaaS alternatives | MIT | medium | 2026-11-08 |
+| [DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | PROTOTYPE | 7.5/10 | product building blocks, AI & agent infrastructure, self-hosted SaaS alternatives | MIT | medium | 2026-12-06 |
 | [Beancount.io](https://github.com/bex-co/beancount-io) | USE NOW | 7.5/10 | small utilities, product building blocks | MIT | low | 2026-11-08 |
 | [Chronos](https://github.com/sx4im/chronos) | PROTOTYPE | 7.5/10 | developer productivity, testing, architecture study | MIT | medium | 2026-11-10 |
 | [Ruvio](https://github.com/salihcantekin/ruvio) | PROTOTYPE | 7.5/10 | infrastructure, product building blocks, data/queues | AGPL-3.0 (server) / MIT (client libraries) | low | 2026-11-12 |

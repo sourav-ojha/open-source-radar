@@ -52,3 +52,6 @@ MIT.
 ## Change History
 ### 2026-11-08
 Initial catalog entry. Previously observed 2026-09-27 and held as Worth Watching pending the single-maintainer/affiliate-promotion concern decoupling from genuine technical merit — now resolved (170 contributors, continued fast release cadence, sustained star/fork growth).
+
+### 2026-12-06
+Meaningful update: v1.104.0 → v1.137.0 (33 releases in 28 days, real feature additions rather than just patches) — two-way Outlook calendar sync for CRM appointments, Microsoft Teams meeting links on appointments, the AI agent now decides when to reply with a voice note, full-conversation-text inbox search (previously name/phone/last-message only), and per-model vision-capability flagging for custom AI providers. GitHub API re-verified: 5,676 stars, 28 subscribers, 1,694 forks, 509 open issues. Recommendation unchanged (PROTOTYPE) — the WhatsApp-sales-funnel focus and risk profile from the last review still hold.
