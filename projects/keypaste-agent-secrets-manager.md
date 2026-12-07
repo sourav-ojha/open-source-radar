@@ -41,8 +41,21 @@ sallyport, OpenKeylet, vahta, jitpass (same-week wave of "secrets for AI agents"
 Star/fork/issue ratio (598 / 8 / 0) is an anomaly this review cannot fully explain and should be rechecked in a future run before leaning on it more heavily. Pre-1.0, young, AGPL. The desktop app and share-link CLI command are not yet publicly released, so the full feature set described in the README is partly aspirational as of this review.
 
 ## Recommendation
-PROTOTYPE, with the engagement-ratio caveat explicitly tracked. Worth trying as a drop-in credential gate for an existing coding-agent workflow; not yet something to depend on for anything irreplaceable given its age and the unresolved star/fork anomaly.
+USE NOW as of 2026-12-07 (see Change History) — the 1.0.0 release resolves the two biggest caveats from the initial review: the desktop app and share-link feature are now actually shipped rather than aspirational, and the release is code-signed/notarized. Still worth normal due diligence before storing anything irreplaceable in it, but no longer blocked on "wait and see."
 
 ## Change History
 ### 2026-10-29
 Initial discovery and review. Slot 2 run (product infrastructure, APIs, backend components). Found via GitHub Search API `topic:secrets-management created:>2026-06-01`, alongside a same-week wave of similar "secrets for AI agents" tools.
+
+### 2026-12-07
+Meaningful update: pre-1.0 release candidates -> v1.0.0, the first stable release. This
+resolves the prior review's biggest caveat — the desktop app and share-link CLI command,
+previously unreleased/aspirational, are now shipped. New in 1.0.0: Windows/macOS binaries
+are code-signed and notarized (Linux unsigned but attested), a share-link feature sends a
+credential directly into another user's keypaste vault (one-time open, never through
+chat), and a browser extension fills logins in Chrome/Edge/Firefox. A security fix also
+landed post-1.0: KeePass HOTP seed fields were previously exposed to `request_credential`
+like any ordinary custom field; they're now refused outright, same as TOTP seeds always
+were. Star count also grew substantially (598 at last review -> 1,605), though per section 10
+that alone isn't treated as meaningful. Status upgraded PROTOTYPE -> USE NOW; score
+6.9->7.3.

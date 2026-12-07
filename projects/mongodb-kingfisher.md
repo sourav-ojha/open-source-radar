@@ -63,3 +63,13 @@ bounded verification for ambiguous credentials (AWS, BrowserStack, ClickHouse Cl
 MongoDB Atlas, PlanetScale, Razorpay, Wiz) — tries a small number of candidate pairings
 within a time budget instead of reporting unverifiable noise. Genuine expansion of scan
 surface beyond git repos, not a routine patch. Does not change the USE NOW recommendation.
+
+### 2026-12-07
+Meaningful update: v2.13.0->v2.20.0 added explicit, credential-scoped revocation for
+Notion OAuth, Resend, Twilio key SIDs, Vercel AI Gateway, GCP API keys, Anthropic ordinary
+keys, OpenAI project/admin keys, and GitHub App user tokens (owner-ID actions are
+operator-assisted); embedded connection-string password detection rules (PostgreSQL/
+MySQL/MariaDB/JDBC); and added Betterleaks v2 validation/analysis/revocation support.
+This moves Kingfisher from pure detection toward detect-and-revoke for a growing set of
+providers — a real capability expansion, not a patch bump. Score 8.4->8.5. Does not
+change the USE NOW recommendation.

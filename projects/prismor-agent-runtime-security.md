@@ -97,3 +97,13 @@ self-hosted AI-agent governance surface found this run, differentiated from
 already-catalogued Preloop and Destructive Command Guard by scope (prompt injection,
 supply chain, IAM, signed compliance attestation vs. their narrower single-purpose
 coverage).
+
+### 2026-12-07
+Meaningful update: v1.59.0->v1.84.0 (25 releases over ~2 months). The built-in secret
+sweep now reads `.jsonl` and extensionless files it previously skipped — meaning Claude
+and Codex agent transcripts are actually scanned — and gitleaks-backed scanning now
+decodes UTF-16, closing a real coverage gap for exactly the coding-agent-transcript
+scenario this tool exists to protect. Also added prompt-level blocking of registered
+secret values even when the value has no recognizable key shape (e.g. a plain database
+password), replaced with a placeholder before the prompt is saved. Mostly CLI/UX bug
+fixes otherwise. Score 8.3->8.4. Does not change the PROTOTYPE recommendation.
