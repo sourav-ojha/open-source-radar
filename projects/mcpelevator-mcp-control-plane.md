@@ -53,3 +53,6 @@ PROTOTYPE — self-host it against two or three already-trusted local MCP server
 ## Change History
 ### 2026-12-01
 First discovered and reviewed. Rotation slot 7 (experimental projects and hidden gems), surfaced via GitHub search for MCP-related repos sorted by recent update.
+
+### 2026-12-08
+Meaningful update: v1.11.1 → v2.0.3. The console's Settings section is retired in favor of dedicated Workloads/Access/Network pages (a breaking change for anyone scripting against the old Settings routes — legacy bookmarks route through a compatibility layout). Added server export/import in mcpelevator's own JSON format (`GET/POST /api/servers/export|import`, secrets excluded), public-URL configuration and verification from Network, scoped bearer tokens issuable from Server Overview, a keyboard command palette, bulk server lifecycle actions, and a real fix for the Docker image failing to build/start. Still 7 stars, 0 subscribers, 1 fork — status stays PROTOTYPE, score nudged 7.7→7.8 for the genuine maturity and UX consolidation.
