@@ -27,7 +27,7 @@ Interfaces: library (Python)
 Integration effort: **Medium**
 
 ## Maturity
-Emerging. GitHub API verified: Apache-2.0, 1214 stars, pushed_at 2026-08-21.
+Emerging, now past its 1.0 milestone. GitHub API verified: Apache-2.0, 1255 stars, pushed_at 2026-11-15.
 
 ## License
 Apache-2.0. Apache-2.0 — permissive, safe to embed in commercial products.
@@ -42,8 +42,19 @@ Apache-2.0. Apache-2.0 — permissive, safe to embed in commercial products.
 - "Lightweight" framing vs. bundling 5+ concerns is a tension worth verifying in practice before trusting it at scale
 
 ## Recommendation
-**PROTOTYPE** (score 7.5/10) — see Why I Should Care above.
+**PROTOTYPE** (score 7.8/10) — see Why I Should Care above.
 
 ## Change History
 ### 2026-08-29
 First discovered and reviewed. Verified via GitHub API: license Apache-2.0, current version see GitHub releases (unclear — check https://github.com/wanxingai/LightAgent/releases directly).
+
+### 2026-12-09
+Meaningful update: v0.10.1 → v1.0.0 (2026-11-15), the project's 1.0 milestone. Added a real
+durable-execution layer (`ExecutionService`/`ExecutionHandle`) for host-registered backends with
+reconnect-after-restart, event/receipt/budget inspection; unified Job/Subagent lifecycle with
+leases, attempt fencing, and cooperative cancellation; transactional session/control-state updates
+with integrity checks and offline history backup/restore; signed provider attestation with
+explicit host trust approval. Also added an optional Codex Agent backend (runs tasks through a
+locally authenticated Codex CLI rather than a model endpoint). This is an architecture-level
+maturity jump, not a patch bump — score raised 7.5 → 7.8, status unchanged at PROTOTYPE (still
+Python-only, still worth testing in isolation before trusting at scale).

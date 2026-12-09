@@ -1,8 +1,8 @@
 {
- "last_run": "2026-12-08",
- "last_successful_run": "2026-12-08",
- "run_count": 96,
- "rotation_slot_last_used": 7,
+ "last_run": "2026-12-09",
+ "last_successful_run": "2026-12-09",
+ "run_count": 97,
+ "rotation_slot_last_used": 1,
  "recent_categories": [
   "slot 2 (product infrastructure, APIs, backend components) — a fully open-source (Apache-2.0) dual Angular/React visual form builder sharing one validation/condition/calculation engine across browser and server, with MCP tools for agent-driven form authoring and unusually deep arc42/ADR/regulatory documentation for a 56-star repo (sharkysan/formancy.ai), a production-born MIT-licensed transparent S3 client-side encryption proxy built by a cloud-platform operator after finding their own CNPG Postgres backups were written to S3 unencrypted (cloud37/s3-encryption-gateway), a genuinely novel serverless document database from Gusto's engineering org that runs entirely as library code inside the request handler with state living directly in an S3/R2 bucket via conditional-write commits, explicitly positioned as a cheap-to-try step before graduating to Postgres (Gusto/baerly-storage), and a polished single-Go-binary cron+process-supervisor replacement for crond/supervisord with a web dashboard, TUI and REST API, GPL-3.0 on the daemon flagged (runwisp/runwisp). Two meaningful updates found by checking release history: doco-cd (v0.119.0->v0.138.0: host-scoped Git credentials fixing a security advisory plus role/permission-based API keys as a breaking change) and FormKiQ Core (v1.19.1->v1.19.2: multi-attribute DynamoDB search, fine-grained API permissions, custom API key claims, content-only deletion). Elijas/token-throttle (precise multi-resource reserve-and-refund token-bucket rate limiting for LLM APIs across workers, Apache-2.0) was today's Small but High-Leverage Utility despite being Python-only. Held r-uben/socr (a genuinely sophisticated cost-aware cascading-OCR pipeline with crash-safe resumable page-major processing, but 291 self-filed GitHub issues against 6 stars and 0 subscribers — the same solo-AI-agent-driven-development signature flagged in prior runs for Artexis10/exomem) and KoninMikhail/workhold-durable-work-queue (a solid durable Postgres-backed work-queue design with fenced leases, but Python-only clients and 11 stars/1 subscriber against the already-catalogued Node-native Sidequest) to Worth Watching. Rejected winebarrel/pistachio as inferior/duplicate to the already-catalogued, far more established pgschema (1,094 stars) for the same declarative-Postgres-schema-migration niche, and reconfirmed the prior 2026-09-09 mass-wave rejection pattern on ChronoAIProject/NyxID (part of the same 24-hour 'MCP/AI gateway with budgets' wave as the already-rejected smg/sbproxy/llmkit cluster). Noted but did not individually vet a recurring 'self-hosted Firebase-alternative in one binary' wave (rebasepro/rebase, arumadev/aruma, aptlogica/sereni-base, Agent-Field/BackAI, ayeshrodz/slonbase) with no standout differentiation between entrants. GitHub's search/repositories API with topic:/stars:/pushed: filters plus raw.githubusercontent.com README fetches supplied all of today's signal; WebSearch/WebFetch/HN Algolia were not needed. 'Still Worth Trying' rotated to Issuerd, Sidequest, and Beads — none used in the eleven-plus immediately preceding rotations.",
   "slot 4 (data, search, documents, RAG) — a self-hosted MySQL/MariaDB/PostgreSQL HTAP layer that follows the binlog/WAL into a Parquet+DuckDB copy, routes transactional reads straight through over the same MySQL-protocol connection, and ships a read-only MCP server plus AS-OF time travel and auto-generated undo SQL, with verified Amazon RDS/Aurora support (dbtrail/dbtrail, Apache-2.0, built by a former Percona MySQL Technical Lead); a Rust CLI/TUI that fans a plain-English dev-tool idea out across 19 package registries plus GitHub/HN and ranks matches by local semantic similarity to call out Open/Crowded/Saturated before any code gets written — directly mirrors this radar's own due-diligence mission (r14dd/patent, dual MIT/Apache-2.0); and a FoundationDB-backed transactional document database giving near-zero-cost per-tenant namespaces with cross-namespace ACID transactions over a RESP2/RESP3-compatible protocol, filed STUDY given its own 'developer preview' status (kronotop/kronotop, Apache-2.0). Checked meaningful-update candidates across the slot-4 catalog: unpdf/undoc (v0.23.0/v0.13.1 -> v0.55.1/v0.29.0) and PurRDF (rust-v3.0.1 -> rust-v5.0.1) both shipped dozens of releases since last review, but on inspection these are continuous correctness/spec-fidelity churn (many internal breaking changes) rather than a single new-capability event — not flagged as meaningful per §10. pg_textsearch (v1.5.1->v1.6.0), kividb (v1.2.0->v1.2.2), ParadeDB (v0.26.6->v0.27.1), SeekStorm (v5.1.0->v5.2.1), Chunky (v0.7.0->v0.8.0) and Graphify (v0.9.62->v0.9.122, already checked this cycle) were all routine patch releases. Held Longado/ontopoc (ontology confirmation-gate MCP server, AGPL-3.0, Alpha, Chinese-first docs, author states no users yet beyond themselves) to Worth Watching as too early. ArcadeData/arcadedb (established 2021 multi-model DB: SQL/Cypher/Gremlin/Mongo/Redis protocol compatibility plus vectors) was noted but not individually vetted this run — 483 open issues against 1,267 stars/14 subscribers is a high ratio worth checking before a future pass. Reconfirmed the prior 2026-09-26 rejection of codelibs/fess (thin differentiation vs. configuring OpenSearch directly). Noted a same-day inflated-engagement signature consistent with prior runs' pattern: DeusData/codebase-memory-mcp reported 49,269 stars against a GitHub search API hit, alongside several similarly-inflated 'codebase-to-knowledge-graph' repos in the same search batch — none individually vetted beyond the sanity check. 'Still Worth Trying' rotated to nono, OpenDataLoader PDF, and Graphify — none used in the ten-plus immediately preceding rotations. GitHub's search/repositories API with topic:/stars:/pushed: filters plus raw.githubusercontent.com README/CHANGELOG fetches supplied all of today's signal; WebSearch/WebFetch/HN Algolia were not needed.",
@@ -14,69 +14,10 @@
   "slot 4 (data, search, documents, RAG) — a permission-aware hybrid RAG engine that puts the access-control fence inside every retrieval SQL statement rather than filtering results after the fact, with a published threat model naming the specific leakage channels (top-k starvation, hidden-document counts/snippets/spelling-suggestions) a naive post-filter RAG setup suffers from (louvain-ai/louvain-engine, Apache-2.0, solo- maintained, PROTOTYPE 8.2), a universal document-to-Markdown converter that backs its format/structure/speed claims with a reproducible benchmark against 6 named competitors including an un-tunable fresh round of PDFs pulled after the comparison was announced (hyeonsang010716/OpenDocKit, MIT, PROTOTYPE 8.0), a legitimate small team's S3-native, disposable-compute Elasticsearch alternative that honestly publishes its own current ~2x latency gap rather than hiding it (decover-tech/kosha, Apache-2.0, STUDY 7.6), and a zero-dependency pure-Go PDF table-extraction library for invoice/statement processing (razvandimescu/gopdf, MIT, USE NOW 7.3). csvql (melihbirim/csvql, MIT, structurally read-only and network-incapable SQL-on-CSV engine with an MCP server and column deny-list) was today's Small but High-Leverage Utility. Two meaningful updates: pdf-mcp (v3.8.0->v3.8.3, added a self-hosted embedding backend plus a security-only filelock fix, score 8.2->8.3) and Markdown Vault MCP (v6.1.1->v7.1.0, OKF 0.3 spec compliance plus a bulk replace_text write tool, score 7.3->7.5). Checked ClickHouse/loom (v1.2.0->v1.4.2) and Dicklesworthstone/frankensearch (v1.10.0->v1.13.0) for meaningful updates — both routine patch/packaging churn, not flagged. Held codecoradev/uteke (agent-memory tool with unusually rigorous, reproducible LongMemEval-S benchmarking and committed raw outputs) to Worth Watching — the agent-memory niche is already saturated in this catalog (mcp-memory-service, ctx, CaviraOSS/LongMemory) and uteke showed no clear capability edge over what's tracked, despite genuine rigor. Held daemonp/batdoc (small 'cat for Office documents' Rust CLI with a clever rotated-watermark-stripping feature) to Worth Watching as thin/solo but worth a second look. Rejected a cluster of same-day inflated-star repos (storytold/pdfcraft 22,552★ created 2026-09-30, xerj-org/xerj 23,162★ created 2026-06-30, volcengine/OpenViking 43,223★ created 2026-01-05, virgiliojr94/book-to-skill 39,727★ created 2026-05-01) consistent with the star-inflation pattern flagged repeatedly in this catalog, and reconfirmed the standing rejection of rocketride-org/rocketride-server (19,930★, no corroborating footprint). pipeshub-ai/pipeshub-ai and xberg-io/html-to-markdown resurfaced in discovery but were already catalogued with no new release to check. 'Still Worth Trying' rotated to LibreDB Studio, Destructive Command Guard and NestLens — none used in the recent rotations. GitHub's search/repositories API across rag/vector-database/document-processing/embeddings/ocr/search-engine/knowledge-graph/data-extraction/full-text-search/markdown-converter/csv topic queries, /repos, /releases, /contributors and /issues lookups, and raw.githubusercontent.com README fetches supplied all of today's signal; WebSearch/WebFetch/HN Algolia were not needed.",
   "self-hosted SaaS alternatives, productivity (slot 5) — a single-binary AI-native project-management platform from Zerodha Tech's engineering org (confirmed via the README's 'Made at Zerodha Tech' badge, not inferred) with approval workflows, a hash-chained tamper-evident audit log, an AI assistant, and an MCP server, despite thin external GitHub traction (BureauCat, AGPL-3.0, PROTOTYPE 8.3), a SQLite-only zero-config self-hosted Jira alternative with real organic engagement and an MCP server (Scrumboy, AGPL-3.0, USE NOW 8.0), and a self-hosted email-marketing platform that bundles a genuinely integrated cookieless Postgres-native web-analytics module on top of the usual newsletter/transactional feature set, with a GitHub-API-misreported NOASSERTION license that turned out to be BSL-1.1 with an AGPL carve-out on inspection (Notifuse, flagged loudly, PROTOTYPE 8.2). One meaningful update found by checking release history against known_releases: DeskcommCRM (v1.104.0->v1.137.0, 33 releases in 28 days) added two-way Outlook calendar sync, Microsoft Teams meeting links, AI-agent-decided voice-note replies, and full-conversation-text inbox search. Held opsknight-labs/OpsKnight (polished self-hosted incident/on-call/status-page platform, AGPL-3.0, v2.2.2) to Worth Watching given close niche overlap with the already-catalogued MoleSignal and no clear capability edge demonstrated yet. Confirmed the 'clawnify' GitHub org has mass-produced 25+ near-identical 'Open-X SaaS alternative' templated repos since 2026-02 (OpenSalon, OpenKanban, OpenCRM, OpenDealflow, OpenTable, OpenTodo, OpenStudio, OpenDesign, OpenFieldService, OpenDentist, OpenProperty, and more) — none individually differentiated, rejected as a wave rather than vetted one by one. Rejected escalated-dev/escalated (+ -laravel/-dotnet ports) for a Node/TypeScript stack mismatch despite being a legitimate multi-stack embeddable-ticket-widget strategy rather than a deceptive pattern. Reconfirmed the standing mainstream exclusion on freescout when it resurfaced in a helpdesk search. 'Still Worth Trying' rotated to claude-self-reflect, Misata, and Unified Knowledge Graph RAG on AWS — none used in the eleven-plus immediately preceding rotations. GitHub's search/repositories API across e-signature/booking/wiki/kanban/status-page/CRM/email-marketing/helpdesk topic queries, plus /repos, /releases/latest lookups and raw.githubusercontent.com README/LICENSE fetches (the latter catching Notifuse's license misreport), supplied all of today's signal; WebSearch/HN Algolia were not needed.",
   "infrastructure/observability/deployment (slot 6) — a drop-in single-binary Sentry replacement with a native agent-scoped MCP endpoint (Stackpit, franzos/stackpit, MIT core + commercial Slack/webhook/issue-filing tier, USE NOW 8.2), a small but unusually rigorously supply-chain-engineered MCP gateway normalizing Prometheus/Loki with a published, honestly-scoped benchmark on agent root-cause accuracy (observability-mcp, ThoTischner/observability-mcp, Apache-2.0, PROTOTYPE 7.9), a self-hosted Caddy admin UI with real organic traction (CaddyUI, X4Applegate/caddyui, Apache-2.0, USE NOW 7.4), and DiDi's CNCF-landscape kernel-wide eBPF observability project filed STUDY given high integration effort (HUATUO, ccfos/huatuo, Apache-2.0) — its \"built-in AI agent and MCP server\" line is identical, word-for-word, across huatuo, ccfos/nightingale and ccfos/gitlink-cli, an org-wide description rollout rather than a verified per-repo capability, so ccfos/nightingale (13.5k stars, 6 years old) was not separately catalogued despite also adding the same feature line. Three meaningful updates: Kingfisher (mongodb/kingfisher, v2.13.0->v2.20.0, added credential-scoped revocation across Notion/Resend/Twilio/Vercel AI Gateway/GCP/Anthropic/OpenAI/GitHub App plus connection-string password rules, score 8.4->8.5), Prismor (PrismorSec/prismor, v1.59.0->v1.84.0, closed a real agent-transcript secret-sweep coverage gap for Claude/Codex .jsonl files plus UTF-16 gitleaks decoding, score 8.3->8.4), and keypaste (notinferred/keypaste, pre-1.0 RCs->v1.0.0, resolved the prior review's \"aspirational feature\" caveat by actually shipping the desktop app and share-link feature with code-signed/notarized binaries, plus a HOTP-seed-exposure security fix; status PROTOTYPE->USE NOW, score 6.9->7.3). Rejected nudgebee/Arvo-AI aurora/OpsiMate (reconfirmed overlap with catalogued SherlockOps) and HolmesGPT (reconfirmed mainstream exclusion), and ashlrai/phantom-secrets (reconfirmed saturated agent-credential-proxy niche rejection). Held ThePun1sh3R/costhound (AWS cost-waste finder, MIT core, freemium, 2 weeks old with 0 forks/subscribers/issues — too early), and fclairamb/solidping plus y0f/asura (two credible small 'next step after Uptime Kuma' self-hosted monitors, overlapping, neither deeply vetted) to Worth Watching. 'Still Worth Trying' rotated to herdr, Xberg, and CATS — the three highest-scored unacted USE NOW/PROTOTYPE entries not surfaced in the immediately preceding rotations. GitHub's search/repositories API (text and topic queries across observability/platform-engineering/status-page/secrets-management/cost-optimization/incident-management/feature-flags/sre/chaos-engineering), /repos, /releases, and /orgs/{org}/repos endpoints plus raw.githubusercontent.com README/CHANGELOG fetches and the npm registry supplied all of today's signal; WebSearch/WebFetch/HN Algolia were not needed.",
-  "experimental projects and hidden gems (slot 7) — a zero-install, deterministic (no-LLM) Git-diff risk scanner catching breaking API/route/schema changes, leaked credentials and destructive-SQL/privileged-CI-workflow edits, with SARIF/JSON/Markdown export and a healthy 100-fork/424-star ratio (PatchScope, brunnojob/patchscope, MIT, USE NOW 8.3), a ripgrep-compatible Rust CLI that reads inside PDFs/Office docs/archives/GGUF checkpoints/email/media metadata in-process rather than shelling out per file like ripgrep-all, Apache-2.0 confirmed via COPYING after GitHub misreported NOASSERTION (rgx, danalec/rgx, PROTOTYPE 7.8, pre-1.0), and an official GitHub Next research prototype generalizing diff review into a pluggable extractor/comparator/renderer pipeline for API/CI-pipeline/security-policy/schema projections, explicitly pre-1.0 per its own README (Projections, githubnext/projections, MIT, STUDY 7.8). FileTomb (woodfishhhh/obituary, MIT, USE NOW 7.5), a local file-lifespan guard that intercepts an AI agent's rm -rf/git clean/destructive Docker commands and buries the target for 7-day recovery instead of deleting it, was today's Small but High-Leverage Utility. One meaningful update: mcpelevator (v1.11.1->v2.0.3, Settings section retired in favor of dedicated Workloads/Access/Network pages, server export/import in its own JSON format, public-URL config/verification, scoped tokens, command palette, and a real Docker build fix; score 7.7->7.8). Held getpharon/pharon (Claude Code supply-chain inventory + local install guard + decoy-credential plugin, genuinely interesting but the main feature needs a proprietary-backend account and it's 5 weeks old at 7 stars), MapleSpire/maplespire (collaborative C4 architecture diagramming, AGPL-3.0, too thin at 45 stars), and shiolabs/nami (declarative package manager, no clear edge over Nix/Homebrew Bundle) to Worth Watching. Rejected agivanttechnologies/SlopSquatShield (95 stars/52 forks against 0 subscribers, 1 contributor, 5 commits in one hour two weeks ago with no activity since — inflated engagement) and meka-im/google-trends-for-agent (383 stars/3 forks/0 subscribers in two weeks, same pattern), and noted a broad same-day wave of near-identical 'control every coding agent from one dashboard/phone' repos (myco, ducter, yardmaster, latch, fleetlayer, cocogem, antigravity-codex-monitor, agy-max, agy-codex, Octopus, WeWorker, seira, AppuBot, OpenAutark) overlapping the already-repeatedly-flagged saturated multi-agent-control-plane niche, not individually vetted. 'Still Worth Trying' rotated to Outpost (Hookdeck), pgbot and Dagu — none used in the immediately preceding rotations. GitHub's search/repositories, /repos, /releases/latest and /contributors APIs plus raw.githubusercontent.com README/COPYING/Cargo.toml fetches, the npm registry, the crates.io API, hn.algolia.com's Show HN feed, and lobste.rs/newest.json supplied all of today's signal; WebSearch/WebFetch were not needed."
+  "experimental projects and hidden gems (slot 7) — a zero-install, deterministic (no-LLM) Git-diff risk scanner catching breaking API/route/schema changes, leaked credentials and destructive-SQL/privileged-CI-workflow edits, with SARIF/JSON/Markdown export and a healthy 100-fork/424-star ratio (PatchScope, brunnojob/patchscope, MIT, USE NOW 8.3), a ripgrep-compatible Rust CLI that reads inside PDFs/Office docs/archives/GGUF checkpoints/email/media metadata in-process rather than shelling out per file like ripgrep-all, Apache-2.0 confirmed via COPYING after GitHub misreported NOASSERTION (rgx, danalec/rgx, PROTOTYPE 7.8, pre-1.0), and an official GitHub Next research prototype generalizing diff review into a pluggable extractor/comparator/renderer pipeline for API/CI-pipeline/security-policy/schema projections, explicitly pre-1.0 per its own README (Projections, githubnext/projections, MIT, STUDY 7.8). FileTomb (woodfishhhh/obituary, MIT, USE NOW 7.5), a local file-lifespan guard that intercepts an AI agent's rm -rf/git clean/destructive Docker commands and buries the target for 7-day recovery instead of deleting it, was today's Small but High-Leverage Utility. One meaningful update: mcpelevator (v1.11.1->v2.0.3, Settings section retired in favor of dedicated Workloads/Access/Network pages, server export/import in its own JSON format, public-URL config/verification, scoped tokens, command palette, and a real Docker build fix; score 7.7->7.8). Held getpharon/pharon (Claude Code supply-chain inventory + local install guard + decoy-credential plugin, genuinely interesting but the main feature needs a proprietary-backend account and it's 5 weeks old at 7 stars), MapleSpire/maplespire (collaborative C4 architecture diagramming, AGPL-3.0, too thin at 45 stars), and shiolabs/nami (declarative package manager, no clear edge over Nix/Homebrew Bundle) to Worth Watching. Rejected agivanttechnologies/SlopSquatShield (95 stars/52 forks against 0 subscribers, 1 contributor, 5 commits in one hour two weeks ago with no activity since — inflated engagement) and meka-im/google-trends-for-agent (383 stars/3 forks/0 subscribers in two weeks, same pattern), and noted a broad same-day wave of near-identical 'control every coding agent from one dashboard/phone' repos (myco, ducter, yardmaster, latch, fleetlayer, cocogem, antigravity-codex-monitor, agy-max, agy-codex, Octopus, WeWorker, seira, AppuBot, OpenAutark) overlapping the already-repeatedly-flagged saturated multi-agent-control-plane niche, not individually vetted. 'Still Worth Trying' rotated to Outpost (Hookdeck), pgbot and Dagu — none used in the immediately preceding rotations. GitHub's search/repositories, /repos, /releases/latest and /contributors APIs plus raw.githubusercontent.com README/COPYING/Cargo.toml fetches, the npm registry, the crates.io API, hn.algolia.com's Show HN feed, and lobste.rs/newest.json supplied all of today's signal; WebSearch/WebFetch were not needed.",
+  "AI agents/MCP/coding productivity (slot 1) — a heavily-forked (4,800 forks/103 subscribers) TypeScript/Rust/Bun coding agent with native LSP (14 ops) + DAP (28 ops) integration, forked from Pi/pi-mono by Stencil Labs (oh-my-pi, MIT, USE NOW 8.2), a self-hostable all-in-one LLM gateway + MCP gateway/registry/orchestrator + agent runtime + enterprise SSO/RBAC platform (Archestra, AGPL-3.0/Enterprise dual license flagged loudly, PROTOTYPE 7.7), a Go voice/video AI-agent backend from the established GetStream chat-API company (GetStream Agents, Apache-2.0, pre-1.0 v0.9.0, PROTOTYPE 7.4), and a tool-call access-control CLI + GitHub Action combo for AI agents with an OWASP Agentic Top 10 report (node9, Apache-2.0, PROTOTYPE 7.6). One meaningful update: LightAgent (v0.10.1->v1.0.0, shipped a real durable-execution layer with host-registered backends, leased/fenced Job-Subagent lifecycle, transactional session state, and an optional Codex Agent backend; score 7.5->7.8). unslop-anything (erkamyaman/unslop-anything, MIT, an agent skill that detects and fixes 'AI-generated-looking' UI with a demonstrated before/after against a real open-source app) was today's Small but High-Leverage Utility. Checked VTCode, haiku.rag, and anythingmcp for meaningful updates — all continuous patch/feature-pace churn, not flagged per §10. Held Paradev (polished but duplicates the already-flagged-saturated parallel-coding-agent-workspace wave), future-agi/future-agi (2,204 open issues against 2,323 stars, unusually high ratio, overlaps catalogued agent-observability niche), and microsoft/agent-framework (too new/thin at 249 stars) to Worth Watching. Rejected bytedance/deer-flow (assumed-known mainstream, 86,300 stars/ByteDance-backed) and koala73/worldmonitor (91,734 stars, engagement ratios look organic but subject matter is off-topic for this radar's axes), reconfirmed restatedev/agent as superseded by its own README (moved to restatedev/ai-examples), and noted five same-day waves without individually vetting them: a 'Pi' coding-agent companion-wrapper ecosystem (PI-Desktop, PiG, piclaw, percho, oh-my-pi-gui, pi-outpost, pi-android, pi-better-harness), the already-saturated coding-agent-sandbox niche (coi, background-agents, agents-sandbox, incus-spawn, simple-agent-manager, devsandbox, oh-my-agentic-coder, rc, dial, celesto, and Perplexity's SPACE as the most credible single entrant), the already-saturated agent-memory/context niche (magic-context, openmachine, Tisty, recall-memory-substrate, hermes-dreaming, capsa, smriti), a wave of academic agent-evaluation benchmark papers (ClawBench, HarnessBench, AgentBehaviorBench, TraceTrial-Bench, GameDojo, RewardHarness, health-cua, PhysicianBench, embodied-first-exam, devops-bench, vakra, ARSI-Evaluator, HarnessGrad), and a wave of Awesome-list repos (awesome-claude-code, awesome-mcp-servers, best-of-mcp-servers, awesome-mcp, awesome-agent-observability, awesome-llm-observability, awesome-agentops-landscape, awesome-ai-tools, awesome-claude). 'Still Worth Trying' rotated to TokenEconomizer, agent-device, and ctx — none used in the immediately preceding rotations. GitHub's search/repositories API across mcp-server/ai-agent/agent-skills/agent-orchestration/agent-memory/llm-observability/agent-evaluation/coding-agent-sandbox topic queries, plus /repos and /releases/latest lookups, raw.githubusercontent.com README fetches, and the npm registry supplied all of today's signal; hn.algolia.com's Show HN feed was checked but returned nothing worth individually vetting; WebSearch/WebFetch were not needed."
  ],
  "evaluated_repos": [
-  "matrixarkai/TemporalStore",
-  "KazuCocoa/renma",
-  "conorbronsdon/agent-context-os",
-  "StanimirTenev/baton",
-  "earendil-works/pi",
-  "cerbos/cerbos",
-  "tenuo-ai/tenuo",
-  "northpolesec/santa",
-  "devlive-community/grantforge",
-  "panva/node-oidc-provider",
-  "tx7do/go-wind-admin",
-  "andrechristikan/ack-nestjs-boilerplate",
-  "openfga/openfga",
-  "apache/ranger",
-  "malach-it/boruta-server",
-  "opena2a-org/agent-identity-management",
-  "azrtydxb/Fastllm-proxy",
-  "AthenZ/athenz",
-  "MUKE-coder/grit",
-  "erupts/erupt",
-  "felixnotka/audicia",
-  "looplj/axonhub",
-  "gravitee-io/gravitee-api-management",
-  "TykTechnologies/tyk",
-  "apache/shenyu",
-  "hashicorp/consul",
-  "IBM/mcp-context-forge",
-  "aklivity/zilla",
-  "envoyproxy/gateway",
-  "openops-cloud/openops",
-  "durable-workflow/workflow",
-  "kestra-io/docs",
-  "smithersai/smithers",
-  "obeli-sk/obelisk",
-  "hanyeol/model-compose",
-  "apache/airflow",
-  "camunda/camunda",
-  "temporalio/sdk-go",
-  "vercel/workflow",
-  "temporalio/temporal",
-  "inngest/inngest",
-  "PrefectHQ/prefect",
-  "dbos-inc/dbos-transact-py",
-  "MriyaLab/Pysar",
-  "GhostManager/Ghostwriter",
-  "entropy-cloud/nop-entropy",
-  "OCA/reporting-engine",
-  "yorkie-team/yorkie-js-sdk",
-  "dxos/dxos",
-  "evoluhq/evolu",
-  "Deln0r/ygo",
-  "supabase/realtime",
-  "loro-dev/loro",
-  "pubkey/rxdb",
-  "oauth2-proxy/oauth2-proxy",
-  "logto-io/logto",
-  "openfga/go-sdk",
-  "yoshiko-pg/difit",
-  "rwx-research/captain",
-  "arthi-arumugam-git/whatbroke",
   "suiflex/suitest",
   "kimatata/unittcms",
   "ChrispyBacon-dev/DockFlare",
@@ -1516,7 +1457,67 @@
   "panaversity/learn-mcp",
   "QuoteMem/QuoteMem",
   "svetlovtech/capsa",
-  "neumyor/OpenSwarm"
+  "neumyor/OpenSwarm",
+  "can1357/oh-my-pi",
+  "badlogic/pi-mono",
+  "archestra-ai/archestra",
+  "GetStream/Agents",
+  "node9-ai/node9-proxy",
+  "erkamyaman/unslop-anything",
+  "ParadevAI/Paradev",
+  "future-agi/future-agi",
+  "restatedev/agent",
+  "perplexityai/SPACE",
+  "bytedance/deer-flow",
+  "koala73/worldmonitor",
+  "openlit/openlit",
+  "microsoft/agent-framework",
+  "vastsa/PI-Desktop",
+  "Pi-in-Go/PiG",
+  "rcarmo/piclaw",
+  "Jaxton07/percho",
+  "nornzach/oh-my-pi-gui",
+  "laurentftech/pi-outpost",
+  "heikeyangle-code/pi-android",
+  "1aboveio/pi-better-harness",
+  "coipond/coi",
+  "jamesmurdza/background-agents",
+  "inoio/agents-sandbox",
+  "Sanne/incus-spawn",
+  "raphaeltm/simple-agent-manager",
+  "zekker6/devsandbox",
+  "TNG/oh-my-agentic-coder",
+  "nekomeowww/rc",
+  "KiidxAtlas/dial",
+  "CelestoAI/celesto",
+  "cortexkit/magic-context",
+  "OpenMachineLabs/openmachine",
+  "rgdevment/Tisty",
+  "H-XX-D/recall-memory-substrate",
+  "itpartypattaya/hermes-dreaming",
+  "MohitBareja16/smriti",
+  "hesreallyhim/awesome-claude-code",
+  "TensorBlock/awesome-mcp-servers",
+  "tolkonepiu/best-of-mcp-servers",
+  "abordage/awesome-mcp",
+  "anhermon/awesome-agent-observability",
+  "ContextJet-ai/awesome-llm-observability",
+  "dyronrh/awesome-agentops-landscape",
+  "QAInsights/awesome-ai-tools",
+  "JSONbored/awesome-claude",
+  "vercel-labs/skills",
+  "wanxingai/LightAgent",
+  "IdoGol24/weir",
+  "opslane/opslane",
+  "Infisical/agent-vault",
+  "monoscope-tech/monoscope",
+  "zzet/gortex",
+  "HelpCode-ai/anythingmcp",
+  "doofzoff/SIMURG",
+  "nanlogic/saccade",
+  "vinhnx/VTCode",
+  "mex-memory/mex",
+  "ggozad/haiku.rag"
  ],
  "rejected": [
   {
@@ -3423,6 +3424,46 @@
    "repo_url": "https://github.com/meka-im/google-trends-for-agent",
    "reason": "inflated engagement: 383 stars against 3 forks and 0 subscribers, two weeks old",
    "date": "2026-12-08"
+  },
+  {
+   "repo_url": "https://github.com/bytedance/deer-flow",
+   "reason": "assumed-known mainstream — ByteDance-backed long-horizon SuperAgent harness at 86,300 stars/336 subscribers/12,214 forks; scale and corporate backing put it past the point of being a fresh discovery for this radar.",
+   "date": "2026-12-09"
+  },
+  {
+   "repo_url": "https://github.com/koala73/worldmonitor",
+   "reason": "off-topic relevance, not inflated engagement — real-time geopolitical-intelligence dashboard + MCP server at 91,734 stars; engagement ratios (515 subscribers, 14,345 forks) look organic, but subject matter (OSINT/geopolitics) doesn't fit Sourav's MERN/AWS/AI-agent-leverage or micro-SaaS axes.",
+   "date": "2026-12-09"
+  },
+  {
+   "repo_url": "https://github.com/restatedev/agent",
+   "reason": "superseded — repo's own README states the example moved to restatedev/ai-examples; not catalogued under the stale path.",
+   "date": "2026-12-09"
+  },
+  {
+   "repo_url": "Pi-ecosystem wave (vastsa/PI-Desktop, Pi-in-Go/PiG, rcarmo/piclaw, Jaxton07/percho, nornzach/oh-my-pi-gui, laurentftech/pi-outpost, heikeyangle-code/pi-android, 1aboveio/pi-better-harness)",
+   "reason": "companion wrappers/clients around the Pi/oh-my-pi coding-agent ecosystem catalogued today; none individually differentiated enough to catalogue separately.",
+   "date": "2026-12-09"
+  },
+  {
+   "repo_url": "coding-agent-sandbox wave (coipond/coi, jamesmurdza/background-agents, inoio/agents-sandbox, Sanne/incus-spawn, raphaeltm/simple-agent-manager, zekker6/devsandbox, TNG/oh-my-agentic-coder, nekomeowww/rc, KiidxAtlas/dial, CelestoAI/celesto, perplexityai/SPACE)",
+   "reason": "same saturated 'isolated sandbox for coding agents' niche flagged repeatedly in this catalog; perplexityai/SPACE is the most credible single entrant (Firecracker microVMs, E2B-compatibility wrapper, legitimate AI-lab backing) but still duplicates the niche with no demonstrated edge.",
+   "date": "2026-12-09"
+  },
+  {
+   "repo_url": "agent-memory/context wave (cortexkit/magic-context, OpenMachineLabs/openmachine, rgdevment/Tisty, H-XX-D/recall-memory-substrate, itpartypattaya/hermes-dreaming, svetlovtech/capsa, MohitBareja16/smriti)",
+   "reason": "same saturated agent-memory niche already covered by catalogued ctx/Headroom/mcp-memory-service; no individually standout entrant.",
+   "date": "2026-12-09"
+  },
+  {
+   "repo_url": "academic agent-evaluation benchmark wave (TIGER-AI-Lab/ClawBench, reacher-z/HarnessBench, DefuzeX-AI/AgentBehaviorBench, TraceLite-AI/TraceTrial-Bench, THUSI-Lab/GameDojo, TIGER-AI-Lab/RewardHarness, ybkim95/health-cua, HealthRex/PhysicianBench, mll-lab-nu/embodied-first-exam, kubernetes-sigs/devops-bench, IBM/vakra, ARSI-LAB/ARSI-Evaluator, zjunlp/HarnessGrad)",
+   "reason": "research benchmark papers, low direct product relevance for Sourav's stack, not individually vetted as a batch.",
+   "date": "2026-12-09"
+  },
+  {
+   "repo_url": "awesome-list wave (hesreallyhim/awesome-claude-code, TensorBlock/awesome-mcp-servers, tolkonepiu/best-of-mcp-servers, abordage/awesome-mcp, anhermon/awesome-agent-observability, ContextJet-ai/awesome-llm-observability, dyronrh/awesome-agentops-landscape, QAInsights/awesome-ai-tools, JSONbored/awesome-claude)",
+   "reason": "curated lists, not original tools — excluded per standing practice of not cataloguing Awesome-list repos themselves.",
+   "date": "2026-12-09"
   }
  ],
  "known_releases": {
@@ -3431,8 +3472,8 @@
    "date": "2026-09-07"
   },
   "wanxingai/LightAgent": {
-   "version": "v0.10.1",
-   "date": "2026-09-04"
+   "version": "v1.0.0",
+   "date": "2026-11-15"
   },
   "opslane/opslane": {
    "version": "v26.8.18",
@@ -3519,8 +3560,8 @@
    "date": "2026-11-17"
   },
   "HelpCode-ai/anythingmcp": {
-   "version": "v0.4.4",
-   "date": "2026-08-27"
+   "version": "v0.55.26",
+   "date": "2026-12-08"
   },
   "zzet/gortex": {
    "version": "v0.64.3",
@@ -3551,8 +3592,8 @@
    "date": "2026-08-29"
   },
   "vinhnx/VTCode": {
-   "version": "0.173.1",
-   "date": "2026-10-07"
+   "version": "0.189.0",
+   "date": "2026-12-08"
   },
   "Spielewoy/autoprompt-skill": {
    "version": "v2.1.0",
@@ -3611,8 +3652,8 @@
    "date": "2026-08-25"
   },
   "ggozad/haiku.rag": {
-   "version": "0.85.0",
-   "date": "2026-09-11"
+   "version": "0.116.0",
+   "date": "2026-12-08"
   },
   "punt-labs/quarry": {
    "version": "v3.2.1",
@@ -5169,16 +5210,36 @@
   "woodfishhhh/obituary": {
    "version": "v2.5.1",
    "date": "2026-12-08"
+  },
+  "can1357/oh-my-pi": {
+   "version": "v19.4.9",
+   "date": "2026-12-08"
+  },
+  "archestra-ai/archestra": {
+   "version": "platform-v1.4.46",
+   "date": "2026-12-06"
+  },
+  "GetStream/Agents": {
+   "version": "v0.9.0",
+   "date": "2026-12-08"
+  },
+  "node9-ai/node9-proxy": {
+   "version": "v2.86.0 (npm)",
+   "date": "2026-12-09"
+  },
+  "erkamyaman/unslop-anything": {
+   "version": "3.5.0 (npm)",
+   "date": "unclear"
   }
  },
  "source_health": {
   "WebSearch": {
    "last_ok": "2026-11-10",
-   "note": "Not used this run — GitHub search/repositories API plus HN/Lobsters feeds supplied sufficient discovery volume."
+   "note": "Not used this run — GitHub search/repositories API plus HN Algolia supplied sufficient discovery volume."
   },
   "raw.githubusercontent.com": {
-   "last_ok": "2026-12-08",
-   "note": "Fetched README/COPYING/Cargo.toml for brunnojob/patchscope, danalec/rgx, githubnext/projections, woodfishhhh/obituary, getpharon/pharon directly."
+   "last_ok": "2026-12-09",
+   "note": "Fetched READMEs for oh-my-pi, Archestra, GetStream/Agents, node9-proxy, Paradev, future-agi, restatedev/agent, SPACE, and unslop-anything directly."
   },
   "api.github.com (Mac shell)": {
    "last_ok": "2026-08-29",
@@ -5193,20 +5254,20 @@
    "note": "UNUSABLE — returns years-stale cached content, confirmed 2026-08-29. Do not use as a source."
   },
   "api.github.com": {
-   "last_ok": "2026-12-08",
-   "note": "Direct from the GitHub Actions runner, GITHUB_TOKEN used, well under 100 calls across search/repositories, /repos, /releases, /contributors; 8,645/8,650 remaining at start, no rate pressure."
+   "last_ok": "2026-12-09",
+   "note": "Direct from the GitHub Actions runner, GITHUB_TOKEN used, well under 100 calls across search/repositories, /repos, /releases; 8,645/8,650 remaining at start, no rate pressure."
   },
   "hn.algolia.com": {
-   "last_ok": "2026-12-08",
-   "note": "Show HN feed (search_by_date, last 3 days) surfaced FileTomb/obituary and several candidates checked and held/rejected."
+   "last_ok": "2026-12-09",
+   "note": "Show HN feed (search_by_date, last 3 days) checked; today's front page was all very low-engagement (1-2 point, 0-comment) launches, nothing worth individually vetting."
   },
   "pypi.org": {
    "last_ok": "2026-12-04",
    "note": "Confirmed agentest-ai 3.8.0; PyPI's own license metadata field was empty, GitHub's LICENSE file (Apache-2.0) used instead."
   },
   "registry.npmjs.org": {
-   "last_ok": "2026-12-08",
-   "note": "Confirmed patchscope 2.1.0 / MIT directly."
+   "last_ok": "2026-12-09",
+   "note": "Confirmed node9-ai 2.86.0 and unslop-anything 3.5.0 directly."
   },
   "postgresql.org": {
    "last_ok": "2026-09-06",
@@ -5400,8 +5461,13 @@
   "PatchScope - brunnojob/patchscope - USE NOW - 2026-12-08",
   "rgx - danalec/rgx - PROTOTYPE - 2026-12-08",
   "Projections - githubnext/projections - STUDY - 2026-12-08",
-  "FileTomb (obit) - woodfishhhh/obituary - USE NOW - 2026-12-08"
+  "FileTomb (obit) - woodfishhhh/obituary - USE NOW - 2026-12-08",
+  "oh-my-pi",
+  "Archestra",
+  "GetStream Agents",
+  "node9",
+  "unslop-anything"
  ],
- "notes": "2026-12-08 run (slot 7: experimental projects and hidden gems): 4 new catalogued (PatchScope, rgx, Projections, FileTomb/obit), 1 meaningful update (mcpelevator v1.11.1->v2.0.3, Settings retirement + export/import + public-URL config + Docker build fix, score 7.7->7.8). Held Pharon, MapleSpire and nami to Worth Watching. Rejected SlopSquatShield and google-trends-for-agent for inflated engagement, and noted a broad same-day 'control every coding agent from one dashboard' wave (myco/ducter/yardmaster/latch/fleetlayer/cocogem/agy-max/Octopus/WeWorker/seira/AppuBot/OpenAutark and similar) as an already-saturated niche, not individually vetted. Still Worth Trying rotated to Outpost (Hookdeck), pgbot and Dagu.",
+ "notes": "2026-12-09 run (slot 1: AI agents, MCP, coding productivity): 5 new catalogued (oh-my-pi, Archestra, GetStream Agents, node9, unslop-anything), 1 meaningful update (LightAgent v0.10.1->v1.0.0, durable-execution architecture, score 7.5->7.8). Held Paradev, future-agi/future-agi, and microsoft/agent-framework to Worth Watching. Rejected bytedance/deer-flow and koala73/worldmonitor, reconfirmed restatedev/agent as superseded, and noted five same-day waves (Pi-ecosystem companion wrappers, coding-agent sandboxes, agent-memory/context tools, academic agent-eval benchmark papers, Awesome-lists) without individually vetting them. Still Worth Trying rotated to TokenEconomizer, agent-device, and ctx.",
  "updated": "2026-12-08"
 }

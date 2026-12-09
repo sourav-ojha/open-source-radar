@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "projects": [
     {
       "name": "Xberg",
@@ -8084,7 +8084,7 @@
         "agent memory"
       ],
       "status": "PROTOTYPE",
-      "relevance_score": 7.5,
+      "relevance_score": 7.8,
       "maturity": "emerging",
       "integration_effort": "medium",
       "license": "Apache-2.0",
@@ -8121,16 +8121,16 @@
         "\"Lightweight\" framing vs. bundling 5+ concerns is a tension worth verifying in practice before trusting it at scale"
       ],
       "first_seen": "2026-08-29",
-      "last_reviewed": "2026-08-29",
-      "last_meaningful_update": "2026-08-29",
-      "current_version": "see GitHub releases",
-      "latest_release_date": "unclear — check https://github.com/wanxingai/LightAgent/releases directly",
+      "last_reviewed": "2026-12-09",
+      "last_meaningful_update": "2026-12-09",
+      "current_version": "v1.0.0",
+      "latest_release_date": "2026-11-15",
       "source_links": [
         "https://github.com/wanxingai/LightAgent",
         "https://pypi.org/project/lightagent/"
       ],
       "aliases": [],
-      "notes": "GitHub API verified: Apache-2.0, 1214 stars, pushed_at 2026-08-21.",
+      "notes": "GitHub API verified: Apache-2.0, 1214 stars, pushed_at 2026-08-21. 2026-12-09: v1.0.0 shipped a durable-execution layer (ExecutionService/ExecutionHandle), unified Job/Subagent lifecycle with leases and fencing, transactional session state, and an optional Codex Agent backend. Meaningful architecture update, score 7.5->7.8. GitHub API verified: 1255 stars, pushed_at 2026-11-15.",
       "acted_on": false
     },
     {
@@ -26098,6 +26098,323 @@
         "Obituary"
       ],
       "notes": "Verified stars/forks/subscribers/license/release via GitHub API. Surfaced via Hacker News Show HN feed (hn.algolia.com), rotation slot 7. Today's Small but High-Leverage Utility.",
+      "acted_on": false
+    },
+    {
+      "name": "oh-my-pi",
+      "slug": "oh-my-pi-coding-agent",
+      "repo_url": "https://github.com/can1357/oh-my-pi",
+      "website": "https://omp.sh",
+      "description": "A coding agent with the IDE wired in: TypeScript/Rust/Bun fork of Pi (badlogic/pi-mono) built by Stencil Labs, with 60+ model providers, 31 built-in tools, and native LSP (14 ops) + DAP (28 ops) integration in an ~80k-line Rust core.",
+      "category": [
+        "AI agent infrastructure",
+        "coding agents",
+        "developer productivity"
+      ],
+      "status": "USE NOW",
+      "relevance_score": 8.2,
+      "maturity": "mature",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "MIT — fully permissive, no restriction on commercial or SaaS use.",
+      "deployment": [
+        "CLI (curl/brew/npm/nix installer)",
+        "self-hosted",
+        "local install"
+      ],
+      "interfaces": [
+        "CLI",
+        "library"
+      ],
+      "use_cases": [
+        "Day-to-day coding-agent terminal replacing/complementing Claude Code, with native LSP-backed go-to-definition/diagnostics and DAP-backed debugging the agent can drive directly",
+        "Multi-provider agent runtime when a single model vendor's CLI (e.g. Claude Code locked to Anthropic) is too narrow for a given task",
+        "Reference implementation for how to wire LSP/DAP directly into an agent loop, worth studying even without switching daily drivers"
+      ],
+      "product_opportunities": [
+        "Its LSP/DAP-integration pattern is directly reusable if ever building an internal agent-assisted debugging tool"
+      ],
+      "agent_opportunities": [
+        "Itself an agent harness — 60+ providers and 31 tools out of the box, scriptable via its CLI/skills surface"
+      ],
+      "alternatives": [
+        "Claude Code (assumed already known)",
+        "upstream Pi (badlogic/pi-mono, the project this forks)",
+        "Codex CLI"
+      ],
+      "why_it_matters": "Genuine LSP+DAP integration inside a coding-agent loop (not just shell + grep) is still rare; 4,800 forks against 103 subscribers signals real organic adoption (forking takes more effort than starring), not an inflated-engagement pattern.",
+      "why_not_build_it_myself": "Wiring 60+ model providers plus a working LSP/DAP bridge is a multi-month undertaking; this ships it as a one-line install with an active Discord and CI.",
+      "risks": [
+        "Young-ish (created Dec 2025) despite the star count; version scheme (v19.4.9) is non-standard semver, worth confirming stability expectations before relying on it exclusively",
+        "Forked from an actively-developed upstream (Pi/pi-mono) — divergence risk if the fork and upstream pull apart on features"
+      ],
+      "first_seen": "2026-12-09",
+      "last_reviewed": "2026-12-09",
+      "last_meaningful_update": "2026-12-09",
+      "current_version": "v19.4.9",
+      "latest_release_date": "2026-12-08",
+      "source_links": [
+        "https://github.com/can1357/oh-my-pi",
+        "https://omp.sh",
+        "https://www.npmjs.com/package/@oh-my-pi/pi-coding-agent"
+      ],
+      "aliases": [
+        "omp",
+        "Pi coding agent (Stencil Labs fork)"
+      ],
+      "notes": "GitHub API verified: MIT, 40,814 stars, 4,800 forks, 103 subscribers, 1,363 open issues, created 2025-12-31, pushed 2026-12-09, not archived. Fork of badlogic/pi-mono ('Pi') by mariozechner; upstream repo returns a 'Moved Permanently' redirect from the API as of this review.",
+      "acted_on": false
+    },
+    {
+      "name": "Archestra",
+      "slug": "archestra-ai-platform",
+      "repo_url": "https://github.com/archestra-ai/archestra",
+      "website": "https://archestra.ai",
+      "description": "Self-hostable 'secure AI platform': one LLM gateway (cost limits, virtual API keys, dynamic routing) plus one MCP gateway (OAuth On-Behalf-Of, private registry, Kubernetes-native orchestrator), an agent runtime with sub-agent delegation and sandboxed code execution, an A2A gateway, RAG knowledge base, and enterprise SSO/RBAC/secrets management with OpenTelemetry/Prometheus observability built in.",
+      "category": [
+        "AI agent infrastructure",
+        "MCP",
+        "LLM gateway",
+        "enterprise security"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.7,
+      "maturity": "emerging",
+      "integration_effort": "medium",
+      "license": "AGPL-3.0 (core) + separate Enterprise license",
+      "commercial_use_notes": "AGPL-3.0 flagged loudly per policy: running a modified version as a network service obligates source disclosure; an Enterprise tier exists for teams that need to avoid that obligation. Fine to self-host internally; needs legal review before embedding in a redistributed or hosted commercial product.",
+      "deployment": [
+        "Docker (single-container quickstart)",
+        "Kubernetes (MCP orchestrator operator)",
+        "self-hosted"
+      ],
+      "interfaces": [
+        "REST (LLM/MCP gateway)",
+        "Web chat UI",
+        "MCP",
+        "Slack/MS Teams/email triggers",
+        "webhook A2A"
+      ],
+      "use_cases": [
+        "One token/one URL for Claude Code, Codex and Cursor across a team instead of distributing raw provider API keys",
+        "Private MCP registry plus OAuth On-Behalf-Of so a shared MCP tool runs as the calling user, not a shared service account — directly relevant to an MSSP admin-portal context",
+        "Migration path for teams already running 'dangerous single-tenant agents' (its own framing) like Claude Cowork or OpenClaw who need SSO/RBAC/cost limits wrapped around them"
+      ],
+      "product_opportunities": [
+        "Could be the control-plane layer behind an internal AI-assistant offering for an MSSP's own staff or client-facing portal, given its SSO/RBAC/secrets-management scope"
+      ],
+      "agent_opportunities": [
+        "Agent runtime itself supports scheduled/email/webhook-triggered agents with sub-agent delegation and reusable skills — usable as the orchestration layer rather than something to wrap"
+      ],
+      "alternatives": [
+        "IBM/mcp-context-forge (already evaluated)",
+        "Ratel (already catalogued, narrower trace-focused scope)",
+        "Rolling your own LLM proxy + MCP registry from separate open-source pieces"
+      ],
+      "why_it_matters": "Consolidates an LLM gateway, MCP gateway/registry/orchestrator, agent runtime, and enterprise identity into one self-hosted platform — each of those pieces individually is a multi-week build.",
+      "why_not_build_it_myself": "SSO/RBAC, MCP OAuth On-Behalf-Of, and 'Lethal Trifecta' guardrails are the kind of security-sensitive plumbing worth not re-deriving, especially given the MSSP-adjacent use case.",
+      "risks": [
+        "AGPL-3.0 core — see commercial_use_notes",
+        "Broad enterprise-platform scope for a 4.5k-star, ~17-month-old project; forks (1,229) are unusually high relative to stars (4,476, ~27%), consistent with people forking to self-host/customize rather than inflated engagement, but still worth a second look before trusting it at production scale",
+        "Depends on Docker/Postgres/Kubernetes for the full feature set — not a drop-in CLI"
+      ],
+      "first_seen": "2026-12-09",
+      "last_reviewed": "2026-12-09",
+      "last_meaningful_update": "2026-12-09",
+      "current_version": "platform-v1.4.46",
+      "latest_release_date": "2026-12-06",
+      "source_links": [
+        "https://github.com/archestra-ai/archestra",
+        "https://archestra.ai/docs/get-started"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: license NOASSERTION in metadata but LICENSE.md states AGPL 3.0 / Enterprise dual license, 4,476 stars, 1,229 forks, 17 subscribers, 54 open issues, created 2025-07-15, pushed 2026-12-09, not archived.",
+      "acted_on": false
+    },
+    {
+      "name": "GetStream Agents",
+      "slug": "getstream-agents-sdk",
+      "repo_url": "https://github.com/GetStream/Agents",
+      "website": "https://getstream.io/agents",
+      "description": "A Go backend (with SDKs for Python/Go/Node/Ruby/PHP/.NET/Rust and client SDKs for Swift/Kotlin/React/Flutter/React Native) for building text, voice, and video AI agents in a day, from GetStream (the established Stream Chat/Video API company). Agents are defined as a folder of YAML/Markdown (agent.yaml, routing.yaml, instructions.md, guardrail.md, skills/, knowledge/) with guardrails, RAG knowledge, routing, connectors, sandboxes, skills, and telephony wired in by default.",
+      "category": [
+        "AI agent infrastructure",
+        "voice/multimodal agents",
+        "product building blocks"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.4,
+      "maturity": "emerging",
+      "integration_effort": "medium",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0 core is permissive; full chat/voice/video infrastructure still generally runs through a GetStream account even when self-hosting the agent logic — confirm the exact self-host boundary (it explicitly supports self-hosting the open-source Go stack and open-weight models, or using the hosted free tier) before committing to a vendor-free path.",
+      "deployment": [
+        "Go backend (self-hosted or GetStream-hosted)",
+        "SDKs across 7 server languages",
+        "client SDKs for 5 platforms"
+      ],
+      "interfaces": [
+        "REST/SDK",
+        "CLI (getstream agents init/test)",
+        "folder-based agent config"
+      ],
+      "use_cases": [
+        "Bootstrapping a text/voice/video AI assistant feature for a product without hand-wiring telephony, routing, and guardrails separately",
+        "A Node/React-reachable voice-agent backend if a product ever needs 'call and talk to an AI' rather than just chat",
+        "Studying its folder-based agent-definition convention (agent.yaml/routing.yaml/guardrail.md) as a pattern for a simpler internal agent-config format"
+      ],
+      "product_opportunities": [
+        "Directly usable as the backend for a voice/video AI-assistant add-on to an existing SaaS product (e.g. an MSSP portal's AI intake call handler)"
+      ],
+      "agent_opportunities": [
+        "Ships its own SKILL.md (getstream.io/SKILL.md) so Claude/Cursor/Lovable can scaffold a Stream Agents integration directly"
+      ],
+      "alternatives": [
+        "Rolling telephony/voice manually with Twilio + a model API",
+        "LiveKit Agents (not evaluated this run)",
+        "Vapi / Bland (commercial, not open-source)"
+      ],
+      "why_it_matters": "Bundles the parts of voice/video AI agents that are tedious and easy to get wrong (edge audio forwarding, telephony, routing, guardrails) from a vendor with a decade of chat/video-infra track record, not a weekend project.",
+      "why_not_build_it_myself": "Low-latency audio forwarding and multi-provider voice/video plumbing is a specialized, time-consuming build; this gives a working path in a day per its own framing.",
+      "risks": [
+        "Pre-1.0 (v0.9.0) and recently rewritten from Python to Go — API surface may still shift",
+        "Full capability likely still leans on GetStream's hosted chat/video infra for some pieces even when 'self-hosting'; verify costs and limits before committing a client-facing feature to it"
+      ],
+      "first_seen": "2026-12-09",
+      "last_reviewed": "2026-12-09",
+      "last_meaningful_update": "2026-12-09",
+      "current_version": "v0.9.0",
+      "latest_release_date": "2026-12-08",
+      "source_links": [
+        "https://github.com/GetStream/Agents",
+        "https://getstream.io/agents/docs/self-hosting/",
+        "https://getstream.io/agents/pricing/"
+      ],
+      "aliases": [
+        "Stream Agents"
+      ],
+      "notes": "GitHub API verified: Apache-2.0, 8,236 stars, 709 forks, 48 subscribers, 114 open issues, created 2025-08-11, pushed 2026-12-09, not archived.",
+      "acted_on": false
+    },
+    {
+      "name": "node9",
+      "slug": "node9-agent-access-control",
+      "repo_url": "https://github.com/node9-ai/node9-proxy",
+      "website": "https://node9.ai",
+      "description": "Access control for AI agents: a CLI proxy that allows, blocks, or holds for approval every tool call an agent makes against Slack, GitHub, email, a database, the filesystem, or cloud metadata endpoints, plus a drop-in GitHub Action that scans pull requests for agent-configuration risk and a team-wide OWASP Agentic Top 10 report. Works across Claude Code, Codex CLI, Antigravity, GitHub Copilot CLI, Gemini CLI, Grok Build/Cursor, Windsurf, VS Code, Claude Desktop, Opencode, Pi, Hermes Agent, and any MCP server.",
+      "category": [
+        "AI agent infrastructure",
+        "agent security",
+        "CI/CD"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.6,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0 — permissive, safe to embed or offer as part of a service.",
+      "deployment": [
+        "npm/brew CLI",
+        "GitHub Action",
+        "local proxy"
+      ],
+      "interfaces": [
+        "CLI",
+        "GitHub Action",
+        "PR comment/check"
+      ],
+      "use_cases": [
+        "Guarding a daily Claude Code/Codex session against destructive or data-exfiltrating tool calls (cloud metadata reads, unexpected .env access) with inline approve/deny",
+        "Dropping the GitHub Action into CI to flag risky agent configuration a PR introduces, with no account or secret required",
+        "Producing a single team-wide OWASP Agentic Top 10 report across every agent and machine — directly relevant to an MSSP's own internal agent governance story"
+      ],
+      "product_opportunities": [
+        "Could be referenced or white-labeled as part of an MSSP security-portal offering around 'AI agent governance' for clients adopting coding agents"
+      ],
+      "agent_opportunities": [
+        "Is itself the agent-governance layer — not something to wrap, something to point other agents through"
+      ],
+      "alternatives": [
+        "Destructive Command Guard / dcg (already catalogued, narrower shell-command-blocking scope)",
+        "Prismor (already catalogued, broader agent-runtime security scope)",
+        "The already-flagged-saturated agent-credential-proxy niche (phantom-secrets/gatehouse/nokey, all previously rejected)"
+      ],
+      "why_it_matters": "Differentiates from the already-saturated agent-credential-proxy niche via a static CI-time PR scanner (catches risky agent config before it merges, not just at runtime) plus an explicit OWASP Agentic Top 10 mapping and a published benchmark claim (AgentVerdict 'top balanced score 81.9%', not independently verified this run).",
+      "why_not_build_it_myself": "Mapping tool-call risk across a dozen-plus agent harnesses to one policy model, and keeping a GitHub Action in sync with it, is ongoing maintenance work this already does with OpenSSF Scorecard and Best Practices badges as credibility signals.",
+      "risks": [
+        "Small project (227 stars, 0 subscribers) despite the credibility badges — not yet a settled de facto standard",
+        "The 'AgentVerdict top balanced score' benchmark is self-published; treat as a claim to verify independently rather than settled fact",
+        "Niche (agent tool-call access control) already has several prior entrants in this catalog's rejection history for weaker differentiation — revisit if it stalls"
+      ],
+      "first_seen": "2026-12-09",
+      "last_reviewed": "2026-12-09",
+      "last_meaningful_update": "2026-12-09",
+      "current_version": "v2.86.0",
+      "latest_release_date": "2026-12-09",
+      "source_links": [
+        "https://github.com/node9-ai/node9-proxy",
+        "https://node9.ai/docs",
+        "https://www.npmjs.com/package/node9-ai"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: Apache-2.0, 227 stars, 21 forks, 0 subscribers, 0 open issues, created 2026-02-27, pushed 2026-12-09, not archived. npm registry confirms node9-ai v2.86.0.",
+      "acted_on": false
+    },
+    {
+      "name": "unslop-anything",
+      "slug": "unslop-anything-ui-skill",
+      "repo_url": "https://github.com/erkamyaman/unslop-anything",
+      "website": "https://www.npmjs.com/package/unslop-anything",
+      "description": "An agent skill (npx unslop-anything, then '/unslop-anything review my app') that reviews a running app's UI for tells that it was AI-generated — purple gradients, sparkle icons, generic stat-row dashboards, invented copy, silent empty/error states — and has the coding agent fix them. Works in Claude Code, Codex, Cursor, OpenCode, Gemini CLI, and GitHub Copilot, on mobile apps, web apps, and websites.",
+      "category": [
+        "developer productivity",
+        "agent skills",
+        "small utility"
+      ],
+      "status": "USE NOW",
+      "relevance_score": 7.3,
+      "maturity": "experimental",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "MIT — fully permissive.",
+      "deployment": [
+        "npx CLI / agent skill",
+        "no server, no persistent install required"
+      ],
+      "interfaces": [
+        "CLI",
+        "coding-agent skill (Claude Code/Codex/Cursor/OpenCode/Gemini CLI/Copilot)"
+      ],
+      "use_cases": [
+        "Running a pass over a vibe-coded MVP or internal tool before showing it to a client or user, to strip the generic-AI visual tells",
+        "A pre-ship checklist step for any UI a coding agent generated largely unsupervised",
+        "Mobile-app and website variants of the same check, not just desktop web"
+      ],
+      "product_opportunities": [],
+      "agent_opportunities": [
+        "Itself a coding-agent skill — directly runnable inside an existing Claude Code workflow with no separate tool to adopt"
+      ],
+      "alternatives": [
+        "Manual design review",
+        "No direct open-source equivalent found this run"
+      ],
+      "why_it_matters": "A concrete, demonstrated before/after run against a real open-source app (QuizHub) dropped detector findings from 39 to 0 on one screen and fixed a silently-failing empty state — not just a claim.",
+      "why_not_build_it_myself": "Cataloguing the specific visual and copy patterns that read as 'AI-generated' and turning them into an actionable agent prompt is exactly the kind of fiddly, ongoing taxonomy work worth borrowing rather than redoing.",
+      "risks": [
+        "One month old (created 2026-11-09); low subscriber count (3) though forks (319) and open issues (78) suggest genuine usage rather than inflated stars",
+        "Heuristic/taste-based detection — will need spot-checking against false positives on an intentionally minimal design"
+      ],
+      "first_seen": "2026-12-09",
+      "last_reviewed": "2026-12-09",
+      "last_meaningful_update": "2026-12-09",
+      "current_version": "3.5.0",
+      "latest_release_date": "unclear based on available documentation (npm shows 3.5.0, no GitHub release tags checked)",
+      "source_links": [
+        "https://github.com/erkamyaman/unslop-anything",
+        "https://www.npmjs.com/package/unslop-anything"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: MIT, 3,455 stars, 319 forks, 3 subscribers, 78 open issues, created 2026-11-09, pushed 2026-12-09, not archived. npm registry confirms unslop-anything v3.5.0, license MIT.",
       "acted_on": false
     }
   ]
