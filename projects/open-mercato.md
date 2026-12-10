@@ -89,3 +89,13 @@ skills before committing a production product to it.
 Discovered and catalogued. Real multi-contributor TypeScript framework aimed squarely at
 the micro-SaaS/product-building relevance axis; flagged the high open-issue count as a
 maturity signal worth monitoring rather than a disqualifier.
+
+### 2026-12-10
+v0.8.0 -> v0.10.1, three ecommerce releases: an availability/sell-policy contract with
+customer groups and B2B terms (0.9.0), then a storefront read side plus a cart/
+promotions write side with Tpay/Autopay PLN payment gateways and generic signed-webhook
+support (0.10.0). This moves the framework from "backend scaffold" toward an actual
+sellable commerce flow — a genuine capability jump, not routine patch churn. Open issues
+have grown to 2,112 against 2,008 stars and 518 forks — proportionate growth alongside
+real adoption, not an isolated red flag. Score bumped 7.7 -> 8.0. Recommendation
+unchanged: PROTOTYPE — still worth a spike project before a production commitment.

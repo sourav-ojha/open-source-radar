@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "projects": [
     {
       "name": "Xberg",
@@ -6603,7 +6603,7 @@
         "developer productivity"
       ],
       "status": "PROTOTYPE",
-      "relevance_score": 7.7,
+      "relevance_score": 8.0,
       "maturity": "emerging",
       "integration_effort": "high",
       "license": "MIT",
@@ -6641,17 +6641,17 @@
         "Young (created Sept 2025) relative to the architectural commitment it asks for"
       ],
       "first_seen": "2026-09-24",
-      "last_reviewed": "2026-09-24",
-      "last_meaningful_update": "2026-09-24",
-      "current_version": "v0.8.0",
-      "latest_release_date": "2026-09-18",
+      "last_reviewed": "2026-12-10",
+      "last_meaningful_update": "2026-12-10",
+      "current_version": "v0.10.1",
+      "latest_release_date": "2026-11-25",
       "source_links": [
         "https://github.com/open-mercato/open-mercato",
         "https://www.openmercato.com/",
         "https://demo.openmercato.com"
       ],
       "aliases": [],
-      "notes": "Quick start is `npx @open-mercato/starter`; requires Docker/Rancher Desktop for infra containers (Postgres, Redis, Meilisearch).",
+      "notes": "Quick start is `npx @open-mercato/starter`; requires Docker/Rancher Desktop for infra containers (Postgres, Redis, Meilisearch). 2026-12-10: v0.8.0->v0.10.1 shipped three ecommerce releases: an availability/sell-policy contract with customer groups and B2B terms (0.9.0), and a full storefront read side plus cart/promotions write side with Tpay/Autopay PLN payment gateways and generic signed-webhook support (0.10.0) — a genuine capability jump from backend scaffold toward an actual sellable commerce flow, not routine patch churn.",
       "acted_on": false
     },
     {
@@ -21160,7 +21160,7 @@
         "AI & agent infrastructure"
       ],
       "status": "PROTOTYPE",
-      "relevance_score": 8.6,
+      "relevance_score": 8.7,
       "maturity": "mature",
       "integration_effort": "medium",
       "license": "Apache-2.0",
@@ -21202,16 +21202,16 @@
         "Vendor-adjacent project funding a managed offering - watch for feature-gating over time"
       ],
       "first_seen": "2026-11-19",
-      "last_reviewed": "2026-11-19",
-      "last_meaningful_update": "2026-11-19",
-      "current_version": "v1.10.0",
-      "latest_release_date": "2026-11-17",
+      "last_reviewed": "2026-12-10",
+      "last_meaningful_update": "2026-12-10",
+      "current_version": "v1.11.1",
+      "latest_release_date": "2026-11-24",
       "source_links": [
         "https://github.com/hookdeck/outpost",
         "https://hookdeck.com/docs/outpost"
       ],
       "aliases": [],
-      "notes": "GitHub API verified: Apache-2.0, 1,086 stars, 8 subscribers, 79 forks, pushed_at 2026-11-19 (active), created 2024-08-21. ~10 regular contributors beyond the two leads (leggetter 632, alexluong 579, alexbouchardd 113 commits). Latest release v1.10.0 published 2026-11-17.",
+      "notes": "GitHub API verified: Apache-2.0, 1,086 stars, 8 subscribers, 79 forks, pushed_at 2026-11-19 (active), created 2024-08-21. ~10 regular contributors beyond the two leads (leggetter 632, alexluong 579, alexbouchardd 113 commits). Latest release v1.10.0 published 2026-11-17. 2026-12-10: v1.10.0->v1.11.1 shipped a real multi-tenant security fix (tenant/destination/event IDs are now escaped in Redis keys, closing a collision risk for IDs containing %, :, { or }) plus new capability: encrypted-at-rest 'Secret Headers' custom webhook headers and cross-account AWS SQS publishing via an assumed IAM role.",
       "acted_on": false
     },
     {
@@ -26415,6 +26415,346 @@
       ],
       "aliases": [],
       "notes": "GitHub API verified: MIT, 3,455 stars, 319 forks, 3 subscribers, 78 open issues, created 2026-11-09, pushed 2026-12-09, not archived. npm registry confirms unslop-anything v3.5.0, license MIT.",
+      "acted_on": false
+    },
+    {
+      "name": "bunqueue",
+      "slug": "bunqueue-job-queue",
+      "repo_url": "https://github.com/egeominotti/bunqueue",
+      "website": "https://bunqueue.dev/",
+      "description": "MIT job queue and workflow engine for Bun, with polyglot producer/worker SDKs (Node, Deno, Python, Go, Rust, Cloudflare Workers). SQLite/WAL by default, PostgreSQL 17-19 for multi-broker HA, no Redis required. Purpose-built for AI/LLM/GPU workloads: weighted token-per-minute rate limits, GPU capability-tag routing, overflow tiers, live SSE token streaming, durable sagas, and a native 79-tool MCP server.",
+      "category": [
+        "product building blocks",
+        "job queues",
+        "AI & agent infrastructure"
+      ],
+      "status": "USE NOW",
+      "relevance_score": 8.1,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, verified via GitHub API license field. No restrictions on commercial use, SaaS deployment, or embedding.",
+      "deployment": [
+        "npm package (embedded in Bun)",
+        "single binary (curl installer)",
+        "docker (alpine/debian/slim/distroless)",
+        "docker-compose for Postgres HA"
+      ],
+      "interfaces": [
+        "library (Bun/TypeScript, embedded)",
+        "REST/HTTP server",
+        "CLI (bunqueue start)",
+        "MCP server (79 tools)",
+        "SSE streaming"
+      ],
+      "use_cases": [
+        "Queueing LLM API calls with weighted TPM rate limits instead of hand-rolled token-bucket code",
+        "Routing GPU-bound jobs to workers tagged by capability (model size, VRAM) across a small GPU fleet",
+        "Background job queue for a Node/Bun backend that wants to avoid running Redis just for a queue",
+        "Cross-language worker fan-out (Python/Go/Rust workers consuming from one Bun-hosted queue) for a polyglot product",
+        "Durable multi-step sagas for AI-agent workflows that must survive a worker crash mid-task"
+      ],
+      "product_opportunities": [
+        "Backbone queue for a micro-SaaS that brokers LLM/GPU capacity to end users",
+        "Could be embedded as the job layer inside an internal admin tool or agent-orchestration product without adding Redis as a dependency"
+      ],
+      "agent_opportunities": [
+        "Ships a native MCP server (79 tools) for queue/job inspection and control directly from a coding agent or orchestrator",
+        "SSE token streaming makes it a plausible transport layer for streaming LLM responses through a durable queue rather than a raw HTTP call"
+      ],
+      "alternatives": [
+        "BullMQ/Bull (Node/Redis, mainstream, assumed known) — bunqueue's main pitch is removing the Redis dependency for small/self-hosted deployments while keeping a similar Queue/Worker API shape",
+        "Sidequest (already catalogued, Postgres-backed, USE NOW) — Sidequest is a more general-purpose durable job queue; bunqueue differentiates on Bun-native embedding, SQLite-first zero-infra mode, and purpose-built AI/GPU routing (TPM limits, capability tags) that Sidequest does not offer",
+        "workhorse (stablemates/workhorse, reviewed same run, held to Worth Watching) — Postgres-only, transactional-enqueue-focused; bunqueue trades that transactional guarantee for broker flexibility (SQLite or Postgres) and AI-specific routing features"
+      ],
+      "why_it_matters": "Most Node/Bun background-job options assume Redis. bunqueue's SQLite-WAL default removes that infra dependency for a self-hosted or early-stage product, while its weighted-TPM and GPU-capability routing are purpose-built for exactly the AI/agent workloads on Sourav's primary relevance axis, not bolted onto a generic queue after the fact.",
+      "why_not_build_it_myself": "Correctly implementing weighted token-bucket rate limiting across workers, GPU-tag-aware dispatch, durable sagas, and a cross-language wire protocol is a multi-week project; here it is a single npm install or Docker run.",
+      "risks": [
+        "Young project (created Jan 2026, ~10 months old) — 602 stars but only 2 subscribers and 19 forks, so real external adoption is still thin despite the engagement ratio looking organic (not inflated)",
+        "Bun runtime is required for the server/embedded mode; cross-language workers connect over the wire protocol and do not need Bun themselves, but the control plane does",
+        "Multi-broker Postgres HA mode is newer than the SQLite single-broker mode and likely has less production mileage"
+      ],
+      "first_seen": "2026-12-10",
+      "last_reviewed": "2026-12-10",
+      "last_meaningful_update": "2026-12-10",
+      "current_version": "v2.9.26",
+      "latest_release_date": "2026-12-05",
+      "source_links": [
+        "https://github.com/egeominotti/bunqueue",
+        "https://bunqueue.dev/",
+        "https://www.npmjs.com/package/bunqueue"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: MIT license, 602 stars, 19 forks, 2 subscribers, 0 open issues, created 2026-01-28, pushed 2026-12-09. 4 real contributors (egeominotti, simontong, mikemikimike, motopods) beyond the primary author — not a solo-AI-driven-development signature. npm package 'bunqueue' confirms Docker tag 2.9.26 matches latest GitHub release v2.9.26.",
+      "acted_on": false
+    },
+    {
+      "name": "QueryHub",
+      "slug": "queryhub-sql-approval-audit",
+      "repo_url": "https://github.com/ahmetrende/database-queryhub",
+      "website": "",
+      "description": "Per-query approval workflow for production databases: a developer submits a SQL statement via Slack or a web UI, a DBA approves that exact statement, and QueryHub executes it under a credential tier (RO/RW/DDL) matched to its classification. Masks PII in results, delivers them as a CSV, and audits every decision. Supports PostgreSQL and SQL Server (read/write) plus Amazon Athena and ClickHouse (read-only).",
+      "category": [
+        "product building blocks",
+        "audit logs",
+        "secrets management",
+        "developer productivity"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.8,
+      "maturity": "experimental",
+      "integration_effort": "medium",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0, verified via GitHub API and README badge. No enterprise tier or feature gating — the author explicitly contrasts this with Bytebase/Teleport, where the equivalent approval workflow is paid.",
+      "deployment": [
+        "self-hosted (docker)",
+        "python package (3.11/3.12)"
+      ],
+      "interfaces": [
+        "Slack bot (/sql)",
+        "web UI",
+        "REST API (implied by web panel)"
+      ],
+      "use_cases": [
+        "Letting developers run ad-hoc production SQL queries without holding a standing production credential",
+        "Giving a DBA or security lead a per-statement approval gate instead of provisioning broad read-only roles 'just for this report'",
+        "Auditing every production data access with the exact statement, reason, and approver recorded",
+        "A paved path for AI agents that currently get handed raw database credentials to answer ad-hoc questions"
+      ],
+      "product_opportunities": [
+        "Directly reusable as a feature inside an MSSP/security-admin-portal SaaS: per-query approval plus a full audit trail is exactly the kind of governance control such a portal would want to offer or resell to clients",
+        "Could be white-labeled as a compliance add-on for teams that need SOC2/ISO-style evidence of controlled production data access without buying Bytebase/Teleport Enterprise"
+      ],
+      "agent_opportunities": [
+        "Positions itself explicitly as the right shape for AI agents that need database access: the agent submits, a human approves, nothing is ever handed a standing credential",
+        "Could be wrapped as an MCP tool so a coding agent requests data through the same approval gate instead of being given a connection string"
+      ],
+      "alternatives": [
+        "Bytebase — governs schema *migrations* via GitOps review, not ad-hoc queries; its per-query approval and custom workflows are Enterprise-only",
+        "Teleport — brokers and records *sessions*, not individual statements; cannot tell a SELECT from a DROP",
+        "Hand-rolled Slack bot + spreadsheet process — the status quo this replaces at most small/mid orgs, with no audit trail and role creep over time"
+      ],
+      "why_it_matters": "This is the specific gap the README's own comparison table identifies: query-level (not session-level, not migration-level) approval, done without an enterprise license. For a security-admin-portal product, 'who ran what SQL against production, approved by whom' is a sellable compliance feature, not just an internal nicety.",
+      "why_not_build_it_myself": "Correct SQL classification (RO/RW/DDL) across four engines, PII masking, a credential-tier execution model, and an audit log that survives review are each real engineering effort; the project also documents disaster recovery, key rotation, and a known-limitations file that most internal builds would skip.",
+      "risks": [
+        "Self-described 'experimental/early' by the author: 'do not expose it to the internet', interfaces/schema may change",
+        "Single maintainer against funded competitors (Bytebase, Teleport) — explicitly disclosed in the README, not inferred",
+        "No HA (one process, one host) and only 4 database engines, two of which (Athena, ClickHouse) are read-only",
+        "0 subscribers / 2 forks at review time — no external validation yet beyond the author's own stated production use"
+      ],
+      "first_seen": "2026-12-10",
+      "last_reviewed": "2026-12-10",
+      "last_meaningful_update": "2026-12-10",
+      "current_version": "v1.0.38",
+      "latest_release_date": "2026-10-25",
+      "source_links": [
+        "https://github.com/ahmetrende/database-queryhub"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: Apache-2.0, 30 stars, 2 forks, 0 subscribers, 0 open issues, created 2026-07-31, pushed 2026-12-10. README's own comparison table against Bytebase and Teleport, plus a documented KNOWN_LIMITATIONS.md and ROADMAP.md, is unusually honest for a 30-star repo — treated as a credibility signal rather than a red flag. Secondary relevance: directly applicable to Sourav's MSSP security-admin-portal SaaS context per AGENT.md section 0.",
+      "acted_on": false
+    },
+    {
+      "name": "Superposition",
+      "slug": "superposition-context-aware-config",
+      "repo_url": "https://github.com/juspay/superposition",
+      "website": "https://superposition.juspay.io",
+      "description": "Context-aware configuration management platform from Juspay (the Indian payments/fintech engineering org behind Hyperswitch): defines typed defaults plus context/dimension-scoped overrides (per environment, tenant, region, device), with staggered rollouts, versioned configs, experimentation, and a full audit trail of who changed what and why. Feature flags are one use of it, not the core model. OpenFeature-compatible; Rust core with Postgres/Redis.",
+      "category": [
+        "product building blocks",
+        "feature flags",
+        "AI & agent infrastructure"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.5,
+      "maturity": "mature",
+      "integration_effort": "medium",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0, verified via GitHub API license field and repo badge. No restrictions on commercial or SaaS use.",
+      "deployment": [
+        "docker (demo image)",
+        "self-hosted (podman/docker compose + Postgres/Redis)",
+        "nix dev shell"
+      ],
+      "interfaces": [
+        "REST API",
+        "OpenFeature-compatible SDKs",
+        "webhooks",
+        "admin web UI"
+      ],
+      "use_cases": [
+        "Replacing scattered environment variables and one-off if/switch config logic with typed, auditable, context-scoped configuration",
+        "Per-tenant or per-region behavior (pricing, routing, retry ladders) without a redeploy",
+        "Staggered/canary rollout of a config change with an audit trail of who approved it and why",
+        "Centralizing LLM/AI application config (model choice, prompt version, temperature) so it changes by context instead of being hardcoded per call site",
+        "Payments/fintech decisioning logic (routing, risk thresholds) that needs controlled, revertible rollout — Juspay's own stated use case"
+      ],
+      "product_opportunities": [
+        "Could back a config/experimentation layer for a SaaS product without hand-rolling an admin UI, audit log, and rollout mechanism",
+        "Fits as the control plane for any product that needs safe, auditable runtime behavior changes (pricing rules, feature gating, AI prompt tuning) across tenants"
+      ],
+      "agent_opportunities": [
+        "OpenFeature-compatible, so an agent orchestration layer could read context-scoped config for model/prompt selection through a standard interface rather than a bespoke one",
+        "Audit trail (who/what/when/why) is useful groundwork for an agent-driven ops workflow that needs to explain why a config value is what it is"
+      ],
+      "alternatives": [
+        "LaunchDarkly / go-feature-flag / Flagsmith-style feature-flag tools (assumed known / already noted in prior runs) — these model boolean/variant flags; Superposition models typed, cascading, context-aware configuration more broadly, with feature flags as a special case",
+        "Unleash (mainstream, assumed known) — similar self-hosted pitch but narrower (flags, not general config) scope",
+        "Bucketeer (bucketeer-io/bucketeer, CNCF Sandbox, also surfaced this run) — a more conventional feature-flag + A/B-testing platform; Superposition's cascading-context model and payments/AI-config framing is the differentiator, at the cost of a heavier Rust/Postgres/Redis stack"
+      ],
+      "why_it_matters": "Avoids the common failure mode of feature-flag sprawl (dozens of overlapping boolean flags) by modeling configuration as cascading context dimensions with one default and typed overrides, backed by a real production fintech org's own usage (payment routing, AI config, k8s staggered releases) rather than a generic demo.",
+      "why_not_build_it_myself": "A typed config schema, cascading override resolution across multiple dimensions, staged rollout/experimentation, and a full audit trail together are a substantial internal platform project; this ships all of it with OpenFeature compatibility already wired in.",
+      "risks": [
+        "Rust + Postgres + Redis stack is heavier to stand up than a single-binary feature-flag tool — Medium integration effort, not Low",
+        "110 open issues against 443 stars/9 subscribers is a moderately high ratio; not flagged as inflated engagement (healthy 55 forks, active Discord/Slack, 2+ years of history) but worth a second look before deep production dependency",
+        "Documentation is split across a docs site, DeepWiki, and Context7 — verify claims against the actual docs site rather than the AI-generated wiki mirrors"
+      ],
+      "first_seen": "2026-12-10",
+      "last_reviewed": "2026-12-10",
+      "last_meaningful_update": "2026-12-10",
+      "current_version": "v0.121.1",
+      "latest_release_date": "2026-12-09",
+      "source_links": [
+        "https://github.com/juspay/superposition",
+        "https://superposition.juspay.io"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: Apache-2.0, 443 stars, 55 forks, 9 subscribers, 110 open issues, created 2024-04-18, pushed 2026-12-10. From Juspay, a known Indian payments-infrastructure engineering org (Hyperswitch). Multi-contributor, real org backing — not a solo-maintainer signal.",
+      "acted_on": false
+    },
+    {
+      "name": "ygo",
+      "slug": "ygo-pure-go-yjs-crdt",
+      "repo_url": "https://github.com/reearth/ygo",
+      "website": "",
+      "description": "Pure-Go implementation of Yjs, the CRDT framework for real-time collaborative editing, binary-compatible with the JavaScript Yjs and Rust yrs reference implementations (byte-for-byte on both V1 and V2 wire formats, verified by a cross-language conformance suite and differential fuzzer in CI). Ships a Hocuspocus-compatible WebSocket server with Redis-backed horizontal clustering, versioned persistence (including a CGo-free SQLite store), and native iOS/Android embedding via gomobile.",
+      "category": [
+        "product building blocks",
+        "realtime",
+        "CRDTs",
+        "collaboration"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.2,
+      "maturity": "emerging",
+      "integration_effort": "medium",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, verified via GitHub API license field. No restrictions on commercial use or embedding.",
+      "deployment": [
+        "library (Go)",
+        "single binary (ygo-server)",
+        "mobile library (iOS/Android via gomobile)"
+      ],
+      "interfaces": [
+        "Go library",
+        "Hocuspocus-compatible WebSocket protocol",
+        "HTTP sync (pull/push state-vector diffs)",
+        "gomobile bindings"
+      ],
+      "use_cases": [
+        "Standing up a real-time collaborative-editing backend (shared text, rich text, maps, arrays) for a product feature without running a Node.js/Hocuspocus server",
+        "Adding collaborative editing to a mobile app directly on-device (iOS/Android) without embedding a JS runtime",
+        "Horizontally scaling a Yjs-based collaboration backend across instances via the Redis cluster relay, where the reference Hocuspocus server would need a different scaling story",
+        "A drop-in WebSocket server for an existing Yjs-based frontend (e.g. Tiptap, BlockNote) that wants a Go-based backend instead of Node"
+      ],
+      "product_opportunities": [
+        "Collaboration backend for any product feature needing shared documents/whiteboards/forms, deployed as a single Go binary alongside an existing Go/infra stack",
+        "Could back a note-taking, document-editing, or admin-panel collaborative-editing feature without adopting a Node-based collaboration stack"
+      ],
+      "agent_opportunities": [
+        "Not agent-specific, but a durable, horizontally-scaled CRDT store is a reasonable substrate for multi-agent shared-state coordination (agents editing a shared plan/document concurrently)"
+      ],
+      "alternatives": [
+        "Hocuspocus (ueberdosis/hocuspocus, mainstream Node/Yjs backend, assumed known) — the reference JS implementation; ygo targets the same protocol but removes the Node/V8 runtime dependency and adds native mobile embedding",
+        "yrs (Rust Yjs port, mainstream) — ygo is wire-compatible with yrs and interops with it directly; choose yrs if the rest of the stack is already Rust, ygo if it is Go",
+        "Y-Sweet / Liveblocks-style hosted CRDT backends (not evaluated this run) — ygo is the self-hosted, no-SaaS-fee alternative at the cost of operating it yourself"
+      ],
+      "why_it_matters": "Most Yjs backend tooling assumes a Node.js server. ygo makes the same CRDT protocol usable from a Go backend (fits AWS Lambda/ECS Go services better than embedding Node) and, uniquely, lets the same library run natively inside an iOS/Android app without a JS engine — relevant if a mobile client ever needs offline-capable collaborative editing.",
+      "why_not_build_it_myself": "A byte-compatible CRDT reimplementation with correct conflict resolution, verified against the reference implementation via differential fuzzing, plus a clustered WebSocket server with versioned persistence, is a multi-month project; here it is a tested library plus a turnkey server binary.",
+      "risks": [
+        "Relatively young for its claims (created April 2025, ~1.8 years), 76 stars/4 subscribers — real but modest adoption; 78 open issues against that size is worth checking before depending on it for a production collaboration feature",
+        "Requires comfort with Go for anything beyond running the prebuilt ygo-server binary; Sourav's stack lists Go as 'a little' experience",
+        "Redis-backed cluster relay introduces an extra moving part if horizontal scaling is actually needed; single-instance use avoids this"
+      ],
+      "first_seen": "2026-12-10",
+      "last_reviewed": "2026-12-10",
+      "last_meaningful_update": "2026-12-10",
+      "current_version": "v1.59.1",
+      "latest_release_date": "2026-12-10",
+      "source_links": [
+        "https://github.com/reearth/ygo",
+        "https://pkg.go.dev/github.com/reearth/ygo"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: MIT, 76 stars, 25 forks, 4 subscribers, 78 open issues, created 2025-04-02, pushed 2026-12-10. Backed by Re:Earth, an established open-source geospatial-CMS org (not a solo account) — 10 distinct contributors visible including reearth-app[bot]. Healthy fork:star ratio for a CRDT library of this size.",
+      "acted_on": false
+    },
+    {
+      "name": "Hookaido",
+      "slug": "hookaido-webhook-gateway",
+      "repo_url": "https://github.com/nuetzliches/hookaido",
+      "website": "https://nuetzliches.github.io/hookaido/",
+      "description": "Self-hosted webhook infrastructure as a single Go binary: receives webhooks at the edge, queues them durably (SQLite/WAL or PostgreSQL), and delivers them via pull (DMZ-safe), push, or subprocess exec, with exponential-backoff retries, a dead-letter queue, and built-in HMAC-SHA256 verification with replay protection and secret rotation. Caddyfile-style config with hot reload; includes a read/write MCP server and a VS Code extension for the config format.",
+      "category": [
+        "product building blocks",
+        "webhooks",
+        "developer productivity"
+      ],
+      "status": "USE NOW",
+      "relevance_score": 7.1,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0, verified via GitHub API license field. No restrictions on commercial use, SaaS deployment, or embedding.",
+      "deployment": [
+        "single binary (no Go required)",
+        "docker (ghcr.io image, pinnable tags)",
+        "built from source"
+      ],
+      "interfaces": [
+        "HTTP ingress",
+        "Pull API (DMZ-safe)",
+        "push dispatcher",
+        "subprocess exec",
+        "Admin API",
+        "MCP server",
+        "VS Code extension (config syntax)"
+      ],
+      "use_cases": [
+        "Receiving GitHub/Stripe/Shopify webhooks behind a firewall without opening an inbound hole, via pull-mode consumption from internal services",
+        "Durably absorbing webhook bursts so a downstream service outage doesn't lose events",
+        "Triggering local deploy scripts or CI jobs from webhook events via the subprocess-exec channel type",
+        "Centralizing webhook signature verification (HMAC, replay protection, secret rotation) instead of re-implementing it per integration"
+      ],
+      "product_opportunities": [
+        "Could be the webhook-ingestion layer bundled into a self-hosted product that needs to receive third-party callbacks reliably without a managed queue service"
+      ],
+      "agent_opportunities": [
+        "Ships a role-gated MCP server for queue diagnostics and config inspection — usable directly by a coding agent debugging webhook delivery issues"
+      ],
+      "alternatives": [
+        "Outpost (hookdeck/outpost, already catalogued, PROTOTYPE 8.6) — Outpost is built for sending outbound webhooks *to your customers* at scale (multi-tenant delivery platform); Hookaido is built for safely receiving *inbound* webhooks from third parties into a DMZ-constrained network — adjacent but different directions of the same problem",
+        "pkdoddamani/hookarmor (surfaced same run, not catalogued) — a narrower DLQ/replay gateway scoped specifically to Stripe/Shopify; Hookaido is provider-agnostic and adds the DMZ-safe pull mode, hot reload, and a broader security feature set",
+        "ngrok / webhook.site-style tunneling tools (mainstream, assumed known) — fine for local dev, not a durable production ingestion layer"
+      ],
+      "why_it_matters": "The DMZ-safe pull mode (internal services fetch from the edge gateway instead of the edge gateway reaching inward) is a real, specific answer to 'how do I receive webhooks without opening an inbound firewall rule' that most webhook-receiver tutorials skip, packaged with the retry/DLQ/signature-verification plumbing that is usually hand-rolled per integration.",
+      "why_not_build_it_myself": "Durable at-least-once delivery, exponential backoff with jitter, a dead-letter queue, and HMAC verification with replay protection and rotation are each small but easy-to-get-subtly-wrong pieces; this bundles all of them behind one Caddy-style config file.",
+      "risks": [
+        "Thin adoption signal (14 stars, 3 forks, 0 subscribers) — 2-3 real contributors visible, not a one-person project, but still early",
+        "Single binary / Go 1.26+ required to build from source; most users will use the prebuilt binary or Docker image instead",
+        "Overlaps conceptually with the already-catalogued Outpost and the un-catalogued hookarmor — pick based on whether the need is inbound ingestion (Hookaido) or outbound delivery (Outpost)"
+      ],
+      "first_seen": "2026-12-10",
+      "last_reviewed": "2026-12-10",
+      "last_meaningful_update": "2026-12-10",
+      "current_version": "v2.15.3",
+      "latest_release_date": "2026-11-30",
+      "source_links": [
+        "https://github.com/nuetzliches/hookaido",
+        "https://nuetzliches.github.io/hookaido/"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: Apache-2.0, 14 stars, 3 forks, 0 subscribers, 4 open issues, created 2026-02-04, pushed 2026-12-07. Contributors: 7schmiede, p-i-p, plus dependabot — small but real team, not solo-AI-driven-development signature. Today's Small but High-Leverage Utility pick.",
       "acted_on": false
     }
   ]

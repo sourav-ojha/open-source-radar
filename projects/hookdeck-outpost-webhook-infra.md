@@ -93,3 +93,12 @@ USE NOW outright.
 ### 2026-11-19
 Discovered via GitHub topic search (`topic:webhooks`) during slot 2 (product
 infrastructure, APIs, backend components) discovery. Catalogued as PROTOTYPE, 8.6/10.
+
+### 2026-12-10
+v1.10.0 -> v1.11.1. A real multi-tenant security fix: tenant, destination and event IDs
+are now escaped in Redis keys, closing a collision risk for IDs containing `%`, `:`, `{`
+or `}` that could let one tenant's data collide with another's. Also added encrypted-at-
+rest "Secret Headers" for webhook destinations (for values like an `Authorization`
+token, masked in API responses) and cross-account AWS SQS publishing via an assumed IAM
+role. Score bumped 8.6 -> 8.7 for the security fix plus genuine new capability.
+Recommendation unchanged: PROTOTYPE.
