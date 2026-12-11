@@ -49,3 +49,13 @@ PROTOTYPE — worth trying on a real Postgres-backed project's next schema chang
 ## Change History
 ### 2026-10-09
 First catalogued. Slot 3 (developer utilities, debugging, testing) discovery run. GitHub API verified: Apache-2.0, 1056 stars, pushed 2026-09-20, not archived.
+
+### 2026-12-11
+Meaningful update: v1.13.1 -> v2.0.1. Added `CREATE TABLE ... INHERITS` (table
+inheritance) support and `CREATE TYPE ... AS RANGE` (range type) support — both previously
+unhandled Postgres DDL — plus the major-version-triggering change of moving ignore rules
+from `.pgschemaignore` into a new `pgschema.toml` config file. Also dozens of dump/diff
+correctness fixes since last review (partition attach/detach, default privileges,
+identity-column sequence options, composite-type attribute ordering). Score held at 8.7 —
+real new capability, but no change to adoption status; still PROTOTYPE pending a first
+real production trial.

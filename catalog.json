@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "projects": [
     {
       "name": "Xberg",
@@ -268,17 +268,17 @@
         "Postgres-only — no MySQL/other-dialect story"
       ],
       "first_seen": "2026-10-09",
-      "last_reviewed": "2026-10-09",
-      "last_meaningful_update": "2026-10-09",
-      "current_version": "v1.13.1",
-      "latest_release_date": "2026-09-20",
+      "last_reviewed": "2026-12-11",
+      "last_meaningful_update": "2026-12-11",
+      "current_version": "v2.0.1",
+      "latest_release_date": "2026-12-09",
       "source_links": [
         "https://github.com/pgplex/pgschema",
         "https://www.pgschema.com",
         "https://www.pgschema.com/blog/pgschema-postgres-declarative-schema-migration-like-terraform"
       ],
       "aliases": [],
-      "notes": "GitHub API verified: Apache-2.0, 1056 stars, 64 forks, pushed 2026-09-20, created 2025-06-08 (not brand new). Part of the pgplex suite (pgconsole, pgschema, pgtui, pgparser) built by Bytebase, an established open-source DB-governance company — reduces solo-maintainer risk. README demonstrates comprehensive Postgres DDL coverage: RLS policies, triggers (incl. constraint triggers), materialized views, custom aggregates, sequences, domains, column-level GRANT/REVOKE.",
+      "notes": "GitHub API verified: Apache-2.0, 1056 stars, 64 forks, pushed 2026-09-20, created 2025-06-08 (not brand new). Part of the pgplex suite (pgconsole, pgschema, pgtui, pgparser) built by Bytebase, an established open-source DB-governance company — reduces solo-maintainer risk. README demonstrates comprehensive Postgres DDL coverage: RLS policies, triggers (incl. constraint triggers), materialized views, custom aggregates, sequences, domains, column-level GRANT/REVOKE. UPDATE 2026-12-11: v1.13.1 -> v2.0.1 added CREATE TABLE ... INHERITS support, CREATE TYPE ... AS RANGE support, and moved ignore rules from .pgschemaignore into a new pgschema.toml config file (the trigger for the 2.0 major bump), plus dozens of dump/diff correctness fixes (partition handling, default privileges, identity sequence options). Score held at 8.7 — real new capability but no change to adoption status.",
       "acted_on": false
     },
     {
@@ -2679,7 +2679,7 @@
         "MCP tooling"
       ],
       "status": "USE NOW",
-      "relevance_score": 8.2,
+      "relevance_score": 8.4,
       "maturity": "emerging",
       "integration_effort": "low",
       "license": "MIT",
@@ -2717,17 +2717,17 @@
         "Go binary dependency, not a pure npm/JS install"
       ],
       "first_seen": "2026-09-08",
-      "last_reviewed": "2026-09-08",
-      "last_meaningful_update": "2026-09-08",
-      "current_version": "v0.21.0",
-      "latest_release_date": "2026-08-23",
+      "last_reviewed": "2026-12-11",
+      "last_meaningful_update": "2026-12-11",
+      "current_version": "v0.28.0",
+      "latest_release_date": "2026-12-11",
       "source_links": [
         "https://github.com/kerlenton/mcpsnoop",
         "https://pkg.go.dev/github.com/kerlenton/mcpsnoop",
         "https://github.com/marketplace/actions/mcpsnoop"
       ],
       "aliases": [],
-      "notes": "GitHub API verified: MIT, 347 stars, 34 forks, pushed_at 2026-08-26, archived:false, 10 contributors (kerlenton dominant at 110 commits).",
+      "notes": "GitHub API verified: MIT, 347 stars, 34 forks, pushed_at 2026-08-26, archived:false, 10 contributors (kerlenton dominant at 110 commits). UPDATE 2026-12-11: v0.21.0 -> v0.28.0 added session replay against every build of an MCP server (regression testing for server changes), multi-capture batch checks runnable in CI, OTLP trace-context joining over HTTP headers, Streamable-HTTP replay, and outputSchema-violation warnings. Score 8.2 -> 8.4.",
       "acted_on": false
     },
     {
@@ -3626,7 +3626,7 @@
         "developer productivity"
       ],
       "status": "PROTOTYPE",
-      "relevance_score": 8.0,
+      "relevance_score": 8.2,
       "maturity": "emerging",
       "integration_effort": "low",
       "license": "Apache-2.0",
@@ -3663,16 +3663,16 @@
         "Multiple promotional badges (Trendshift, Discord, MCP Toplist) alongside genuine supply-chain rigor (Sigstore-signed, SLSA level 3, OpenSSF Scorecard, VirusTotal-clean) — the engineering signals are real, but treat growth-rate claims with proportional skepticism"
       ],
       "first_seen": "2026-08-31",
-      "last_reviewed": "2026-08-31",
-      "last_meaningful_update": "2026-08-31",
-      "current_version": "v0.63.9",
-      "latest_release_date": "2026-08-30",
+      "last_reviewed": "2026-12-11",
+      "last_meaningful_update": "2026-12-11",
+      "current_version": "v0.64.13",
+      "latest_release_date": "2026-12-09",
       "source_links": [
         "https://github.com/zzet/gortex",
         "https://gortex.dev/"
       ],
       "aliases": [],
-      "notes": "GitHub API verified: Apache-2.0, 1,510 stars, created 2026-04-06, pushed_at 2026-08-31, not archived, 10 distinct contributors visible (not a single-person project), 60 open issues.",
+      "notes": "GitHub API verified: Apache-2.0, 1,510 stars, created 2026-04-06, pushed_at 2026-08-31, not archived, 10 distinct contributors visible (not a single-person project), 60 open issues. UPDATE 2026-12-11: v0.63.9 -> v0.64.13 closed five real security advisories (repo-local-config command execution, DNS-rebinding against local HTTP listeners, agent writes to Git metadata, home-directory tracking, reads through symlinks outside the repo) and, in v0.64.13, turned off-by-default any language server that can run a project's own build code (sourcekit-lsp, C# servers, etc.) given the RCE risk of an agent having access to Gortex. Also meaningful performance work (symbol-search writes per edit ~185->~5, edit-ack p95 roughly halved at 1 editor). Score 8.0 -> 8.2.",
       "acted_on": false
     },
     {
@@ -15452,7 +15452,7 @@
         "architecture pattern"
       ],
       "status": "STUDY",
-      "relevance_score": 7.0,
+      "relevance_score": 7.2,
       "maturity": "experimental",
       "integration_effort": "low",
       "license": "MIT",
@@ -15488,15 +15488,15 @@
         "Exploration can allocate heavily; README itself warns to raise GOGC and bound search depth"
       ],
       "first_seen": "2026-10-27",
-      "last_reviewed": "2026-10-27",
-      "last_meaningful_update": "2026-10-27",
-      "current_version": "v0.9.0",
-      "latest_release_date": "2026-10-27",
+      "last_reviewed": "2026-12-11",
+      "last_meaningful_update": "2026-12-11",
+      "current_version": "v0.14.0",
+      "latest_release_date": "2026-12-02",
       "source_links": [
         "https://github.com/k1LoW/detest"
       ],
       "aliases": [],
-      "notes": "0 stars, 2 forks, 0 subscribers, 4 open issues; created 2026-10-02 by k1LoW, a credible, prolific Go OSS author (tbls, runn, octocov) — catalogued on architecture merit and author track record despite near-zero traction. Surfaced via a 'deterministic simulation testing' GitHub README search during slot 7.",
+      "notes": "0 stars, 2 forks, 0 subscribers, 4 open issues; created 2026-10-02 by k1LoW, a credible, prolific Go OSS author (tbls, runn, octocov) — catalogued on architecture merit and author track record despite near-zero traction. Surfaced via a 'deterministic simulation testing' GitHub README search during slot 7. UPDATE 2026-12-11: v0.9.0 -> v0.14.0 added IterativeBounding (explore schedules ordered by preemption count), sequential-model history checking, ObserveRuns/Proc.Note tracing hooks, and DETEST_CHECKPOINT-based resumable exploration, plus MySQL-dialect correctness fixes. Score 7.0 -> 7.2.",
       "acted_on": false
     },
     {
@@ -26755,6 +26755,328 @@
       ],
       "aliases": [],
       "notes": "GitHub API verified: Apache-2.0, 14 stars, 3 forks, 0 subscribers, 4 open issues, created 2026-02-04, pushed 2026-12-07. Contributors: 7schmiede, p-i-p, plus dependabot — small but real team, not solo-AI-driven-development signature. Today's Small but High-Leverage Utility pick.",
+      "acted_on": false
+    },
+    {
+      "name": "IAM Policy Autopilot",
+      "slug": "aws-iam-policy-autopilot",
+      "repo_url": "https://github.com/awslabs/iam-policy-autopilot",
+      "website": "https://github.com/awslabs/iam-policy-autopilot",
+      "description": "An AWS Labs CLI + MCP server that performs deterministic static analysis of application source (Python, Go, JS/TS, Java, or a Terraform plan JSON) to generate baseline least-privilege IAM identity policies, with an --explain flag to show which code line produced each action.",
+      "category": [
+        "AI & agent infrastructure",
+        "developer productivity",
+        "AWS tooling",
+        "security"
+      ],
+      "status": "USE NOW",
+      "relevance_score": 8.6,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0, confirmed via repo license badge. No restrictions on commercial use, internal tooling, or redistribution.",
+      "deployment": [
+        "CLI (pip/uvx/curl installer)",
+        "MCP server",
+        "PyPI package"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP server"
+      ],
+      "use_cases": [
+        "Generate a baseline IAM role policy for a new Lambda/EB/ECS service straight from its SDK calls instead of starting from '*' and narrowing later",
+        "Let a coding agent (Claude Code, Kiro, etc.) call the MCP server directly while scaffolding AWS infra code, so the generated Terraform/CDK already ships a least-privilege policy",
+        "Convert a Terraform plan JSON into the IAM permissions it actually needs, as a pre-apply sanity check",
+        "Use --explain on an unfamiliar action to find exactly which SDK call in the codebase requires it, during access-denied debugging"
+      ],
+      "product_opportunities": [
+        "Could be wired into an internal CI gate that fails a PR when new AWS SDK calls aren't reflected in the deployed role's policy",
+        "Natural fit inside an MSSP/security-admin-portal workflow as an automated least-privilege-policy suggestion step for client AWS accounts"
+      ],
+      "agent_opportunities": [
+        "Ships an official MCP server — Claude Code/Kiro/Claude Desktop can call it mid-session while writing AWS infra code",
+        "Deterministic (non-LLM) static analysis means the policy suggestions are reproducible and auditable, not a model guess"
+      ],
+      "alternatives": [
+        "AWS IAM Access Analyzer's policy generation — generates a policy from real CloudTrail usage history, so it needs the app to have already run with broad permissions first; Autopilot works ahead of time from source, before first deploy",
+        "Parliament / cfn-nag — lint an existing policy for over-breadth, but don't generate one from code",
+        "Hand-writing policies from AWS SDK docs — the status quo this replaces, and the main source of either '*'-scoped roles or days of access-denied debugging"
+      ],
+      "why_it_matters": "Removes the two failure modes of hand-written IAM policies for Sourav's AWS-heavy stack (Lambda, EB, ALB, EKS, S3, SQS): either overly broad '*' permissions shipped to save time, or hours of access-denied debugging later. Official AWS Labs backing means it tracks new AWS service actions without manual upkeep.",
+      "why_not_build_it_myself": "Mapping every AWS SDK call surface (boto3, aws-sdk-js v3, aws-sdk-go v2, aws-sdk-java v2) to the exact IAM actions it requires, across hundreds of AWS services, is a multi-week data-maintenance problem that AWS itself is best positioned to keep current.",
+      "risks": [
+        "Pre-1.0 (v0.4.0) — CLI flags and MCP tool surface may still change",
+        "Only identity-based policies are generated; resource-based policies (S3 bucket policies, KMS key policies), SCPs and permission boundaries are explicitly out of scope",
+        "Static analysis can over-include actions when a method name collides across AWS services (e.g. listAccounts matching both Organizations and Chime) — --service-hints is needed to scope this down",
+        "Requires AWS credentials configured locally for the optional apply/debug workflow, beyond pure policy generation"
+      ],
+      "first_seen": "2026-12-11",
+      "last_reviewed": "2026-12-11",
+      "last_meaningful_update": "2026-12-11",
+      "current_version": "v0.4.0",
+      "latest_release_date": "2026-10-29",
+      "source_links": [
+        "https://github.com/awslabs/iam-policy-autopilot",
+        "https://pypi.org/project/iam-policy-autopilot/"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: Apache-2.0, 510 stars, 64 forks, 9 subscribers, 43 open issues, created 2025-10-15, pushed_at 2026-12-11 (actively maintained). Healthy fork:star ratio, no inflated-engagement signature. README is unusually thorough on scope boundaries and limitations (own 'Best Practices and Considerations' section) rather than overselling.",
+      "acted_on": false
+    },
+    {
+      "name": "Ptah",
+      "slug": "ptah-db-schema-inference-migration",
+      "repo_url": "https://github.com/stokaro/ptah",
+      "website": "https://docs.ptah.run",
+      "description": "A Go-native declarative database change-management tool that does two distinct jobs with one planning model: diffing a desired schema against a live database (across Postgres/MySQL/MariaDB/SQLite/SQL Server/ClickHouse/CockroachDB/YugabyteDB/Oracle, plus Spanner/YDB via official plugins) to produce reviewable migrations, and — more unusually — orchestrating blue-green re-embedding of vector/inference data: building a candidate generation beside the active one, calling an external embedding endpoint, verifying the result, then cutting over with a rollback path.",
+      "category": [
+        "product building blocks",
+        "database tooling",
+        "developer productivity"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.8,
+      "maturity": "emerging",
+      "integration_effort": "medium",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, confirmed via repo license badge. No restrictions on commercial use or embedding.",
+      "deployment": [
+        "CLI (installer script)",
+        "Go library",
+        "Docker (CI images for capability-matrix testing)"
+      ],
+      "interfaces": [
+        "CLI",
+        "Go packages",
+        "Go library"
+      ],
+      "use_cases": [
+        "Postgres/MySQL schema migrations as reviewed, versioned SQL artifacts instead of ORM-generated migration drift",
+        "Re-embedding a production vector column (e.g. after swapping embedding models) without downtime: build the new generation, verify it against the old one, cut over, keep a rollback path",
+        "Cross-engine projects (e.g. Postgres in prod, SQLite in tests) that want one migration tool instead of per-engine tooling"
+      ],
+      "product_opportunities": [
+        "The inference-migration workflow (candidate generation -> verify -> cutover -> rollback) is a pattern worth lifting into any product that re-embeds search/RAG data and currently does it with an ad hoc script and a maintenance window"
+      ],
+      "agent_opportunities": [
+        "No MCP server yet; CLI is scriptable but would need wrapping for agent-tool use",
+        "The Go API surface could back an internal 'safely re-embed this table' admin-panel action"
+      ],
+      "alternatives": [
+        "pgschema (already catalogued, PROTOTYPE 8.7) — mature, Postgres-only, pure schema-diff; narrower scope but more battle-tested for that one job",
+        "Atlas (ariga/atlas) — the most established declarative schema-migration tool in this space, broader community, no inference-state migration feature",
+        "Bytebase (already catalogued) — GUI-first schema-change platform aimed at review workflows rather than CLI/library use",
+        "Hand-rolled re-embedding scripts — the actual status quo for the inference-migration half of what Ptah does; no established open-source tool does blue-green vector re-embedding with a rollback path"
+      ],
+      "why_it_matters": "The schema-migration half competes in an already-catalogued niche (pgschema), but the inference-state migration half addresses a gap Sourav doesn't have tooling for: safely swapping an embedding model or re-indexing vector data in a live table without a maintenance window or a hand-written one-off script.",
+      "why_not_build_it_myself": "The candidate-generation/verify/cutover/rollback state machine for live-traffic embedding migrations, done correctly with concurrent-write catch-up, is the kind of distributed-systems correctness problem that's easy to get subtly wrong under load — exactly the part worth adopting rather than hand-rolling.",
+      "risks": [
+        "Pre-GA by the project's own README — 'the native command tree and public Go API can still change'",
+        "Solo-maintained (one dominant contributor, denisvmedia, with ~4,256 of total contributions) — bus-factor risk despite the engineering rigor",
+        "Inference-migration feature is new and narrower in real-world track record than the schema-diff half",
+        "GitHub reports open issues at 57 against 22 stars/3 forks; inspection shows this is renovate/dependabot automation plus the maintainer's own roadmap issues, not inflated engagement, but it's still a thin external contributor base"
+      ],
+      "first_seen": "2026-12-11",
+      "last_reviewed": "2026-12-11",
+      "last_meaningful_update": "2026-12-11",
+      "current_version": "v0.40.0",
+      "latest_release_date": "2026-12-08",
+      "source_links": [
+        "https://github.com/stokaro/ptah",
+        "https://docs.ptah.run"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: MIT, 22 stars, 3 forks, 0 subscribers, created 2025-06-01, pushed_at 2026-12-11. Issue/contributor breakdown checked directly to rule out the inflated-engagement pattern flagged elsewhere in this catalog: top contributor denisvmedia has 4,256 contributions (long-running solo maintainer), remaining issues are renovate[bot]/dependabot[bot]/ptah-automation[bot] plus the maintainer's own tracked roadmap items — this is normal solo-maintainer engineering practice, not astroturfing. Docs localized into 4 languages; has unit, integration, and per-database capability-matrix CI workflows, unusually rigorous for a pre-GA project.",
+      "acted_on": false
+    },
+    {
+      "name": "Logdy",
+      "slug": "logdy-realtime-log-viewer",
+      "repo_url": "https://github.com/logdyhq/logdy-core",
+      "website": "https://logdy.dev",
+      "description": "A zero-dependency, single-binary realtime log viewer with an embedded web UI: pipe anything into it like grep/awk/jq, follow log files, stream Docker container logs straight from the daemon, or embed it as a Go library inside an app for an instant in-process log viewer. Supports custom TypeScript-typed parsers/columns and a structured query language over the live stream.",
+      "category": [
+        "developer productivity",
+        "observability",
+        "self-hosted"
+      ],
+      "status": "USE NOW",
+      "relevance_score": 7.6,
+      "maturity": "mature",
+      "integration_effort": "low",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0, confirmed via GitHub API. No restrictions on commercial use, self-hosting, or embedding.",
+      "deployment": [
+        "single binary (curl installer)",
+        "Docker",
+        "Go library",
+        "Raspberry Pi cross-builds (ARMv6/v7/ARM64)"
+      ],
+      "interfaces": [
+        "CLI",
+        "embedded web UI",
+        "REST API (read mode)",
+        "Go library"
+      ],
+      "use_cases": [
+        "Tail and filter a production container's logs from a browser without shipping them to a hosted log platform first",
+        "Drop into a docker-compose stack during local dev to get a searchable live view across several containers at once (logdy docker api db)",
+        "Embed logdy.InitializeLogdy() inside a Go service for an instant built-in log viewer, no external dependency",
+        "One-off debugging of a noisy stdout stream: tail -f app.log | logdy instead of scrolling a terminal"
+      ],
+      "product_opportunities": [
+        "Cheap internal-tooling building block for any self-hosted admin panel that needs a 'view live logs' pane without standing up a full ELK/Loki stack"
+      ],
+      "agent_opportunities": [
+        "No MCP server; the REST read API could be wrapped as one for an agent that needs to query recent logs during debugging"
+      ],
+      "alternatives": [
+        "Dozzle — Docker-container-log-focused web UI, narrower (containers only, no file/stdin/socket modes)",
+        "lnav — terminal-only (no web UI), more powerful query language, steeper learning curve",
+        "Grafana Loki + a dashboard — the heavyweight self-hosted alternative; appropriate at scale, overkill for a single service or local dev"
+      ],
+      "why_it_matters": "Gives a zero-setup, self-hosted alternative to piping logs into a SaaS log platform (Papertrail/Logtail-style) for small services or local dev, and the Go-library mode is a genuinely different integration path from every other entry in this niche — logs become visible inside the process itself, not through a side-loaded agent.",
+      "why_not_build_it_myself": "The embedded web UI, custom-parser TypeScript sandboxing, and multi-source following (files/stdin/sockets/Docker daemon) in one zero-dependency binary represent weeks of UI and streaming-plumbing work for a problem that's genuinely solved here.",
+      "risks": [
+        "Thin external contributor base (6 subscribers against 2,325 stars) — verify the project stays maintained before depending on it for anything production-critical",
+        "The Docker-log-following mode talks to the Docker daemon, which is root-equivalent on the host — the project flags this itself and gates it behind the explicit docker subcommand"
+      ],
+      "first_seen": "2026-12-11",
+      "last_reviewed": "2026-12-11",
+      "last_meaningful_update": "2026-12-11",
+      "current_version": "v0.20.2",
+      "latest_release_date": "2026-12-11",
+      "source_links": [
+        "https://github.com/logdyhq/logdy-core",
+        "https://logdy.dev"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: Apache-2.0, 2,325 stars, 77 forks, 6 subscribers, 27 open issues, created 2024-01-24, pushed_at/released 2026-12-11 (actively maintained, 'new features added regularly' per README).",
+      "acted_on": false
+    },
+    {
+      "name": "Mockttp",
+      "slug": "mockttp-http-mock-server",
+      "repo_url": "https://github.com/httptoolkit/mockttp",
+      "website": "https://httptoolkit.com",
+      "description": "A Node/browser-isomorphic HTTP mock server and scriptable proxy library: stub responses, verify requests actually sent (not stubbed in-process), intercept HTTPS with built-in self-signed cert generation, and run the same test code in Node or the browser. It's the library that powers HTTP Toolkit's own interception internals, usable standalone and headless.",
+      "category": [
+        "developer productivity",
+        "testing",
+        "product building blocks"
+      ],
+      "status": "USE NOW",
+      "relevance_score": 7.4,
+      "maturity": "mature",
+      "integration_effort": "low",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0, confirmed via npm registry metadata. No restrictions on commercial use or embedding.",
+      "deployment": [
+        "npm package"
+      ],
+      "interfaces": [
+        "library (Node.js)",
+        "library (browser)"
+      ],
+      "use_cases": [
+        "True integration tests that make real HTTP requests through the actual network stack instead of stubbing fetch/axios at the JS level",
+        "A scriptable HTTPS-intercepting proxy for debugging what a third-party SDK or native binary actually sends over the wire",
+        "Parallel test suites that each get an autoconfigured mock server/port, avoiding shared-state flakiness",
+        "Universal (Node + browser) HTTP mocking so one test suite covers both a Node backend and a frontend bundle with the same mock definitions"
+      ],
+      "product_opportunities": [
+        "Could back a 'replay third-party API responses' fixture layer for integration tests against payment/notification providers without hitting real endpoints"
+      ],
+      "agent_opportunities": [
+        "Scriptable as a headless proxy — usable inside a CI job or agent sandbox to capture/replay HTTP traffic for regression checks"
+      ],
+      "alternatives": [
+        "nock — the more commonly reached-for Node-only in-process HTTP stub; doesn't do true integration testing or browser support",
+        "MSW (Mock Service Worker) — service-worker-based, popular for frontend mocking, doesn't double as a scriptable rewriting proxy",
+        "WireMock — JVM-based, heavier to run alongside a Node stack, but more mature for polyglot teams"
+      ],
+      "why_it_matters": "Most JS mocking libraries stub the HTTP client in-process, which means tests exercise mock code, not the real network path. Mockttp runs a real server/proxy, so tests catch encoding, header, and TLS-handshake bugs that in-process stubs can't.",
+      "why_not_build_it_myself": "Self-signed cert generation on the fly for HTTPS interception, parallel-safe dynamic port allocation, and Node/browser code-sharing are all solved correctly here after years of production use inside HTTP Toolkit; replicating the TLS plumbing alone is not a trivial weekend project.",
+      "risks": [
+        "GitHub's reported 'latest release' (v4.0.0, June 2025) is stale — npm shows the real current version (4.7.0); confirms the standing rule to check npm/PyPI over GitHub release metadata for this kind of library",
+        "Thin external maintainer visibility (6 subscribers) relative to its 894 stars, though commit activity is current (pushed today)"
+      ],
+      "first_seen": "2026-12-11",
+      "last_reviewed": "2026-12-11",
+      "last_meaningful_update": "2026-12-11",
+      "current_version": "4.7.0 (npm)",
+      "latest_release_date": "Unclear based on available documentation — npm shows 4.7.0 as latest but GitHub Releases lag at v4.0.0 (2025-06-17); no newer GitHub release tag found",
+      "source_links": [
+        "https://github.com/httptoolkit/mockttp",
+        "https://npmjs.com/package/mockttp"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: Apache-2.0, 894 stars, 117 forks, 6 subscribers, 42 open issues, created 2016-10-18, pushed_at 2026-12-11 (actively maintained). npm registry cross-checked and found ahead of GitHub Releases (4.7.0 vs tagged v4.0.0) — logged per the standing WebFetch/release-metadata caution in AGENT.md section 8.",
+      "acted_on": false
+    },
+    {
+      "name": "Joern",
+      "slug": "joern-code-property-graph-analysis",
+      "repo_url": "https://github.com/joernio/joern",
+      "website": "https://joern.io",
+      "description": "An established open-source platform for static analysis of source code, bytecode, and binaries across C/C++/Java/Javascript/Python/Kotlin, built around code property graphs (CPGs) — a unified graph representation queryable with a Scala-based DSL. Built for vulnerability discovery and security research, with a custom graph database and Docker-based execution.",
+      "category": [
+        "developer productivity",
+        "code analysis",
+        "security"
+      ],
+      "status": "STUDY",
+      "relevance_score": 7.0,
+      "maturity": "mature",
+      "integration_effort": "high",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0, confirmed via GitHub API. No restrictions on commercial use.",
+      "deployment": [
+        "JVM install script",
+        "Docker (ghcr.io/joernio/joern)"
+      ],
+      "interfaces": [
+        "CLI (Scala REPL)",
+        "server mode",
+        "Docker"
+      ],
+      "use_cases": [
+        "Cross-language vulnerability hunting over a codebase's call graph and data flow, relevant to the MSSP/PTaaS side of Sourav's work",
+        "Answering 'what can reach this sink' / taint-style questions across a multi-language codebase with one graph model instead of per-language static analyzers",
+        "Studying the code-property-graph approach as an architecture pattern for building internal code-intelligence tooling"
+      ],
+      "product_opportunities": [
+        "Could sit behind an internal PTaaS/MSSP finding-triage step: automated CPG queries flag suspicious data flows for a human analyst to confirm, rather than a human tracing call graphs by hand"
+      ],
+      "agent_opportunities": [
+        "Server mode (joern --server) exposes query execution over a socket, which could be wrapped as an MCP tool for an agent doing security review",
+        "No official MCP server yet as of this review"
+      ],
+      "alternatives": [
+        "Semgrep — far more mainstream and much lower integration effort (pattern-matching rules, no JVM/Scala DSL to learn), but shallower than CPG-based dataflow analysis for deep vulnerability research",
+        "CodeQL — GitHub's own CPG-like analysis engine, more polished tooling and IDE integration, but query execution at scale is tied to GitHub's infrastructure/licensing for private repos",
+        "Weggli — much narrower (C/C++ pattern matching only), far lower effort to adopt for a single narrow task"
+      ],
+      "why_it_matters": "Directly relevant to the MSSP security-admin-portal and PTaaS side of Sourav's work: a cross-language, graph-based static analysis engine is the kind of architecture a security-tooling product would want to study or eventually build on, even if the Scala DSL itself isn't something to adopt casually.",
+      "why_not_build_it_myself": "A custom graph database plus parsers for 6+ languages into one unified code property graph representation is a multi-year research effort (the project has run since 2019 with sustained academic and industry contribution); not a build candidate, a study candidate.",
+      "risks": [
+        "High integration effort: requires JDK 21, sbt for development, and fluency in a Scala DSL to write non-trivial queries",
+        "Primarily aimed at security researchers, not application developers — the learning curve may not pay off without a dedicated security-engineering use case",
+        "217 open issues against 40 subscribers suggests real but not overwhelming maintenance bandwidth relative to scope"
+      ],
+      "first_seen": "2026-12-11",
+      "last_reviewed": "2026-12-11",
+      "last_meaningful_update": "2026-12-11",
+      "current_version": "v4.0.707",
+      "latest_release_date": "2026-12-11",
+      "source_links": [
+        "https://github.com/joernio/joern",
+        "https://joern.io",
+        "https://docs.joern.io"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: Apache-2.0, 3,707 stars, 480 forks, 40 subscribers, 217 open issues, created 2019-03-14, pushed_at 2026-12-11. Mature, continuously released (date-encoded build-number versioning scheme, not semantic major/minor). Filed STUDY rather than PROTOTYPE given the JVM/Scala DSL barrier to casual adoption, despite genuine architectural value.",
       "acted_on": false
     }
   ]

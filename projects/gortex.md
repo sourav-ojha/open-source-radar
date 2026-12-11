@@ -75,3 +75,16 @@ few representative agent tasks before relying on it more broadly.
 Initial discovery and review. GitHub API confirmed Apache-2.0, 1,510 stars, created
 2026-04-06, pushed_at 2026-08-31, not archived. README verified via
 raw.githubusercontent.com; contributor list confirms multiple distinct contributors.
+
+### 2026-12-11
+Meaningful update: v0.63.9 -> v0.64.13. v0.64.12 closed five real security advisories
+(repo-local `.gortex.yaml` config could run commands/load native code/exfiltrate data;
+local HTTP listeners vulnerable to DNS rebinding and cross-origin browser requests; agent
+sessions could modify Git metadata/hooks; agent sessions could track the home directory's
+parent; reads could follow symlinks outside the indexed repository). v0.64.13 turned off
+by default any language server that runs a project's own build code (sourcekit-lsp, C#
+servers, kotlin-language-server, etc.) given the RCE risk of an agent having Gortex access,
+plus real performance work (symbol-search writes per edit ~185 -> ~5, single-editor
+full-acknowledgement edit p95 roughly halved). Now 2,905 stars / 323 forks / 9 subscribers,
+307 open issues. Score 8.0 -> 8.2; status held at PROTOTYPE pending hands-on verification
+of the new default-off language-server behavior.

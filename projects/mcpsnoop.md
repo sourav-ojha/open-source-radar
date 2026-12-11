@@ -68,3 +68,10 @@ servers, which this profile already does.
 ## Change History
 ### 2026-09-08
 Initial discovery and catalog entry.
+
+### 2026-12-11
+Meaningful update: v0.21.0 -> v0.28.0. Added session replay against every build of an MCP
+server (turns a captured session into a regression test across server changes),
+multi-capture batch checks runnable in CI, OTLP trace-context joining when it arrives in
+HTTP headers, Streamable-HTTP replay, and warnings when a tool result breaks its own
+declared `outputSchema`. Score 8.2 -> 8.4; status held at USE NOW.

@@ -50,3 +50,11 @@ STUDY — the boundary-level DST pattern is worth understanding and potentially 
 ## Change History
 ### 2026-10-27
 First reviewed. Surfaced via a "deterministic simulation testing" GitHub README search during slot 7 (experimental/hidden gems).
+
+### 2026-12-11
+Meaningful update: v0.9.0 -> v0.14.0. Added IterativeBounding (explores schedules ordered
+by preemption count instead of plain depth-first), sequential-model history checking
+against each run, `ObserveRuns`/`Proc.Note` tracing hooks, and `DETEST_CHECKPOINT`-based
+resumable exploration for long runs — plus several MySQL-dialect correctness fixes
+(qualified columns, VALUES() resolution, derived-table column lists). Adoption signal is
+still thin. Score 7.0 -> 7.2; status held at STUDY.
