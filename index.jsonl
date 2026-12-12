@@ -431,3 +431,8 @@
 {"slug": "logdy-realtime-log-viewer", "repo_url": "https://github.com/logdyhq/logdy-core", "name": "Logdy", "status": "USE NOW", "score": 7.6, "last_reviewed": "2026-12-11", "current_version": "v0.20.2", "aliases": []}
 {"slug": "mockttp-http-mock-server", "repo_url": "https://github.com/httptoolkit/mockttp", "name": "Mockttp", "status": "USE NOW", "score": 7.4, "last_reviewed": "2026-12-11", "current_version": "4.7.0 (npm)", "aliases": []}
 {"slug": "joern-code-property-graph-analysis", "repo_url": "https://github.com/joernio/joern", "name": "Joern", "status": "STUDY", "score": 7.0, "last_reviewed": "2026-12-11", "current_version": "v4.0.707", "aliases": []}
+{"slug":"pdfmux-self-auditing-pdf-extraction","repo_url":"https://github.com/NameetP/pdfmux","name":"pdfmux","status":"PROTOTYPE","score":7.8,"last_reviewed":"2026-12-12","current_version":"v1.9.0","aliases":[]}
+{"slug":"ontology-atlas-code-map","repo_url":"https://github.com/wlsdks/ontology-atlas","name":"Ontology Atlas","status":"PROTOTYPE","score":7.8,"last_reviewed":"2026-12-12","current_version":"v2.11.2","aliases":[]}
+{"slug":"dataprof-data-quality-gates","repo_url":"https://github.com/AndreaBozzo/dataprof","name":"dataprof","status":"USE NOW","score":7.6,"last_reviewed":"2026-12-12","current_version":"v0.15.1","aliases":[]}
+{"slug":"receipt-ocr-structured-json","repo_url":"https://github.com/bhimrazy/receipt-ocr","name":"Receipt OCR","status":"USE NOW","score":7.1,"last_reviewed":"2026-12-12","current_version":"v0.5.0","aliases":[]}
+{"slug":"litedoc-browser-pdf-to-markdown","repo_url":"https://github.com/0xovo/LiteDoc","name":"LiteDoc","status":"USE NOW","score":6.9,"last_reviewed":"2026-12-12","current_version":"v3.5.0","aliases":[]}
