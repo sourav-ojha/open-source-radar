@@ -80,3 +80,19 @@ service.
 ## Change History
 ### 2026-09-08
 Initial discovery and catalog entry.
+
+### 2026-12-13
+Meaningful update — architecture/scope change. v0.14.0 (2026-10-05) turned Quackback from a
+feedback board into a full support platform alongside feedback: a shared support inbox with a
+live messenger, tickets, an AI agent ("Quinn") and a teammate Copilot, visual SLA workflows, a
+help center with Ask AI, and public status pages. The migration is substantial (~140 DB
+migrations, now requires pgvector + pg_trgm, and drops the Redis dependency). This moves
+Quackback from competing only with Canny/UserVoice/Productboard into direct overlap with
+LibreDesk (already catalogued) in the support-inbox niche — worth knowing both exist in this
+catalog covering increasingly similar ground. Subsequent releases (v0.15.0: workspace search,
+guided onboarding, headless setup, settings over API/MCP; v0.16.0: a portal customization
+editor with brand import and plain-language edits) continued substantive feature growth, not
+just patch fixes. Score raised 6.7 → 7.4 to reflect the expanded utility. GitHub API verified:
+AGPL-3.0, 406 stars, 132 forks, pushed_at 2026-12-13, archived: false. Status remains
+PROTOTYPE — the breaking-migration risk flagged in the 0.14.0 upgrade notes argues against
+USE NOW until it has settled.

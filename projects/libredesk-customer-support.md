@@ -48,3 +48,13 @@ PROTOTYPE — worth a Railway one-click trial against a real (even small) suppor
 ## Change History
 ### 2026-09-20
 Discovered and reviewed. GitHub API verified: AGPL-3.0, 2,944 stars, 278 forks, created 2024-05-12, latest release v2.8.0 (2026-08-22), archived: false. README confirms Zerodha Tech backing and single-binary/embedded-frontend architecture.
+
+### 2026-12-13
+Meaningful update: v2.9.0 (2026-10-22) added a WhatsApp Business inbox (Meta Cloud API with
+templates), proactive live-chat-widget messages (message visitors first based on page/device/
+business hours), and in-widget help-center browsing — now v2.10.0. This is a genuinely new
+channel/integration, not routine patch churn, so the "email + live chat" framing in the Summary
+above is now dated; omnichannel now includes WhatsApp. Score raised 7.6 → 7.8 to reflect the
+broader channel coverage for the MSSP support-inbox use case. GitHub API verified: AGPL-3.0,
+3,912 stars, 457 forks, pushed_at 2026-12-13, archived: false. Recommendation unchanged
+(PROTOTYPE).
