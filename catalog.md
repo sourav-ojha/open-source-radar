@@ -1,6 +1,6 @@
 # Catalog
 
-_442 projects tracked. Last updated 2026-12-13._
+_445 projects tracked. Last updated 2026-12-14._
 
 | Project | Status | Score | Category | License | Integration | Last reviewed |
 |---|---|---|---|---|---|---|
@@ -51,6 +51,7 @@ _442 projects tracked. Last updated 2026-12-13._
 | [nestjs-doctor](https://github.com/RoloBits/nestjs-doctor) | USE NOW | 8.4/10 | developer productivity, static analysis, testing, AI & agent infrastructure | MIT | low | 2026-11-20 |
 | [claude-self-reflect](https://github.com/ramakay/claude-self-reflect) | USE NOW | 8.4/10 | AI & agent infrastructure, coding agents, agent memory | MIT | low | 2026-11-21 |
 | [Databasus](https://github.com/databasus/databasus) | USE NOW | 8.4/10 | infrastructure, database tooling, self-hosted SaaS alternative | Apache-2.0 | low | 2026-11-23 |
+| [TMA1](https://github.com/tma1-ai/tma1) | USE NOW | 8.4/10 | AI & agent infrastructure, coding agents, developer productivity, infrastructure/observability/deployment | Apache-2.0 | low | 2026-12-14 |
 | [html-to-markdown (Kreuzberg)](https://github.com/xberg-io/html-to-markdown) | USE NOW | 8.3/10 | document processing, developer productivity, small utility, RAG infrastructure | MIT | low | 2026-08-29 |
 | [AdminForth](https://github.com/devforth/adminforth) | USE NOW | 8.3/10 | product infrastructure, admin panels, product building blocks | MIT | low | 2026-09-03 |
 | [haiku.rag](https://github.com/ggozad/haiku.rag) | PROTOTYPE | 8.3/10 | RAG infrastructure, AI agent infrastructure, developer productivity | MIT | medium | 2026-09-05 |
@@ -86,6 +87,7 @@ _442 projects tracked. Last updated 2026-12-13._
 | [TanStack AI](https://github.com/TanStack/ai) | PROTOTYPE | 8.2/10 | AI & agent infrastructure, product building blocks, developer productivity | MIT | low | 2026-09-29 |
 | [difit](https://github.com/yoshiko-pg/difit) | USE NOW | 8.2/10 | developer productivity, small high-leverage utilities, AI & agent infrastructure | MIT | low | 2026-10-02 |
 | [Gortex](https://github.com/zzet/gortex) | PROTOTYPE | 8.2/10 | AI & agent infrastructure, developer productivity | Apache-2.0 | low | 2026-12-11 |
+| [Drydock](https://github.com/CodesWhat/drydock) | USE NOW | 8.2/10 | infrastructure, self-hosted SaaS alternative, developer productivity | MIT | low | 2026-12-14 |
 | [sage-wiki](https://github.com/xoai/sage-wiki) | PROTOTYPE | 8.2/10 | data/search/documents/RAG, AI & agent infrastructure, product building blocks | MIT | low | 2026-10-24 |
 | [formae](https://github.com/platform-engineering-labs/formae) | PROTOTYPE | 8.2/10 | infrastructure, infrastructure as code, AI & agent infrastructure | FSL-1.1-ALv2 (Functional Source License) | medium | 2026-10-26 |
 | [Debug Anything](https://github.com/shreyassaw5394/debuganything) | PROTOTYPE | 8.2/10 | AI & agent infrastructure, developer productivity, debugging | MIT | low | 2026-10-30 |
@@ -97,6 +99,7 @@ _442 projects tracked. Last updated 2026-12-13._
 | [Notifuse](https://github.com/Notifuse/notifuse) | PROTOTYPE | 8.2/10 | product building blocks, self-hosted SaaS alternatives | BSL-1.1 (custom terms, not pure AGPL) | medium | 2026-12-06 |
 | [Stackpit](https://github.com/franzos/stackpit) | USE NOW | 8.2/10 | observability, error-tracking, self-hosted-saas-alternative, AI-agent-infra | MIT (core) | low | 2026-12-07 |
 | [oh-my-pi](https://github.com/can1357/oh-my-pi) | USE NOW | 8.2/10 | AI agent infrastructure, coding agents, developer productivity | MIT | low | 2026-12-09 |
+| [LogDeck](https://github.com/AmoabaKelvin/logdeck) | USE NOW | 8.2/10 | developer productivity, infrastructure/observability/deployment, small high-leverage utilities | GPL-3.0 | low | 2026-12-14 |
 | [mex](https://github.com/mex-memory/mex) | PROTOTYPE | 8.1/10 | developer productivity, AI agent infrastructure, documentation, code search | MIT | low | 2026-09-04 |
 | [Temps](https://github.com/gotempsh/temps) | PROTOTYPE | 8.1/10 | product infrastructure, self-hosted SaaS alternative, AI agent tooling | Apache-2.0 | medium | 2026-09-09 |
 | [Semble](https://github.com/MinishLab/semble) | PROTOTYPE | 8.1/10 | AI & agent infrastructure, developer productivity, code search / RAG | MIT | low | 2026-09-11 |
@@ -146,6 +149,7 @@ _442 projects tracked. Last updated 2026-12-13._
 | [agentest](https://github.com/srpadmanabhuni/agentest) | PROTOTYPE | 8.0/10 | AI & agent infrastructure, AI testing, developer productivity | Apache-2.0 | low | 2026-12-04 |
 | [OpenDocKit](https://github.com/hyeonsang010716/OpenDocKit) | PROTOTYPE | 8.0/10 | document processing, AI & agent infrastructure, RAG infrastructure | MIT | low | 2026-12-05 |
 | [Scrumboy](https://github.com/markrai/scrumboy) | USE NOW | 8.0/10 | self-hosted SaaS alternatives, developer productivity, AI & agent infrastructure | AGPL-3.0 | low | 2026-12-06 |
+| [dumbmonit](https://github.com/selfhostr/dumbmonit) | PROTOTYPE | 8.0/10 | infrastructure/observability/deployment, self-hosted SaaS alternatives | MIT | low | 2026-12-14 |
 | [VT Code](https://github.com/vinhnx/VTCode) | PROTOTYPE | 7.9/10 | AI agent infrastructure, developer productivity | Apache-2.0 | medium | 2026-09-02 |
 | [DvalinCode](https://github.com/arthurpanhku/dvalincode) | PROTOTYPE | 7.9/10 | developer productivity, security tooling, AI agent infrastructure, CI/CD | MIT | low | 2026-09-22 |
 | [LodeDB](https://github.com/Egoist-Machines/LodeDB) | PROTOTYPE | 7.9/10 | data infrastructure, AI agent infrastructure, RAG infrastructure | Apache-2.0 (core) | low | 2026-09-05 |
@@ -170,7 +174,6 @@ _442 projects tracked. Last updated 2026-12-13._
 | [observability-mcp](https://github.com/ThoTischner/observability-mcp) | PROTOTYPE | 7.9/10 | AI-agent-infra, observability, MCP | Apache-2.0 | low | 2026-12-07 |
 | [OpenDocuments](https://github.com/joungminsung/OpenDocuments) | PROTOTYPE | 7.8/10 | RAG infrastructure, search, product building blocks | MIT | low | 2026-08-29 |
 | [Agent Vault](https://github.com/Infisical/agent-vault) | PROTOTYPE | 7.8/10 | AI agent infrastructure, secrets management, security tooling | MIT (core); an ee/ enterprise directory, if present, follows Infisical's standard separate enterprise license — verify before relying on any ee/-scoped feature | medium | 2026-08-30 |
-| [Drydock](https://github.com/CodesWhat/drydock) | USE NOW | 7.8/10 | infrastructure, self-hosted SaaS alternative, developer productivity | AGPL-3.0 | low | 2026-08-30 |
 | [AnythingMCP](https://github.com/HelpCode-ai/anythingmcp) | PROTOTYPE | 7.8/10 | AI & agent infrastructure, product building blocks | AGPL-3.0 | medium | 2026-08-31 |
 | [Saccade](https://github.com/nanlogic/saccade) | PROTOTYPE | 7.8/10 | AI & agent infrastructure, browser agents | Apache-2.0 | medium | 2026-09-01 |
 | [mcp-ts-core](https://github.com/cyanheads/mcp-ts-core) | PROTOTYPE | 7.8/10 | AI agent infrastructure, product infrastructure | Apache-2.0 | low | 2026-09-02 |

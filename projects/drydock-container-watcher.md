@@ -32,18 +32,21 @@ Nothing unusual architecturally — the value is breadth (23 registries, 20 noti
 Mature. Created 2026-02-08 (~7 months old), actively maintained (pushed same day as this review), v1.6.0, sponsors, OpenSSF Best Practices badge.
 
 ## License
-AGPL-3.0. **Flagged**: fine to self-host and run internally/for clients unmodified; do not fork and offer a modified version as a hosted SaaS without releasing source under AGPL or obtaining a commercial license.
+MIT (relicensed back from AGPL-3.0 on 2026-10-20 — see Change History). No commercial-use, redistribution, or SaaS-hosting restriction remains.
 
 ## Alternatives
 Watchtower (auto-updates but weaker visibility/notifications), Diun, What's Up Docker (WUD), paid registry-monitoring features bundled into some container platforms.
 
 ## Risks / Limitations
-- AGPL-3.0 — see license note above.
-- Two `[!WARNING]` blocks in the README describe breaking security-hardening changes across recent releases (e.g., auth now fails closed on upgrade, session cookie renamed). Read `UPGRADE-NOTES.md` before deploying rather than pulling `:latest` blind.
+- Upgrading from v1.7 or earlier migrates the on-disk store from JSON to SQLite — stop Drydock and back up the store directory first; downgrading requires restoring the pre-upgrade JSON snapshot since SQLite-only changes aren't carried back.
+- v1.9.0 is still in release-candidate stage (rc.13 as of 2026-12-14) with ongoing security fixes landing on the RC line — the stable v1.8.x line is the safer pick for now.
 
 ## Recommendation
-USE NOW — low-effort, well-engineered, and directly replaces a category of manual/cron-based registry watching. Read the upgrade notes before first deploy given the recent security-hardening changes.
+USE NOW — low-effort, well-engineered, and directly replaces a category of manual/cron-based registry watching. The AGPL caveat from the original review no longer applies.
 
 ## Change History
 ### 2026-08-30
 Discovered and reviewed. GitHub API verified: AGPL-3.0, 245 stars, pushed_at 2026-08-30, created 2026-02-08.
+
+### 2026-12-14
+Meaningful update. Re-verified via GitHub API: now MIT, 290 stars, 13 forks, v1.6.0→v1.8.1 stable (v1.9.0 in RC). License change: relicensed back from AGPL-3.0 to MIT on 2026-10-20 (confirmed via commit 9fed1bdb's diff removing the AGPL text, and the current LICENSE file) — the AGPL hosted-SaaS restriction flagged in 2026-08 no longer applies. Other changes since the last review: migrated on-disk storage from JSON to SQLite (v1.8.0, with explicit backup/downgrade warnings), added Home Assistant `update` entity integration, fixed an API-key-revocation gap (disabling/deleting/demoting a user now actually revokes their keys), fixed a registry-lookup redirect-caching bug, and pinned a dependency (Portwing) to patch a pre-auth connection-pool DoS. Score raised 7.8→8.2.
