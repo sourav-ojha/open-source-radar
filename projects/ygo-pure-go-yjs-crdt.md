@@ -75,6 +75,15 @@ embedding.
   with it directly; choose yrs if the rest of the stack is already Rust, ygo if it's Go.
 - Y-Sweet / Liveblocks-style hosted CRDT backends (not evaluated this run) — ygo is the
   self-hosted, no-SaaS-fee alternative at the cost of operating it yourself.
+- **Deln0r/ygo** (same name, unrelated org, discovered 2026-12-15) — a second independent
+  pure-Go Yjs port, also claiming byte-for-byte V1/V2 compatibility with yjs@13.6.33,
+  checked by 307 cross-language fixtures, plus its own `yserve` WebSocket server with
+  SQLite persistence. More aggressively versioned (v1.72.0 after ~7 months, effectively
+  solo-maintained: 597 of ~603 commits by one author, 94 stars/13 forks/2 subscribers) —
+  a rapid solo-release cadence that is itself a caution flag seen elsewhere in this
+  catalog. re:Earth's ygo remains the better bet on community/org backing; Deln0r's is
+  worth a second look only if its specific conformance-testing claims matter more than
+  maintainer diversity.
 
 ## Risks / Limitations
 - Relatively young for its claims (created April 2025), 76 stars/4 subscribers — real
@@ -93,3 +102,9 @@ editing feature before depending on it, given the modest external adoption so fa
 ### 2026-12-10
 Discovered via GitHub search during slot 2 (product infrastructure, APIs, backend
 components) discovery. Catalogued as PROTOTYPE, 7.2/10.
+
+### 2026-12-15
+Noted a competing independent implementation, Deln0r/ygo, during slot 7 discovery (see
+Alternatives). No change to score or status — re:Earth's ygo remains the more
+organically-maintained option; routine version bumps (v1.59.1→v1.62.1) since last
+review are not meaningful per §10.
