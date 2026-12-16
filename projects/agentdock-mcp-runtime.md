@@ -33,7 +33,7 @@ This is entirely agent-tooling infrastructure: an MCP server designed to be the 
 One AgentDock instance per machine (local Mac, LAN host, cloud VPS in its own architecture diagram), each exposing the same tool surface (files, shell, Git, Skills, MCP, browser automation, task execution) over MCP; a client connects to several instances to run cross-machine workflows in one conversation. Deliberately scoped to be execution-only — no chat UI, no model inference — which keeps it composable with whatever client is already in use.
 
 ## Maturity
-Emerging-to-established: active daily commits, Docker Hub pull badge and a Trendshift trending badge suggesting real adoption, v0.8.3 tagged release, 1,072 stars / 133 forks, documentation site and a Chinese-language community channel alongside the English README — an internationally used project, not a weekend build.
+Emerging-to-established: active daily commits, Docker Hub pull badge and a Trendshift trending badge suggesting real adoption, v1.2.0 tagged release (first stable 1.x line reached 2026-10-06), 1,315 stars / 172 forks, documentation site and a Chinese-language community channel alongside the English README — an internationally used project, not a weekend build.
 
 ## License
 Apache-2.0. No commercial-use restrictions.
@@ -52,3 +52,6 @@ PROTOTYPE, with caution — trial it against a disposable sandbox/VM to evaluate
 ## Change History
 ### 2026-09-23
 Initial discovery and review. Rotation slot 1 (AI agents, MCP, coding productivity).
+
+### 2026-12-16
+Meaningful update: v0.8.3 -> v1.2.0. v1.0.0 (2026-10-06) was the first stable 1.x release, converging the desktop control panel, the NexusDock Bridge pairing protocol, MCP tool-metadata schemas, and the update/distribution architecture — platform installers (Windows Setup, macOS whole-app update) now own install/rollback, with NexusDock R2 as the canonical distribution channel and immutable Git tags as the single source of truth across RC/Stable/container/R2/GitHub-Release artifacts. v1.1.0 added device-side Skill/Plugin install-and-backup to/from the NexusDock cloud drive — a real added dependency on a hosted SaaS component for that specific feature; the core local-machine MCP runtime itself remains self-hosted. v1.2.0 removed the self-evolving `evolve` tool and the `private_note_manage` tool, and trimmed high-frequency tool-call payloads (`exec_command`, `session_*`, `read_file`, `search_text`) specifically to reduce context-token cost. Stars grew from 1,072 to 1,315; still Apache-2.0. Status and recommendation unchanged (PROTOTYPE, trial on a disposable sandbox first) but score raised slightly for reaching a stable 1.x line and the deliberate context-token-efficiency work.

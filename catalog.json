@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "projects": [
   {
    "name": "herdr",
@@ -4001,7 +4001,7 @@
     "AI infrastructure"
    ],
    "status": "PROTOTYPE",
-   "relevance_score": 8.3,
+   "relevance_score": 8.4,
    "maturity": "emerging",
    "integration_effort": "low",
    "license": "MIT",
@@ -4048,10 +4048,10 @@
     "Self-hosting transfers billing-data compliance obligations to the operator"
    ],
    "first_seen": "2026-10-11",
-   "last_reviewed": "2026-11-01",
-   "last_meaningful_update": "2026-11-01",
-   "current_version": "v0.9.1",
-   "latest_release_date": "2026-10-29",
+   "last_reviewed": "2026-12-16",
+   "last_meaningful_update": "2026-12-16",
+   "current_version": "v0.15.0",
+   "latest_release_date": "2026-12-16",
    "source_links": [
     "https://github.com/gethardcount/hardcount",
     "https://github.com/gethardcount/hardcount/releases"
@@ -4060,7 +4060,7 @@
     "getvelox/velox",
     "Velox"
    ],
-   "notes": "GitHub API verified: MIT, 4 stars, 1 fork, pushed_at 2026-10-11, created_at 2026-04-07, archived:false, 19 open issues (active development). Single dominant contributor (sagarsuperuser, 1640 commits) plus dependabot. Published, reproducible failure-correctness benchmarks (leader SIGKILL at five kill points, partition drill) claim 0 duplicate/lost invoices with a documented negative control showing the same test fails hard (103 invoices for 40 periods) when a specific index is dropped \u2014 unusually rigorous verification method for a 4-star repo. UPDATE 2026-11-01: project renamed Velox -> Hardcount at v0.9.0 (2026-10-28); GitHub redirects getvelox/velox -> gethardcount/hardcount (HTTP 301, confirmed via API). Between the 2026-10-11 review (v0.3.2, 4 stars) and now (v0.9.1, 6 stars), ten tagged releases shipped real production-hardening: idempotency keys required on all usage-event ingestion endpoints (v0.7.0), a documented LiteLLM integration bug fix where proxy usage was silently not recorded at all prior to v0.5.0, mandatory multi-replica stop-all-then-start rollout support (v0.4.0), a security-review-driven fix requiring METRICS_TOKEN in production, a repair command for interrupted database migrations, private-IP webhook URL rejection, and a one-command Docker install with a full API reference. This is a meaningful update: the project went from 'engineering looks rigorous but had a real correctness gap in its flagship LiteLLM integration' to 'gap fixed, hardened for real partner installs, and renamed under a clearer brand' in three weeks.",
+   "notes": "GitHub API verified: MIT, 4 stars, 1 fork, pushed_at 2026-10-11, created_at 2026-04-07, archived:false, 19 open issues (active development). Single dominant contributor (sagarsuperuser, 1640 commits) plus dependabot. Published, reproducible failure-correctness benchmarks (leader SIGKILL at five kill points, partition drill) claim 0 duplicate/lost invoices with a documented negative control showing the same test fails hard (103 invoices for 40 periods) when a specific index is dropped \u2014 unusually rigorous verification method for a 4-star repo. UPDATE 2026-11-01: project renamed Velox -> Hardcount at v0.9.0 (2026-10-28); GitHub redirects getvelox/velox -> gethardcount/hardcount (HTTP 301, confirmed via API). Between the 2026-10-11 review (v0.3.2, 4 stars) and now (v0.9.1, 6 stars), ten tagged releases shipped real production-hardening: idempotency keys required on all usage-event ingestion endpoints (v0.7.0), a documented LiteLLM integration bug fix where proxy usage was silently not recorded at all prior to v0.5.0, mandatory multi-replica stop-all-then-start rollout support (v0.4.0), a security-review-driven fix requiring METRICS_TOKEN in production, a repair command for interrupted database migrations, private-IP webhook URL rejection, and a one-command Docker install with a full API reference. This is a meaningful update: the project went from 'engineering looks rigorous but had a real correctness gap in its flagship LiteLLM integration' to 'gap fixed, hardened for real partner installs, and renamed under a clearer brand' in three weeks. | 2026-12-16: meaningful update, and a genuine architecture change. v0.9.2 -> v0.15.0: the project deliberately narrowed scope rather than broadening it. v0.11.0-v0.13.0 removed general subscription machinery entirely (trials, pausing, mid-period item changes, scheduled plan changes/cancels, graduated/package pricing, automatic retries, write-offs, card-update links) in favor of doing one job: sell prepaid credit, bill AI usage from that credit, never charge a card for usage directly. v0.14.0 added accurate OpenAI pricing-model support (272k-token context pricing, GPT-5.6+ cache-write pricing, the GPT-6 family) verified against a captured-record test. v0.15.0 fixed invoice-timing/tax-recalculation correctness bugs. This is a real trade-off, not pure improvement: Hardcount is no longer a general usage-billing engine competing with Lago/Meteroid/OpenMeter on their home turf - it is now a narrower, more correct tool specifically for the 'sell AI usage credit' shape. Still MIT, still effectively single-maintainer, still pre-1.0.",
    "acted_on": false
   },
   {
@@ -15665,7 +15665,7 @@
     "developer productivity"
    ],
    "status": "PROTOTYPE",
-   "relevance_score": 7.6,
+   "relevance_score": 7.8,
    "maturity": "emerging",
    "integration_effort": "high",
    "license": "Apache-2.0",
@@ -15700,16 +15700,16 @@
     "Younger project (1,072 stars) relative to the operational trust it asks for"
    ],
    "first_seen": "2026-09-23",
-   "last_reviewed": "2026-09-23",
-   "last_meaningful_update": "2026-09-23",
-   "current_version": "v0.8.3",
-   "latest_release_date": "2026-09-09",
+   "last_reviewed": "2026-12-16",
+   "last_meaningful_update": "2026-12-16",
+   "current_version": "v1.2.0",
+   "latest_release_date": "2026-11-29",
    "source_links": [
     "https://github.com/uvwt/agentdock",
     "https://uvwt.github.io/agentdock-docs/"
    ],
    "aliases": [],
-   "notes": "Recommend trialing against a disposable sandbox/VM to evaluate the actual permission-boundary model before pointing at real infrastructure.",
+   "notes": "Recommend trialing against a disposable sandbox/VM to evaluate the actual permission-boundary model before pointing at real infrastructure. | 2026-12-16: meaningful update. v0.8.3 -> v1.2.0: v1.0.0 (2026-10-06) was the first stable 1.x release, converging the desktop control panel, the NexusDock Bridge pairing protocol, MCP tool-metadata schemas, and the update/distribution architecture (platform installers now own update install/rollback; NexusDock R2 is the canonical distribution channel). v1.1.0 added device-side Skill/Plugin install and backup to/from the NexusDock cloud drive (gated behind NexusDock SaaS being enabled - a real added dependency on a hosted component for that specific feature, core local-machine MCP runtime remains self-hosted). v1.2.0 removed the self-evolving 'evolve' tool and 'private_note_manage' tool and trimmed high-frequency tool-call payloads for lower context-token cost. Now 1,315 stars/172 forks (was 1,072/133). Still Apache-2.0.",
    "acted_on": false
   },
   {
@@ -28198,6 +28198,263 @@
    ],
    "aliases": [],
    "notes": "GitHub API confirmed AGPL-3.0, 205 stars, 18 forks, 12 subscribers, 0 open issues, created 2026-08-29, pushed 2026-12-15. README confirms AGPL-3.0 license with MIT for v0.2.0 and earlier, alpha/single-user status, and the MCP tool list.",
+   "acted_on": false
+  },
+  {
+   "name": "SMG (Shepherd Model Gateway)",
+   "slug": "smg-shepherd-model-gateway",
+   "repo_url": "https://github.com/smg-project/smg",
+   "website": "https://lightseek.org/smg/",
+   "description": "Engine-agnostic Rust LLM inference gateway unifying self-hosted serving engines (vLLM, SGLang, TensorRT-LLM, TokenSpeed, MLX) and cloud providers (OpenAI, Anthropic, Gemini, xAI, Bedrock, Azure OpenAI) behind one OpenAI/Anthropic-compatible endpoint, with KV-cache-aware radix-tree routing, gRPC prefill/decode disaggregation, WASM plugins, and native MCP tool execution.",
+   "category": [
+    "AI & agent infrastructure",
+    "model gateways",
+    "local inference",
+    "infrastructure"
+   ],
+   "status": "PROTOTYPE",
+   "relevance_score": 7.8,
+   "maturity": "mature",
+   "integration_effort": "medium",
+   "license": "Apache-2.0",
+   "commercial_use_notes": "Apache-2.0 per GitHub API license field and LICENSE file. No restriction on commercial use, self-hosting, or embedding.",
+   "deployment": [
+    "Docker (lightseekorg/smg)",
+    "Kubernetes via Helm (oci://ghcr.io/smg-project/charts/smg)",
+    "pip install smg (PyPI, confirmed v1.16.0)",
+    "cargo install smg",
+    "self-hosted single binary, no external server dependency"
+   ],
+   "interfaces": [
+    "HTTP (OpenAI Chat Completions/Completions/Embeddings/Rerank, Anthropic Messages, Gemini, Responses/Conversations)",
+    "gRPC streaming pipeline to backend engines",
+    "CLI (smg launch)",
+    "MCP tool execution with approval policies and audit logging",
+    "WebSocket/WebRTC realtime"
+   ],
+   "use_cases": [
+    "Front a self-hosted Ollama/vLLM deployment with one stable OpenAI-compatible endpoint instead of hand-rolling a router",
+    "Load-balance across several self-hosted inference workers (e.g. a small GPU box pool) with cache-aware routing instead of plain round-robin",
+    "Give agent tooling one endpoint that transparently spans cloud providers (OpenAI/Anthropic/Gemini/Bedrock) and self-hosted engines",
+    "Use the built-in MCP tool execution layer as the single chokepoint for tool-call approval/audit across multiple backends",
+    "Study the cache-aware radix-tree routing and prefill/decode disaggregation design even without adopting the binary"
+   ],
+   "product_opportunities": [
+    "Could anchor a self-hosted 'bring your own GPU' inference tier for a product that currently only resells OpenAI/Anthropic tokens",
+    "The chat-history storage + multi-tenant auth features are a usable starting point for a white-labelled LLM-gateway add-on inside an existing SaaS"
+   ],
+   "alternatives": [
+    "Bifrost (maximhq/bifrost, already catalogued) - closed-model API aggregation and MCP/agent gateway focus rather than GPU-serving-engine routing",
+    "LiteLLM - Python, broad provider coverage, no native KV-cache-aware radix routing or gRPC prefill/decode disaggregation",
+    "A serving engine's own built-in router (e.g. vLLM router) - single-engine only, no cross-engine or cross-provider unification",
+    "NVIDIA Triton / KServe - heavier, Kubernetes-native model-serving platforms aimed at MLOps teams, not a drop-in gateway"
+   ],
+   "why_it_matters": "This is the piece that sits between an agent/app and whatever actually runs inference, and it is the part that is genuinely hard to get right at scale: radix-tree KV-cache tracking across workers, prefill/decode disaggregation, and DP-aware routing are multi-month systems-engineering problems, not a weekend wrapper. Endorsed with a technical write-up on the official PyTorch engineering blog, which is a real quality signal uncommon for a gateway this young.",
+   "why_not_build_it_myself": "Cache-aware radix-tree routing across five different inference engines plus a gRPC streaming pipeline is not something to reimplement for a side project; the payoff only shows up once you are actually running your own GPU-backed inference fleet.",
+   "risks": [
+    "Primary value only materializes if self-hosting inference engines (vLLM/SGLang/etc.); for pure cloud-API usage the differentiation over a simpler gateway like Bifrost is smaller",
+    "Young as a named project (created Nov 2025 under the 'lightseek' org) despite the PyTorch blog endorsement - verify production behavior before trusting it with real traffic",
+    "Only 2 GitHub subscribers against 781 stars/251 forks - community size is still small relative to the engineering surface area"
+   ],
+   "first_seen": "2026-12-16",
+   "last_reviewed": "2026-12-16",
+   "last_meaningful_update": "2026-12-16",
+   "current_version": "v1.16.0",
+   "latest_release_date": "2026-12-14",
+   "source_links": [
+    "https://github.com/smg-project/smg",
+    "https://lightseek.org/smg/",
+    "https://pytorch.org/blog/lightseek-smg/",
+    "https://pypi.org/project/smg/"
+   ],
+   "aliases": [],
+   "notes": "Discovered via GitHub search/repositories during slot 1 (AI agents/MCP/coding productivity) discovery. Confirmed as a genuine multi-contributor project (6+ real contributors with four-figure commit counts, not a solo-AI-agent-driven repo) via the /contributors endpoint, and confirmed version 1.16.0 directly against PyPI rather than trusting the GitHub-rendered page.",
+   "acted_on": false
+  },
+  {
+   "name": "TrueForge",
+   "slug": "trueforge-agent-harness",
+   "repo_url": "https://github.com/truefoundry/trueforge",
+   "website": "https://trueforge.dev",
+   "description": "Open-source agent harness from TrueFoundry (an established MLOps/AI-infra company): runs the full agent execution loop - model calls, MCP tools, skills, sandboxing, approvals, context management, session state - and exposes it as a bundled chat UI, an HTTP API with a TypeScript SDK, and an embeddable UI SDK, scaling from a single local SQLite process to a Postgres/Redis/Helm-deployed hosted mode.",
+   "category": [
+    "AI & agent infrastructure",
+    "agent orchestration",
+    "coding agents",
+    "product building blocks"
+   ],
+   "status": "PROTOTYPE",
+   "relevance_score": 8.6,
+   "maturity": "emerging",
+   "integration_effort": "low",
+   "license": "MIT",
+   "commercial_use_notes": "MIT per LICENSE file and GitHub API. No restriction on commercial use, self-hosting, embedding, or reselling the embeddable UI SDK inside a paid product.",
+   "deployment": [
+    "npx @truefoundry/trueforge@latest (local, SQLite, single process)",
+    "Docker Compose (hosted mode, Postgres + Redis)",
+    "Kubernetes via Helm",
+    "Railway one-click deploy"
+   ],
+   "interfaces": [
+    "Bundled chat UI",
+    "HTTP API (OpenAPI)",
+    "TypeScript SDK (@truefoundry/trueforge-sdk)",
+    "Embeddable UI SDK (@truefoundry/trueforge-ui)",
+    "MCP client (remote servers, header auth or OAuth, in-chat authorization)"
+   ],
+   "use_cases": [
+    "Stand up an internal agent assistant (models + MCP tools + skills + sandbox, catalog-configured) without building the harness plumbing from scratch",
+    "Embed the UI SDK directly into an existing React/Next.js product to ship an in-app AI assistant instead of building a chat interface and session store",
+    "Use the sandbox-as-tool feature (Daytona today) to let an agent safely run and test code as part of a workflow",
+    "Run scheduled, unattended agent jobs via the built-in Schedules feature",
+    "Prototype a micro-SaaS 'agent product' quickly in local mode, then graduate to hosted mode (Postgres/Redis/Helm) for real users"
+   ],
+   "product_opportunities": [
+    "The embeddable chat UI SDK + HTTP API + TS SDK combination is close to a ready-made 'add an AI assistant to your product' building block - directly matches the micro-SaaS axis of shortening idea-to-shipped-product time",
+    "Could become the agent-runtime layer behind a client-facing assistant feature in one of Sourav's own products instead of hand-building session/tool/approval plumbing"
+   ],
+   "alternatives": [
+    "Archestra (archestra-ai/archestra, already catalogued, PROTOTYPE 7.7) - closer to an LLM/MCP gateway + registry + enterprise SSO platform than an embeddable per-product agent harness, and AGPL-3.0/Enterprise dual-licensed where TrueForge is plain MIT",
+    "LightAgent (already catalogued, PROTOTYPE 7.8) - durable-execution/job-subagent runtime, no bundled chat UI or embeddable UI SDK",
+    "Building directly on the Claude Agent SDK or OpenAI's Agents SDK - lower-level, no bundled UI, sandboxing, or hosted-mode deployment story out of the box",
+    "deepagents - named directly in TrueForge's own published benchmark as a comparison point"
+   ],
+   "why_it_matters": "This is a legitimate alternative to building agent-runtime plumbing (session persistence, tool approval, sandboxing, context management) by hand before a product's actual AI feature can ship. Backed by TrueFoundry, an established MLOps company, with a published cost/accuracy benchmark against Claude Managed Agents and deepagents rather than bare marketing claims.",
+   "why_not_build_it_myself": "Streaming, session persistence, sandboxed tool execution, approval flows, and a usable chat UI are each individually non-trivial; building all of them before getting to the actual product feature is exactly the kind of scaffolding this axis of the radar exists to avoid rebuilding.",
+   "risks": [
+    "Young (created July 2026, ~5 months old) - the hosted-mode production path (Postgres/Redis/Helm) is less battle-tested than the local-mode quickstart",
+    "README explicitly warns local mode has no login by default and is not meant for anything beyond localhost - do not skip graduating to hosted mode for anything shared",
+    "Benchmarks are self-published by the vendor (though methodology and code are open in the benchmark/ directory, unlike a bare marketing claim)",
+    "Backed by a commercial company (TrueFoundry) - core is MIT now, but worth watching for any future dual-licensing of new features"
+   ],
+   "first_seen": "2026-12-16",
+   "last_reviewed": "2026-12-16",
+   "last_meaningful_update": "2026-12-16",
+   "current_version": "v0.189.0 (trueforge-ui, npm-confirmed)",
+   "latest_release_date": "2026-12-09",
+   "source_links": [
+    "https://github.com/truefoundry/trueforge",
+    "https://trueforge.dev",
+    "https://trueforge.dev/benchmarking",
+    "https://www.npmjs.com/package/@truefoundry/trueforge"
+   ],
+   "aliases": [],
+   "notes": "Discovered via GitHub search/repositories during slot 1 discovery. Version confirmed against the npm registry for @truefoundry/trueforge-ui rather than the GitHub-rendered release page; the monorepo ships several packages (trueforge, trueforge-sdk, trueforge-ui, trueforge-core) versioned independently via changesets, so no single version string covers the whole project.",
+   "acted_on": false
+  },
+  {
+   "name": "ask-kit",
+   "slug": "ask-kit-context-mcp",
+   "repo_url": "https://github.com/temet-ai/ask-kit",
+   "website": "https://temet.ai/docs/ask-kit/",
+   "description": "MCP server that gives a coding agent a single `ask` tool to keep its own context small: a cheap 'investigator' model writes small JavaScript REPL programs on demand to search the current repository and the agent's own past Claude Code/Codex/Copilot CLI/Gemini CLI/opencode session logs, returning a short answer with path:line or session/event citations instead of the agent doing the searching itself.",
+   "category": [
+    "AI & agent infrastructure",
+    "context engineering",
+    "agent memory",
+    "coding agents"
+   ],
+   "status": "PROTOTYPE",
+   "relevance_score": 7.6,
+   "maturity": "experimental",
+   "integration_effort": "low",
+   "license": "MIT",
+   "commercial_use_notes": "MIT, no restriction.",
+   "deployment": [
+    "npm-installable MCP server, run locally alongside any MCP-capable coding agent"
+   ],
+   "interfaces": [
+    "MCP server (one tool: ask)",
+    "CLI (ask --continue follow-up mode)"
+   ],
+   "use_cases": [
+    "Let a coding agent ask 'how are the exporters built and registered, and which tests cover them?' instead of opening and reading every file itself, saving context budget for the actual edit",
+    "Query past Claude Code/Codex/Copilot CLI/Gemini CLI/opencode session logs ('what did we already try for this bug?') without manually re-reading old transcripts",
+    "Add a project-specific 'domain' beyond the two built-ins (code, sessions) for other structured data an agent should be able to query cheaply"
+   ],
+   "product_opportunities": [],
+   "alternatives": [
+    "Claude Code subagents / Code Mode / recursive LLM calls - the README explicitly documents how ask-kit differs from each in docs/user-guide/code-mode.md",
+    "Plain grep/file-read tool calls by the primary agent - the status quo this directly targets, and the one ask-kit is trying to reduce"
+   ],
+   "why_it_matters": "Context budget is the real constraint on long agent sessions, and most of it is spent on investigation rather than the task itself. Pushing that investigation into a disposable sub-context that returns a short cited answer is a clean, narrow fix directly on the 'AI-agent leverage' axis, and the multi-harness session-search angle (reading past Codex/Copilot/Gemini CLI logs, not just Claude Code's) is a genuinely useful detail most agent-memory tools skip.",
+   "why_not_build_it_myself": "The JS-REPL-per-question investigator pattern and the per-harness session-log parsers (Claude Code, Codex, Copilot CLI, Gemini CLI, opencode all store sessions differently) are exactly the kind of fiddly, low-glory plumbing worth not rebuilding for a one-tool MCP server.",
+   "risks": [
+    "Solo-maintained, created mid-November 2026 (about one month old) with only 1 star and all 6 open issues self-filed by the same author - no independent validation yet",
+    "Quality depends on the 'cheap investigator model' chosen for the REPL loop; no published accuracy benchmark, only example transcripts",
+    "Very new - treat as a prototype to trial on a real repo, not a dependency to commit to yet"
+   ],
+   "first_seen": "2026-12-16",
+   "last_reviewed": "2026-12-16",
+   "last_meaningful_update": "2026-12-16",
+   "current_version": "Unclear based on available documentation (no tagged GitHub release found; npm package not confirmed)",
+   "latest_release_date": "Unclear based on available documentation",
+   "source_links": [
+    "https://github.com/temet-ai/ask-kit",
+    "https://temet.ai/docs/ask-kit/"
+   ],
+   "aliases": [],
+   "notes": "Discovered via GitHub search/repositories during slot 1 discovery. No GitHub release tag or npm registry entry found at review time; version/date left unconfirmed per the standing rule against fabricating version numbers.",
+   "acted_on": false
+  },
+  {
+   "name": "Token Bank",
+   "slug": "tokenbank-personal-ai-factory",
+   "repo_url": "https://github.com/wink-run/tokenbank",
+   "website": "https://tokenbank.wink.run",
+   "description": "Local-first gateway that unifies the models and coding-agent harnesses installed across a person's own devices (laptop, workstation, server) behind one API/key, plus an opt-in 'Agent Plaza' marketplace for hiring or publishing agents to run tasks on other people's idle device capacity for credits.",
+   "category": [
+    "AI & agent infrastructure",
+    "model gateways",
+    "agent orchestration",
+    "experimental"
+   ],
+   "status": "STUDY",
+   "relevance_score": 7.0,
+   "maturity": "emerging",
+   "integration_effort": "medium",
+   "license": "Apache-2.0",
+   "commercial_use_notes": "Apache-2.0, no restriction on the client itself; the hosted 'Agent Plaza' marketplace and relay service are third-party-dependent (wink.run), not purely self-hosted.",
+   "deployment": [
+    "Desktop app (macOS .dmg, Windows .exe, auto-update)",
+    "local gateway process, direct P2P connection with relay fallback (no Tailscale setup required)"
+   ],
+   "interfaces": [
+    "HTTP API (OpenAI-compatible-ish, /v1/agent/responses, /v1/agent/harnesses)",
+    "desktop GUI",
+    "mobile app"
+   ],
+   "use_cases": [
+    "Give a dashboard or script one stable endpoint across several personal devices each running a different model/agent, instead of separate configs per machine",
+    "Study the device-pairing and NAT-traversal-with-relay-fallback design as a pattern for a 'reach my own homelab from anywhere' feature",
+    "Study the 'Agent Plaza' hire-an-agent marketplace as a product-shape idea, independent of using this specific implementation"
+   ],
+   "product_opportunities": [
+    "The 'hire an agent for a task, paid in credits, from a plaza listing' pattern is a genuinely interesting micro-SaaS shape worth noting even if this specific project is not adopted - a narrower, trust-scoped version of it (e.g. internal team agent marketplace) could be a real product"
+   ],
+   "alternatives": [
+    "Tailscale/WireGuard + a self-hosted gateway, built by hand, for the cross-device-unification half of this",
+    "Hardcount/other AI-billing engines (already catalogued) for the credits/billing half, if building a narrower internal version"
+   ],
+   "why_it_matters": "Most LLM-gateway projects stop at 'unify provider APIs.' This one additionally tries to unify an individual's own heterogeneous compute (laptop model, workstation model, server agent) behind one key, which is a less-crowded problem, and its marketplace layer is a legible early example of an 'agent economy' product shape rather than just another gateway.",
+   "why_not_build_it_myself": "The P2P-with-relay-fallback device pairing (direct connection attempted first, relay used only when needed, no manual Tailscale setup) is the kind of networking plumbing not worth re-deriving just to evaluate the marketplace idea.",
+   "risks": [
+    "Running arbitrary tasks from strangers on your own hardware via the Agent Plaza marketplace is a meaningfully different trust model than a normal gateway - no independent security review found",
+    "Built heavily with AI-agent assistance (contributors list shows 'claude' and 'cursoragent' with four-figure and three-figure commit counts alongside the human maintainers) - not a red flag by itself in 2026, but worth factoring into confidence about code review rigor",
+    "Consumer-product framing (desktop app, mobile app, YouTube demo) rather than a dev-tool-first design - less directly reusable as infrastructure than a plain gateway",
+    "Apache-2.0 covers the client, but the marketplace/relay service itself is a hosted dependency (wink.run), not something self-hostable end-to-end today"
+   ],
+   "first_seen": "2026-12-16",
+   "last_reviewed": "2026-12-16",
+   "last_meaningful_update": "2026-12-16",
+   "current_version": "v0.7.5",
+   "latest_release_date": "2026-12-15",
+   "source_links": [
+    "https://github.com/wink-run/tokenbank",
+    "https://tokenbank.wink.run"
+   ],
+   "aliases": [],
+   "notes": "Discovered via GitHub search/repositories during slot 1 discovery. Held to STUDY rather than PROTOTYPE given the marketplace trust model is unproven and the project is more consumer-product than dev-infrastructure in framing.",
    "acted_on": false
   }
  ]
