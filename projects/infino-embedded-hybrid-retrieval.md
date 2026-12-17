@@ -70,9 +70,18 @@ Apache-2.0 — unrestricted commercial use.
   the published numbers are first-party.
 
 ## Recommendation
-PROTOTYPE — worth a trial on a small Node service that currently fakes search with a SQL `LIKE`
-query or has no search at all, before committing to it for anything production-critical.
+USE NOW (updated 2026-12-17, was PROTOTYPE) — worth a trial on a small Node service that
+currently fakes search with a SQL `LIKE` query or has no search at all; the 1.0 release
+removes the main "still pre-1.0" hesitation from the original review.
 
 ## Change History
 ### 2026-10-24
 Discovered. Catalogued at PROTOTYPE, 7.8/10.
+
+### 2026-12-17
+Meaningful update: v0.11.11 → v1.0.0 — reached the first stable release line. The
+release notes themselves describe routine fixes (disk-cache double-fetch, cold-query
+dependent reads, memory handling on a refused statement) rather than a new capability,
+but the 1.0 milestone is a real maturity signal after a steady daily-release cadence.
+GitHub API: 228 stars/41 forks/3 subscribers, still not archived, actively developed.
+Status bumped PROTOTYPE → USE NOW, score 7.8 → 8.0. Slot 2 run.

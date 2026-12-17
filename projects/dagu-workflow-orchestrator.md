@@ -60,3 +60,13 @@ a `dagu start --only` flag to run selected steps, and a `secret resolve` CLI com
 Real capability expansion — workflows can now pause for human input and drive a browser
 as a first-class step type — not a patch release. Does not change the USE NOW
 recommendation.
+
+### 2026-12-17
+Meaningful update: v2.17.2 → v2.30.1. Added native coding-agent CLI steps
+(`harness.run`/`agent.run` for Claude, Codex, Copilot, Cursor, Goose, Kilo, Kiro,
+OpenCode, Cline, Pi, Qwen, Droid, and Oh My Pi), "Connections" — a one-time sign-in to
+Google, an OAuth2 service, or an MCP server that steps then reuse — skill management
+through MCP clients and the Web UI, ssh-agent-based signing for SSH/git steps, and a
+beta Dagu Desktop app with apt/dnf packages. This moves Dagu from a script/DAG
+orchestrator toward a plausible lightweight control plane for a small fleet of coding
+agents, not just cron jobs. Score 8.5 → 8.6. Still USE NOW. Slot 2 run.

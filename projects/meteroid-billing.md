@@ -95,3 +95,11 @@ clock, charge-keyed line IDs, one totals function) and a "billing safety net"
 1,231→1,362, forks →87. Does not change the recommendation — still STUDY, Lago remains
 the safer immediate adopt — but the correctness-engineering direction is a positive
 signal for the architecture-study case specifically. Slot 7 run.
+
+### 2026-12-17
+Meaningful update: v2.2.3 → v2.5.2. Added an AI-gateway module (LiteLLM-compatible
+routes plus OTLP ingestion), a licensing system (license metadata, non-production/
+ephemeral licenses), entitlement features that now apply across every plan version, and
+a standalone image with direct ClickHouse ingestion (fewer moving parts to self-host).
+Stars 1,362→1,390. Still AGPL-3.0, still self-described "experimental." Score 7.4 → 7.6.
+Still STUDY. Slot 2 run.
