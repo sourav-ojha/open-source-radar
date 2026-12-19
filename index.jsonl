@@ -458,3 +458,7 @@
 {"slug": "asterdrive-self-hosted-file-infra", "repo_url": "https://github.com/AsterCommunity/AsterDrive", "name": "AsterDrive", "status": "PROTOTYPE", "score": 7.6, "last_reviewed": "2026-12-17", "current_version": "v0.7.3", "aliases": []}
 {"slug": "egres-postgres-compatible-db", "repo_url": "https://github.com/manishrjain/egres", "name": "Egres", "status": "STUDY", "score": 7.4, "last_reviewed": "2026-12-17", "current_version": "v0.2610.0", "aliases": []}
 {"slug": "zilla-multi-protocol-gateway", "repo_url": "https://github.com/aklivity/zilla", "name": "Zilla", "status": "STUDY", "score": 7.3, "last_reviewed": "2026-12-17", "current_version": "2.8.5", "aliases": []}
+{"slug": "rustxng", "repo_url": "https://github.com/RustXNG/RustXNG", "name": "RustXNG", "status": "PROTOTYPE", "score": 8.3, "last_reviewed": "2026-12-19", "current_version": "v0.70.1", "aliases": []}
+{"slug": "backlot-saas-api-emulator", "repo_url": "https://github.com/brekkylab/backlot", "name": "Backlot", "status": "PROTOTYPE", "score": 8.0, "last_reviewed": "2026-12-19", "current_version": "v0.1.3", "aliases": []}
+{"slug": "img-text-selection", "repo_url": "https://github.com/vergil-lai/img-text-selection", "name": "img-text-selection", "status": "PROTOTYPE", "score": 7.3, "last_reviewed": "2026-12-19", "current_version": "v0.3.1", "aliases": []}
+{"slug": "hanji-office-doc-lens", "repo_url": "https://github.com/sinteric/hanji", "name": "hanji", "status": "STUDY", "score": 7.0, "last_reviewed": "2026-12-19", "current_version": "unreleased", "aliases": []}
