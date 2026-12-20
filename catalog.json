@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "projects": [
     {
       "name": "RustXNG",
@@ -3870,7 +3870,7 @@
         "product infrastructure"
       ],
       "status": "PROTOTYPE",
-      "relevance_score": 8.3,
+      "relevance_score": 8.5,
       "maturity": "emerging",
       "integration_effort": "low",
       "license": "Apache-2.0",
@@ -3909,19 +3909,19 @@
       "risks": [
         "single-maintainer-dominant at ~6 months old",
         "sync/multi-user only via proprietary Pad Cloud",
-        "no independent security audit found"
+        "no independent security audit found despite the new access-control model"
       ],
       "first_seen": "2026-09-20",
-      "last_reviewed": "2026-09-20",
-      "last_meaningful_update": "2026-09-20",
-      "current_version": "v0.16.0",
-      "latest_release_date": "2026-09-14",
+      "last_reviewed": "2026-12-20",
+      "last_meaningful_update": "2026-12-20",
+      "current_version": "v0.27.0",
+      "latest_release_date": "2026-12-18",
       "source_links": [
         "https://github.com/PerpetualSoftware/pad",
         "https://getpad.dev"
       ],
       "aliases": [],
-      "notes": "Created 2026-03-26, 181 stars, 24 forks, weekly release cadence.",
+      "notes": "2026-12-20: v0.16.0 -> v0.27.0 since last review. Meaningful since Sept: 'no standing admin access' security model (platform admins can no longer open other workspaces without owner-granted support access), agent presence indicators that distinguish 'working' from merely 'online' via tool-hook activity reports, an account security log (sign-ins/2FA/key changes, 90 days), in-app privacy-policy/ terms change notices, and cross-tab item history (back/forward). Release cadence stayed weekly-to-daily throughout. Created 2026-03-26, now well past 200 stars.",
       "acted_on": false
     },
     {
@@ -12531,7 +12531,7 @@
         "developer productivity"
       ],
       "status": "PROTOTYPE",
-      "relevance_score": 7.8,
+      "relevance_score": 8.3,
       "maturity": "emerging",
       "integration_effort": "low",
       "license": "MIT",
@@ -12566,21 +12566,21 @@
       "why_it_matters": "No other catalogued tool answers 'which of my MCP tools are agents actually using, and what is the tool list costing me in context tokens' — this is MCP-specific analytics backed by a conformance-tested, 8-language SDK family rather than a single-language prototype.",
       "why_not_build_it_myself": "Multi-language SDK parity across 8 languages with a shared conformance suite, OpenTelemetry bridging, and a release-comparison dashboard is realistically a multi-week build for value that would otherwise be scoped down to logging for one server in one language.",
       "risks": [
-        "Single-maintainer project (1 contributor on GitHub) — bus-factor risk",
-        "Very new (created 2026-10-03), 20 stars — unproven at any real scale",
-        "Server-side storage/internals are not documented in the README — confirm retention and storage requirements before production use"
+        "Still effectively single-maintainer (one dominant contributor) despite the broadened feature set",
+        "Still small (25 stars) — unproven at real scale",
+        "Server-side storage/retention internals still not fully documented outside the compression release note"
       ],
       "first_seen": "2026-10-22",
-      "last_reviewed": "2026-10-22",
-      "last_meaningful_update": "2026-10-22",
-      "current_version": "v0.7.0",
-      "latest_release_date": "2026-10-16",
+      "last_reviewed": "2026-12-20",
+      "last_meaningful_update": "2026-12-20",
+      "current_version": "core/v0.17.0",
+      "latest_release_date": "2026-12-10",
       "source_links": [
         "https://github.com/mcpspan/mcpspan",
         "https://mcpspan.com"
       ],
       "aliases": [],
-      "notes": "GitHub API verified: MIT, 20 stars, 0 subscribers, 0 forks, created 2026-10-03, pushed_at 2026-10-21/22, archived:false, 1 contributor. Discovered via Show HN (2026-10-20, 1 point — low HN traction, catalogued on README/architecture substance instead).",
+      "notes": "2026-12-20: v0.7.0 -> core/v0.17.0 since last review (25 stars, up from 20). Meaningful changes: mcpspan-proxy lets a server in any language report to mcpspan with zero code changes (stdio or HTTP proxy, ghcr.io/mcpspan/proxy), removing the per-language SDK-call requirement entirely; a built-in MCP server at /mcp with OAuth sign-in lets Claude/Cursor/Claude Code query the dashboard's own data; a release report compares one server version against the previous one (errors, latency, failure kinds) with a verdict; a new 'where agents get lost' view shows whether a failed tool call was retried, abandoned, or worked around. Still single-maintainer.",
       "acted_on": false
     },
     {
@@ -29039,6 +29039,193 @@
       ],
       "aliases": [],
       "notes": "GitHub API reports license as NOASSERTION; verified via raw.githubusercontent.com that the actual license is the custom Aklivity Community License Agreement v1.0 (source-available, SaaS-competing-use excluded) plus Apache-2.0 for selected components - flagged loudly per AGENT.md section 14 rather than trusting the API's NOASSERTION label or assuming permissive open source. 1,669 stars, 149 forks, 70 subscribers, 440 open issues, created 2021-12-07 - a real multi-year community (Slack, Artifact Hub listing), not an inflated-engagement signal. Discovered via GitHub search/repositories topic:api-gateway during slot 2 (product infrastructure) discovery.",
+      "acted_on": false
+    },
+    {
+      "name": "Shumai",
+      "slug": "shumai-frame-io-alternative",
+      "repo_url": "https://github.com/shumaiOne/shumai",
+      "website": "https://shumai.one",
+      "description": "Open-source, self-hosted Frame.io alternative for creative teams: frame-accurate video/image review and timestamped annotation, secure client sharing with watermarking, S3-compatible storage with auto-archival, NLE export (Premiere XML, DaVinci EDL, FCP, Avid), and an optional built-in AI agent system (MCP server + @mention reviewers) layered on top of a traditional review tool.",
+      "category": [
+        "product building blocks",
+        "self-hosted SaaS alternatives",
+        "media/creative tooling"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 8.2,
+      "maturity": "emerging",
+      "integration_effort": "medium",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, no restrictions on commercial use, self-hosting, or white-labeling as a client-review layer in a product.",
+      "deployment": [
+        "Docker Compose",
+        "Kubernetes (EKS deployment example in-repo)",
+        "self-hosted"
+      ],
+      "interfaces": [
+        "Web UI",
+        "MCP server (/mcp)",
+        "CLI (shumai-cli)"
+      ],
+      "use_cases": [
+        "Self-hosted client review/approval portal for video, image, 3D, and document deliverables instead of a Frame.io subscription",
+        "Frame-specific annotation and timestamped comments exported straight back into an NLE timeline",
+        "Semantic search across a media library by visual/conceptual meaning",
+        "Local video transcription (whisper-small) for searchable, clickable transcripts"
+      ],
+      "product_opportunities": [
+        "Could be embedded or white-labeled as the client-approval layer of an agency/creative-services product instead of building review tooling from scratch",
+        "The 'agentic Kanban' pattern (mention an AI agent as a teammate in a comment, scoped MCP tool access per agent) is worth studying for any human+agent approval workflow, even outside media review"
+      ],
+      "alternatives": [
+        "Frame.io (the SaaS this directly targets, now more expensive and bundled with AI features Shumai treats as optional)",
+        "Vimeo Review / Wipster-style tools",
+        "A hand-rolled S3 + signed-link sharing setup (the status quo it replaces)"
+      ],
+      "why_it_matters": "Covers the full creative-review workflow (annotation, approvals, NLE round-trip, watermarking, archival) in one self-hosted MIT tool, with the AI-agent layer kept strictly optional rather than forced.",
+      "why_not_build_it_myself": "Frame-accurate drawing/comment tools, multi-format NLE export (four different edit-list formats), 3D turntable rendering, and a transcoding/archival pipeline across image, video, audio, and office-document formats would be weeks of work to replicate for a side project.",
+      "risks": [
+        "Young project (created 2026-05-19); many moving parts to self-host (Postgres, S3-compatible storage, Gotenberg, whisper-small, DBOS) raise operational surface",
+        "AI agent/agentic-Kanban features are explicitly described as work in progress",
+        "Effectively one dominant maintainer (Yiling-J, ~1,495 commits vs. next contributor at 3) despite healthy stars/forks — bus-factor risk"
+      ],
+      "first_seen": "2026-12-20",
+      "last_reviewed": "2026-12-20",
+      "last_meaningful_update": "2026-12-20",
+      "current_version": "v0.7.5",
+      "latest_release_date": "2026-12-16",
+      "source_links": [
+        "https://github.com/shumaiOne/shumai",
+        "https://shumai.one",
+        "https://docs.shumai.one/getting-started/overview"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: MIT, 305 stars, 41 forks, 3 subscribers, created 2026-05-19, pushed 2026-12-20, archived:false. Active Discourse forum, docs site, and Docker Hub image all live; Docker pull-count badge present in README.",
+      "acted_on": false
+    },
+    {
+      "name": "Ant AI Vision",
+      "slug": "ant-ai-vision-agent-observability",
+      "repo_url": "https://github.com/antgroup/ai-vision",
+      "website": "https://antgroup.github.io/ai-vision/",
+      "description": "Self-hosted, open-source agent observability and diagnostics platform: traces, token usage/cost, tool and MCP calls, memory, and skill loads across agent sessions, with a built-in trace-comparison view, release-regression checks, and Langfuse-SDK compatibility. Jointly developed by Ant Group's observability team and OceanBase.",
+      "category": [
+        "AI & agent infrastructure",
+        "LLM observability",
+        "developer productivity"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 8.1,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0, no restrictions on commercial use or embedding.",
+      "deployment": [
+        "Personal all-in-one (single-command deploy skill)",
+        "Docker",
+        "Kubernetes",
+        "self-hosted"
+      ],
+      "interfaces": [
+        "Web dashboard",
+        "Langfuse-compatible SDK",
+        "OpenTelemetry",
+        "MCP-call observability",
+        "collection plugins (Codex, Claude Code, OpenClaw)"
+      ],
+      "use_cases": [
+        "Compare two runs of the same agent task side by side to find what retried or ballooned in token usage",
+        "Track MCP tool/resource/prompt calls, grouped by server and tool, with latency and error rates",
+        "Recalculate historical run cost against the model pricing in effect at the time, without rerunning the agent",
+        "See which skills loaded in a session and tell reported tool calls apart from inferred reads"
+      ],
+      "product_opportunities": [
+        "Drop-in observability for any agent-facing feature shipped inside a product, instead of building tracing and cost estimation in-house"
+      ],
+      "alternatives": [
+        "Langfuse (mainstream, not catalogued per spec, but ai-vision explicitly ships a head-to-head comparison page against it)",
+        "Laminar (catalogued) — general LLM call tracing, not MCP/skill-call specific",
+        "Opslane (catalogued) — different focus (on-call/alerting, not agent trace diagnostics)"
+      ],
+      "why_it_matters": "Backed by two real engineering teams at a large company (Ant Group + OceanBase) rather than a solo weekend project, with concrete differentiators over Langfuse: MCP-call and skill-load observability, and model-pricing-aware historical cost recalculation.",
+      "why_not_build_it_myself": "Multi-framework OTel instrumentation (LangGraph, Deep Agents, Go/Eino), a trace-comparison UI, and cost estimation that accounts for cached-input/output pricing changes over time is a substantial build to replicate for internal use.",
+      "risks": [
+        "Very new as a public repo (created 2026-11-13), 71 stars — still building an independent track record outside its parent org",
+        "Feature set still tracked against 0.8 ('Tick') and 0.9 ('Tock') stability milestones — not yet declared stable",
+        "Evaluated via README/docs; storage/retention behavior at real production scale not independently verified"
+      ],
+      "first_seen": "2026-12-20",
+      "last_reviewed": "2026-12-20",
+      "last_meaningful_update": "2026-12-20",
+      "current_version": "v0.7.1",
+      "latest_release_date": "2026-12-10",
+      "source_links": [
+        "https://github.com/antgroup/ai-vision",
+        "https://antgroup.github.io/ai-vision/",
+        "https://aivision.mintlify.site/en/introduction"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: Apache-2.0, 71 stars, 21 forks, 0 subscribers, created 2026-11-13, pushed 2026-12-20, archived:false. Contributors are distributed across real individuals (webup 79, knqiufan 41, XiaoFeiASK 21, sc-source 20, ...), not a single-author pattern.",
+      "acted_on": false
+    },
+    {
+      "name": "Oxen",
+      "slug": "oxen-selfhosted-timetracking-invoicing",
+      "repo_url": "https://github.com/loopwerk/Oxen",
+      "website": "",
+      "description": "Minimal, self-hosted time-tracking and invoicing service built on Django: timesheets, PDF invoice generation, multi-client/project/currency/VAT handling, passkey-only authentication (no stored passwords or emails), and a per-user token API. Deliberately excludes AI features, expense tracking, online payments, and anything else beyond its stated scope.",
+      "category": [
+        "product building blocks",
+        "self-hosted SaaS alternatives",
+        "billing/invoicing"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.3,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, no restrictions. No hosted/cloud version exists or is planned — self-host only.",
+      "deployment": [
+        "Docker Compose",
+        "Coolify (first-class template)",
+        "self-hosted"
+      ],
+      "interfaces": [
+        "Web UI",
+        "REST API with per-user tokens"
+      ],
+      "use_cases": [
+        "Freelance/consulting time tracking and invoice generation for personal or PTaaS-partnership billing without a payment-processor percentage cut",
+        "Simple internal billing records for a small team, split by client/project/currency/VAT",
+        "A reference implementation to study before building a minimal billing module in-house"
+      ],
+      "product_opportunities": [
+        "Clean small-scope reference for a billing/invoicing module in an internal admin tool, instead of adopting a heavier platform (FOSSBilling, Killbill) for a narrow need"
+      ],
+      "alternatives": [
+        "Harvest (the SaaS it explicitly replaces — now pricier and more feature-bloated post-Bending Spoons acquisition, and its free tier taxes Stripe-routed invoices 2%)",
+        "Invoice Ninja (heavier, broader feature set)",
+        "FOSSBilling / Killbill (already standing-rejected in this catalog as mainstream/established, and aimed at a different scope — recurring SaaS billing, not freelance time+invoice tracking)"
+      ],
+      "why_it_matters": "Deliberately smaller than every self-hosted alternative its author found — an explicit 'what's not included' list instead of feature creep, aimed squarely at replacing one specific paid SaaS subscription.",
+      "why_not_build_it_myself": "PDF invoice generation, passkey auth, and per-project currency/VAT handling with a clean API is a believable week-plus of plumbing for something already this polished and free.",
+      "risks": [
+        "Solo maintainer (kevinrenskers), small and new (31 stars, repo created 2026-11-24)",
+        "Reports, custom invoice templates, and e-invoicing are still roadmap items, not shipped",
+        "No hosted version — self-hosting is mandatory",
+        "Narrow scope by design — will not grow into a full billing platform if requirements expand"
+      ],
+      "first_seen": "2026-12-20",
+      "last_reviewed": "2026-12-20",
+      "last_meaningful_update": "2026-12-20",
+      "current_version": "0.11.0",
+      "latest_release_date": "2026-12-03",
+      "source_links": [
+        "https://github.com/loopwerk/Oxen"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: MIT, 31 stars, 1 fork, 1 subscriber, created 2026-11-24, pushed 2026-12-12, archived:false. Two contributors (kevinrenskers, Cabalist).",
       "acted_on": false
     }
   ]

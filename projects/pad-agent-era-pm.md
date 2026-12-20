@@ -51,3 +51,6 @@ PROTOTYPE — install it against one real project already using an AI coding age
 ## Change History
 ### 2026-09-20
 Discovered and reviewed. GitHub API verified: Apache-2.0, 181 stars, created 2026-03-26, latest release v0.16.0 (2026-09-14), 24 forks. README and repo contents (`.claude-plugin`, `plugin`, `skills` dirs) confirm direct Claude Code plugin support in addition to the CLI/web UI.
+
+### 2026-12-20
+Meaningful update: v0.16.0 → v0.27.0. Notable additions since September: a "no standing admin access" model where platform admins can no longer open other people's workspaces without owner-granted, time-bounded support access; agent presence indicators that distinguish "working" from merely "online" using tool-hook activity reports (a session drops back to online automatically if a hook doesn't refresh it within 5 minutes); an account security log (sign-ins, 2FA changes, revoked keys, 90-day window); in-app notices when privacy policy/terms change; and cross-tab item history (back/forward navigation). Release cadence stayed weekly-to-daily throughout. Score raised 8.3 → 8.5 for the security/maturity improvements. Recommendation unchanged (PROTOTYPE) — still single-maintainer-dominant, still worth testing against one real project rather than depending on for anything business-critical yet.

@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-19",
-  "last_successful_run": "2026-12-19",
-  "run_count": 106,
-  "rotation_slot_last_used": 4,
+  "last_run": "2026-12-20",
+  "last_successful_run": "2026-12-20",
+  "run_count": 107,
+  "rotation_slot_last_used": 5,
   "recent_categories": [
     "developer utilities, debugging, testing (slot 3) — a self-hosted Datadog-agent-compatible observability platform from the real Replit org (DataCat), a rigorously verified profile-port-to-Rust-and-prove-it-matches CLI (fast-anything, real npm/crates.io packages despite an elevated star ratio), a 165-check deterministic agent-trace eval framework (agentest), a Datadog-Systems-Research agentic property-testing library with a real upstream-bug trophy case (ephyra, Rust-only, STUDY), and a Claude Code context-briefing-plus-verification steering layer (rashomon/AutoSteer) distinct from the already-saturated time-travel-debugging-for-agents niche. schemagate (v1.18.0->v1.23.0) added saved-connection reuse for VS Code/SQL Developer via system keyring storage plus two real bug fixes, score 8.2->8.3. Rejected a 3-repo cluster from one author (cifuse/devrescue/ForgeScope) showing the same inflated-engagement signature (100-plus:1 star:subscriber ratios, near-zero issues/forks) flagged repeatedly in this catalog, and held capture0x/redwitness (AGPL, 7 days old), karaa1122/trailscope and Blinks44/hearth to Worth Watching.",
     "slot 4 (data, search, documents, RAG) — a permission-aware hybrid RAG engine that puts the access-control fence inside every retrieval SQL statement rather than filtering results after the fact, with a published threat model naming the specific leakage channels (top-k starvation, hidden-document counts/snippets/spelling-suggestions) a naive post-filter RAG setup suffers from (louvain-ai/louvain-engine, Apache-2.0, solo- maintained, PROTOTYPE 8.2), a universal document-to-Markdown converter that backs its format/structure/speed claims with a reproducible benchmark against 6 named competitors including an un-tunable fresh round of PDFs pulled after the comparison was announced (hyeonsang010716/OpenDocKit, MIT, PROTOTYPE 8.0), a legitimate small team's S3-native, disposable-compute Elasticsearch alternative that honestly publishes its own current ~2x latency gap rather than hiding it (decover-tech/kosha, Apache-2.0, STUDY 7.6), and a zero-dependency pure-Go PDF table-extraction library for invoice/statement processing (razvandimescu/gopdf, MIT, USE NOW 7.3). csvql (melihbirim/csvql, MIT, structurally read-only and network-incapable SQL-on-CSV engine with an MCP server and column deny-list) was today's Small but High-Leverage Utility. Two meaningful updates: pdf-mcp (v3.8.0->v3.8.3, added a self-hosted embedding backend plus a security-only filelock fix, score 8.2->8.3) and Markdown Vault MCP (v6.1.1->v7.1.0, OKF 0.3 spec compliance plus a bulk replace_text write tool, score 7.3->7.5). Checked ClickHouse/loom (v1.2.0->v1.4.2) and Dicklesworthstone/frankensearch (v1.10.0->v1.13.0) for meaningful updates — both routine patch/packaging churn, not flagged. Held codecoradev/uteke (agent-memory tool with unusually rigorous, reproducible LongMemEval-S benchmarking and committed raw outputs) to Worth Watching — the agent-memory niche is already saturated in this catalog (mcp-memory-service, ctx, CaviraOSS/LongMemory) and uteke showed no clear capability edge over what's tracked, despite genuine rigor. Held daemonp/batdoc (small 'cat for Office documents' Rust CLI with a clever rotated-watermark-stripping feature) to Worth Watching as thin/solo but worth a second look. Rejected a cluster of same-day inflated-star repos (storytold/pdfcraft 22,552★ created 2026-09-30, xerj-org/xerj 23,162★ created 2026-06-30, volcengine/OpenViking 43,223★ created 2026-01-05, virgiliojr94/book-to-skill 39,727★ created 2026-05-01) consistent with the star-inflation pattern flagged repeatedly in this catalog, and reconfirmed the standing rejection of rocketride-org/rocketride-server (19,930★, no corroborating footprint). pipeshub-ai/pipeshub-ai and xberg-io/html-to-markdown resurfaced in discovery but were already catalogued with no new release to check. 'Still Worth Trying' rotated to LibreDB Studio, Destructive Command Guard and NestLens — none used in the recent rotations. GitHub's search/repositories API across rag/vector-database/document-processing/embeddings/ocr/search-engine/knowledge-graph/data-extraction/full-text-search/markdown-converter/csv topic queries, /repos, /releases, /contributors and /issues lookups, and raw.githubusercontent.com README fetches supplied all of today's signal; WebSearch/WebFetch/HN Algolia were not needed.",
@@ -15,33 +15,10 @@
     "experimental projects and hidden gems (slot 7) — a genuinely multi-contributor SQLite extension adding Cypher graph queries + algorithms (PageRank/Louvain/Dijkstra) validated at 98.5% openCypher TCK conformance, zero server required (GraphQLite, colliery-io/graphqlite, MIT, USE NOW 8.4), a zero-dependency zero-telemetry WCAG 2.2 auditor for agents/CI with OIDC-signed releases and OpenSSF Scorecard/Best Practices badges, built by named accessibility specialists (Achander, kinti/achander, MIT, USE NOW 8.2), a deterministic byte-stable-output Rust code-knowledge-graph for agents overlapping the already-catalogued Gortex from a different (zero-AI, golden-fixture-tested) angle (CodeGraph-Rust, sunerpy/codegraph-rust, MIT, PROTOTYPE 7.6), and a token-efficient Playwright-shaped browser-automation library for agents with transparent, reproducible benchmarks, held to PROTOTYPE given its mostly-solo issue-filing pattern (OmOWright, code-yeongyu/omowright, MIT, PROTOTYPE 7.3). InkUI (kamlesh723/InkUI, MIT, shadcn/ui-style copy-paste Ink terminal components) was today's Small but High-Leverage Utility, PROTOTYPE 7.4. One architecture-only STUDY: OntoPoc (Longado/ontopoc, AGPL-3.0 flagged loudly, alpha, README states the author is so far the only user) for its refusal-on-unconfirmed-definition / human-confirmation-gate pattern against RAG hallucination, genuinely novel even though the software itself is not yet usable. Updated the existing reearth/ygo entry's Alternatives with a newly discovered competing pure-Go Yjs port, Deln0r/ygo (solo-maintained, rapid-fire versioning to v1.72.0 in ~7 months, 597/603 commits by one author) — no score/status change, reearth/ygo remains the better-backed option. Rejected kixel-ai/quest (28 of 30 sampled issues self-filed by the sole author, the same solo-AI-agent-driven-development signature flagged repeatedly in this catalog) and a broad same-day wave of packaged 'browser agent' apps (fastbrowse, mob3, AgentLimb, Moltskin-Browser, ai-helper, browser-copilot, octoweb, shuttle, WeWorker, webbrain, Browser4, tubecli, browsercontrol) not individually vetted — OmOWright was kept separate from this wave as a lower-level automation library rather than a packaged agent product. Also noted several giant inflated-star search hits (morluto/rea 500,445★, paperclipai/paperclip 122,155★, Leonxlnx/taste-skill 129,626★) as GitHub search-index noise, consistent with the standing star-inflation pattern, and did not pursue them. 'Still Worth Trying' rotated to nono, Radar (Skyhook), and OpenDataLoader PDF — none used in the immediately preceding rotations despite the large (352-item) unacted backlog. GitHub's search/repositories API across experimental/proof-of-concept/hidden-gem/research-project/novel/sqlite-extension/agent-skills/local-first/crdt/wasm-runtime/browser-agent/feature-flags/terminal-ui/knowledge-graph queries, plus /repos, /releases, /contributors and /issues lookups and raw.githubusercontent.com README fetches, the npm registry and PyPI, supplied all of today's signal; WebSearch/WebFetch/HN Algolia/lobste.rs were not used this run.",
     "AI agents/MCP/coding productivity (slot 1) — an engine-agnostic Rust LLM inference gateway with KV-cache-aware radix-tree routing across vLLM/SGLang/TensorRT-LLM/TokenSpeed/MLX plus cloud providers, backed by a real multi-contributor team and a PyTorch engineering-blog feature (SMG / Shepherd Model Gateway, smg-project/smg, Apache-2.0, PROTOTYPE 7.8), an open-source agent harness from the established MLOps company TrueFoundry bundling a chat UI, HTTP API, TypeScript SDK, and an embeddable UI SDK for shipping an in-product AI assistant (TrueForge, truefoundry/trueforge, MIT, PROTOTYPE 8.6), and a narrow MCP server giving a coding agent a single context-preserving `ask` tool that searches code and past Claude Code/Codex/Copilot CLI/Gemini CLI/opencode session logs via a disposable JS-REPL investigator (ask-kit, temet-ai/ask-kit, MIT, solo-maintained, PROTOTYPE 7.6). Held Token Bank (wink-run/tokenbank, Apache-2.0, a personal cross-device AI gateway plus an 'Agent Plaza' hire-an-agent marketplace) to STUDY 7.0 — genuinely novel product-shape idea, but an unproven trust model for running strangers' tasks on your own hardware. Two meaningful updates: AgentDock (uvwt/agentdock, v0.8.3->v1.2.0, reached its first stable 1.x line, added a NexusDock-cloud-gated Skill/Plugin install/backup feature, and trimmed tool-call payloads for lower context-token cost; score 7.6->7.8) and Hardcount (gethardcount/hardcount, v0.9.2->v0.15.0, a genuine scope-narrowing architecture change — removed general subscription machinery entirely in favor of a prepaid-credit-only billing model, added accurate OpenAI pricing-model support for 272k-context/cache-write/GPT-6 pricing, and fixed invoice-timing/tax-recalculation correctness bugs; score 8.3->8.4). Rejected future-agi/omega (1,105 stars in 6 days against only 4 subscribers and 5 real contributors — the same inflated-engagement signature already flagged on the sister repo future-agi/future-agi) and leopoldcst/domlite (a genuinely interesting Rust Playwright-MCP-alternative browser automation server with a credible 19-27x speed claim, but created the same day as this review with a single commit history and one contributor — held to Worth Watching per the standing caution on very new repositories rather than catalogued outright). Noted a broad same-day wave of near-identical 'orchestrate a fleet of coding agents in tmux/terminal panes' repos (dispatcher, tycho, shifu, fibo, agent-deck, Postmodum37/laima, owlgate, d-agent) overlapping the already-repeatedly-flagged saturated multi-agent-control-plane niche, and a large volume of single-purpose, near-zero-star personal MCP servers (IMAP/mail, ad-platform, niche-API wrappers) from today's topic:mcp-server search, none individually vetted. GitHub's search/repositories API across mcp-server/coding-agent/agent-skills/agent-orchestration/context-engineering/agent-evaluation/llm-observability/model-gateway queries, plus /repos, /releases, /contributors, and /issues lookups, raw.githubusercontent.com README fetches, and the PyPI and npm registries (for SMG and TrueForge version confirmation) supplied all of today's signal; WebSearch/WebFetch/HN Algolia/lobste.rs were not needed.",
     "product infrastructure, APIs, backend components (slot 2) — a self-hosted payment-orchestration hub in one Go binary unifying Razorpay/Stripe/Cashfree/PayU India/Zoho Payments/Whop/Paddle behind one ledger, with GST invoicing and UPI AutoPay under RBI/NPCI rules built in rather than bolted on (Paymux, velixio/paymux, Apache-2.0, beta, PROTOTYPE 8.3), a self-hosted multi-tenant auth+billing platform in Rust designed for products built with AI coding tools — realms, RBAC, passkeys, TOTP 2FA, Stripe/Creem/WeChat Pay, prepaid credits, admin console, MCP server (Herald, timzaak/herald, Apache-2.0, solo-maintained, PROTOTYPE 7.8), a narrowly-scoped self-hosted file-infrastructure service in Rust — reliable large-file uploads, storage-policy routing, WebDAV/WOPI, deliberately not a full private-cloud suite (AsterDrive, AsterCommunity/AsterDrive, dual MIT/Apache-2.0, PROTOTYPE 7.6), a from-scratch Postgres-wire-compatible multi-tenant database in Zig from Dgraph/Badger creator Manish Rjain, Jepsen-tested for snapshot isolation (Egres, manishrjain/egres, Apache-2.0, experimental, STUDY 7.4), and a 5-year-old multi-protocol gateway unifying LLM routing, MCP tool governance, and Kafka streaming in one declarative runtime — flagged loudly for a non-OSI source-available license (Aklivity Community License) that excludes competing-SaaS use, discovered as NOASSERTION via the API and confirmed only by reading the actual LICENSE file (Zilla, aklivity/zilla, STUDY 7.3). Three meaningful updates: Infino (v0.11.11->v1.0.0, first stable release, status PROTOTYPE->USE NOW, score 7.8->8.0), Dagu (v2.17.2->v2.30.1, added native coding-agent CLI steps for Claude/Codex/Copilot/Cursor/Goose/Kilo/Kiro/OpenCode/Cline/Pi/Qwen/Droid/Oh-My-Pi, OAuth/MCP \"Connections\", MCP-driven skill management, and a beta Dagu Desktop app, score 8.5->8.6), and Meteroid (v2.2.3->v2.5.2, added an AI-gateway module with LiteLLM-compatible routes, a licensing system, and a standalone ClickHouse-ingestion image, score 7.4->7.6). Rejected keyorixhq/keyorix (29/30 sampled issues self-filed by the sole author at an extremely high per-contributor commit count — the same solo-AI-agent-driven-development signature flagged repeatedly in this catalog) and noted several same-day waves without individually vetting them: a cluster of near-zero-traction feature-flag libraries (Flagvane, Detent, Controlvar, iof, and others alongside the already-mainstream Flipt/Flagsmith/GrowthBook/go-feature-flag), a crypto/stablecoin \"open-source Stripe alternative\" wave (zoneless, arxmint, OpenReceive, TPT Pay, Paymug), a same-day Postgres-backed job-queue wave (tammar/tammarpg, keel, remige, TaskQ, job-queue, rationd, osmia, relay), and a same-day admin-panel-template wave (stationmaster, backroom, halogen, admin-dashboard-template). Held basaltkit/basalt (4-star Node SaaS toolkit bundling tenancy/auth/billing/permissions/queues/audit, too early to vet), johnnycube/stellwerk (1-star webhook-to-Matrix/mail/ntfy notification router with fallbacks and a canary), and coreyhaines31/endpointforms (20-star AGPL-3.0 form builder optimizing for revenue with an agent-callable endpoint, solo-maintained with all 30 sampled issues self-filed but no star/fork inflation) to Worth Watching. No Small but High-Leverage Utility found today — mqlite (3-star single-binary Go+SQLite message queue) and lazy-ants/webhook-guard (1-day-old zero-dependency webhook signature/replay guard) were checked and held back as too thin or too new to call out individually. 'Still Worth Trying' rotated to Floci, Kingfisher, and Artifact Keeper — none used in the immediately preceding rotations despite a 357-item unacted USE NOW/PROTOTYPE backlog. GitHub's search/repositories API across feature-flags/payments/webhooks/job-queue/workflow-engine/admin-panel/audit-log/secrets-management/api-gateway/notifications/form-builder/object-storage topic queries, plus /repos, /releases, /contributors, and /issues lookups and raw.githubusercontent.com README/LICENSE fetches (the latter catching Zilla's real license behind the API's NOASSERTION label), supplied all of today's signal; WebSearch/WebFetch/HN Algolia/lobste.rs were not needed.",
-    "slot 4 (data, search, documents, RAG) — a from-scratch Rust rewrite of SearXNG purpose-built for AI-agent grounding rather than human metasearch UX, single binary, MCP-native (search/read_page/scrape_page/research tools), optional local Tantivy index, real multi-contributor team (RustXNG, AGPL-3.0, flagged loudly, PROTOTYPE 8.3), a local emulator reproducing 11 enterprise SaaS APIs' (Slack/Gmail/Drive/Teams/GitHub/Jira/Confluence/Notion/Linear/HubSpot/S3) real response shapes, pagination, auth and per-document ACLs over a deterministic corpus, from a genuine small funded team (Backlot, brekkylab/backlot, Apache-2.0, PROTOTYPE 8.0), and a very early (2 stars, 1 contributor, unreleased) Rust CLI for round-trip-safe DOCX/PPTX/XLSX/HWPX editing via formal GetPut/PutGet lens-law invariants and explicit refuse-not-silently-drop semantics, held to STUDY for its architecture alone (hanji, sinteric/hanji, Apache-2.0). img-text-selection (vergil-lai/img-text-selection, MIT, npm-published, in-browser WebGPU/WASM OCR adding a real selectable text/table layer over <img> elements) was today's Small but High-Leverage Utility, PROTOTYPE 7.3. Checked wlsdks/ontology-atlas (already catalogued, v2.11.2->v2.17.5) against section 10 — all 2026-12-13 through 2026-12-18 releases were chores, CI fixes and UI polish (e.g. 'keep the Neural map in place through every gesture'), no meaningful capability change, not flagged. Reconfirmed the standing rejection of codelibs/fess (thin differentiation over configuring OpenSearch/Elasticsearch directly). Rejected renruyi/edge-search on inspection despite 199 stars and a heavily benchmark-marketed README: its documented `npm install @edge-search/sqlite @edge-search/core` quick start references packages that are not published to the npm registry under any name checked (@edge-search/core, @edge-search/sqlite, edge-search) — unusable today despite the polish, consistent with the standing 'repos created mostly for marketing' quality filter. Noted a broad same-day wave of giant inflated-star document/search repos already flagged in prior runs (storytold/pdfcraft 23,925★, rocketride-org/rocketride-server 19,839★, virgiliojr94/book-to-skill 40,566★) resurfacing in topic searches, not re-litigated. Held r-uben/socr (multi-engine OCR with cascading fallback, previously seen but not promoted) and evb0110/evb-viewer (AI-agent-operable scanned-document workbench, previously seen but not promoted) unchanged. 'Still Worth Trying' rotated to herdr, Xberg and CATS — the three highest-scored unacted USE NOW/PROTOTYPE entries not surfaced in the five immediately preceding rotations. GitHub's search/repositories API across rag/vector-database/document-processing/embeddings/ocr/knowledge-graph/full-text-search/data-extraction/markdown-converter/pdf/search-engine/csv topic queries, plus /repos, /releases, and /contributors lookups, raw.githubusercontent.com README/LICENSE/DESIGN.md fetches, and the crates.io, PyPI and npm registries (the latter catching edge-search's unpublished-package gap) supplied all of today's signal; WebSearch/WebFetch/HN Algolia/lobste.rs were not needed."
+    "slot 4 (data, search, documents, RAG) — a from-scratch Rust rewrite of SearXNG purpose-built for AI-agent grounding rather than human metasearch UX, single binary, MCP-native (search/read_page/scrape_page/research tools), optional local Tantivy index, real multi-contributor team (RustXNG, AGPL-3.0, flagged loudly, PROTOTYPE 8.3), a local emulator reproducing 11 enterprise SaaS APIs' (Slack/Gmail/Drive/Teams/GitHub/Jira/Confluence/Notion/Linear/HubSpot/S3) real response shapes, pagination, auth and per-document ACLs over a deterministic corpus, from a genuine small funded team (Backlot, brekkylab/backlot, Apache-2.0, PROTOTYPE 8.0), and a very early (2 stars, 1 contributor, unreleased) Rust CLI for round-trip-safe DOCX/PPTX/XLSX/HWPX editing via formal GetPut/PutGet lens-law invariants and explicit refuse-not-silently-drop semantics, held to STUDY for its architecture alone (hanji, sinteric/hanji, Apache-2.0). img-text-selection (vergil-lai/img-text-selection, MIT, npm-published, in-browser WebGPU/WASM OCR adding a real selectable text/table layer over <img> elements) was today's Small but High-Leverage Utility, PROTOTYPE 7.3. Checked wlsdks/ontology-atlas (already catalogued, v2.11.2->v2.17.5) against section 10 — all 2026-12-13 through 2026-12-18 releases were chores, CI fixes and UI polish (e.g. 'keep the Neural map in place through every gesture'), no meaningful capability change, not flagged. Reconfirmed the standing rejection of codelibs/fess (thin differentiation over configuring OpenSearch/Elasticsearch directly). Rejected renruyi/edge-search on inspection despite 199 stars and a heavily benchmark-marketed README: its documented `npm install @edge-search/sqlite @edge-search/core` quick start references packages that are not published to the npm registry under any name checked (@edge-search/core, @edge-search/sqlite, edge-search) — unusable today despite the polish, consistent with the standing 'repos created mostly for marketing' quality filter. Noted a broad same-day wave of giant inflated-star document/search repos already flagged in prior runs (storytold/pdfcraft 23,925★, rocketride-org/rocketride-server 19,839★, virgiliojr94/book-to-skill 40,566★) resurfacing in topic searches, not re-litigated. Held r-uben/socr (multi-engine OCR with cascading fallback, previously seen but not promoted) and evb0110/evb-viewer (AI-agent-operable scanned-document workbench, previously seen but not promoted) unchanged. 'Still Worth Trying' rotated to herdr, Xberg and CATS — the three highest-scored unacted USE NOW/PROTOTYPE entries not surfaced in the five immediately preceding rotations. GitHub's search/repositories API across rag/vector-database/document-processing/embeddings/ocr/knowledge-graph/full-text-search/data-extraction/markdown-converter/pdf/search-engine/csv topic queries, plus /repos, /releases, and /contributors lookups, raw.githubusercontent.com README/LICENSE/DESIGN.md fetches, and the crates.io, PyPI and npm registries (the latter catching edge-search's unpublished-package gap) supplied all of today's signal; WebSearch/WebFetch/HN Algolia/lobste.rs were not needed.",
+    "slot 5 (self-hosted SaaS alternatives, productivity) — a self-hosted Frame.io alternative with frame-accurate review, NLE round-trip export, and an optional (not forced) AI-agent layer (shumaiOne/shumai, MIT, PROTOTYPE 8.2), a company-backed (Ant Group + OceanBase) self-hosted agent observability platform with real MCP/skill-call tracing and historical cost recalculation (antgroup/ai-vision, Apache-2.0, PROTOTYPE 8.1), and a deliberately minimal self-hosted time-tracking + invoicing tool built to replace Harvest without a payment-processor cut (loopwerk/Oxen, MIT, PROTOTYPE 7.3). Rejected an entire same-day wave of 'self-hosted AI-agent teammate chat' repos (mirabase, holon-run, mindroom-ai, kwant, Vaultite, pile-in, Stravia-AI) showing the now-familiar solo-AI-agent-driven-development signature, and a four-repo privacy-web-analytics wave in an already-saturated niche. Meaningful updates: Pad (v0.16.0→v0.27.0, new no-standing-admin-access security model and agent presence indicators, 8.3→8.5) and mcpspan (v0.7.0→core/v0.17.0, zero-code proxy instrumentation and a release-regression report, 7.8→8.3)."
   ],
   "evaluated_repos": [
-    "semantic-rails/semantic-rails",
-    "getmodern-ai/graft",
-    "Mr-DS-ML-85/SearchOS",
-    "lkmconstructs/sanctum-mind",
-    "iyulab/FluxFeed",
-    "dmbarbour/semantic_pdf_diff",
-    "cocoindex-io/cocoindex-code",
-    "jvector-datastax",
-    "estebanpdl/osintgpt",
-    "codecoradev/uteke",
-    "YoKONCy/TriviumDB",
-    "zylon-ai/private-gpt",
-    "dataease/SQLBot",
-    "Text2SqlAgent/text2sql-framework",
-    "pathwaycom/pathway",
-    "deepset-ai/haystack",
-    "HKUDS/RAG-Anything",
-    "llmware-ai/llmware",
-    "OpenBMB/UltraRAG",
-    "OSU-NLP-Group/HippoRAG",
-    "Deuz-AI/Deuz-SDK",
-    "enoch3712/ExtractThinker",
-    "Open-Source-Legal/OpenContracts",
-    "milvus-io/milvus",
     "facebookresearch/faiss",
     "pingcap/tidb",
     "qdrant/qdrant",
@@ -1517,29 +1494,33 @@
     "Alphainfix/AlphainZ",
     "ben-milanko/dart-pdf",
     "spiceai/spiceai",
-    "spaquet/markify"
+    "spaquet/markify",
+    "mirabase/mirabase",
+    "holon-run/holon",
+    "mindroom-ai/mindroom",
+    "alexsergivan/kwant",
+    "agentes-chat/agentes-chat",
+    "shumaiOne/shumai",
+    "Vaultite/vaultite",
+    "s1dashu/quiet-md",
+    "Stravia-AI/StraviaPlatform",
+    "getyak/pile-in",
+    "antgroup/ai-vision",
+    "PerpetualSoftware/pad",
+    "loopwerk/Oxen",
+    "Manannikov-Nikita/miracle",
+    "philippdubach/gocounter",
+    "velixio/supermetry",
+    "nexmoe/MetriBee",
+    "othorai/othor-ai",
+    "tartini-ai/agent-traffic-analytics",
+    "tungstengo/tungsten",
+    "qalainau/asaka",
+    "duozokker/zack",
+    "hill-net/zabbix",
+    "luobinger/PerkRadar"
   ],
   "rejected": [
-    {
-      "repo_url": "self-hosted feature-flag micro-wave (basb7/flagward, AndersonEns/flagworks, matt-riley/flagz, others)",
-      "reason": "duplicate — self-hosted feature-flag niche already covered by catalogued Nona (nona-config), 0-3 stars each, no meaningful differentiation; flagz additionally GPL-3.0",
-      "date": "2026-09-03"
-    },
-    {
-      "repo_url": "https://github.com/DFKHelper/token-goat",
-      "reason": "unclear/restrictive licensing — PolyForm Noncommercial 1.0.0, not an OSI open-source license, explicitly bars commercial use",
-      "date": "2026-09-04"
-    },
-    {
-      "repo_url": "https://github.com/fixture-dev (flawd)",
-      "reason": "not actually open source — org only publishes binary releases (flawd-releases, flawd-study-fixtures), no source repository found",
-      "date": "2026-09-04"
-    },
-    {
-      "repo_url": "api-evangelist org (tensorlake, reducto, mindee, parseur, parsio, llamacloud, llamaparse, doctly-ai, docparser, schemasure, pdf-co, infly, etc.)",
-      "reason": "not actually a project — each repo is an auto-generated 'independent third-party profile of a public API surface,' documentation about someone else's product, not usable software",
-      "date": "2026-09-05"
-    },
     {
       "repo_url": "linny006/rag-radar and linny006/vector-db-live",
       "reason": "duplicate/marketing — self-described 'live tracker' meta-repos that scrape and relist other RAG/vector-DB projects on a timer rather than being tools themselves",
@@ -3519,6 +3500,26 @@
       "repo_url": "https://github.com/renruyi/edge-search",
       "reason": "unusable as documented — README's quick start (`npm install @edge-search/sqlite @edge-search/core`) references npm packages not published under @edge-search/core, @edge-search/sqlite or edge-search; heavy benchmark-marketing language on top of a non-installable package",
       "date": "2026-12-19"
+    },
+    {
+      "repo_url": "self-hosted-AI-teammate / agent-team-chat wave (mirabase/mirabase, holon-run/holon, mindroom-ai/mindroom, alexsergivan/kwant, Vaultite/vaultite, getyak/pile-in, Stravia-AI/StraviaPlatform; agentes-chat/agentes-chat and s1dashu/quiet-md partially)",
+      "reason": "same-day/same-trend cluster of 'self-hosted Slack/Notion/Obsidian where AI agents are teammates' repos; most show the solo-AI-agent-driven-development signature (one contributor with 150-11,000+ commits inside weeks and 90-100% of sampled issues self-filed by that same person: jolestar/holon, basnijholt/mindroom, Yiling-J-style pattern on alexsergivan/kwant, tkslucas/vaultite) against star:subscriber ratios of 100:1-900:1. agentes-chat (2,413 stars/525 forks/49 contributors) and quiet-md (4,363 stars/29 contributors, mixed issue authorship) are the most substantial entrants and not clearly fake, but are indistinguishable in positioning from the rest of the wave and were held out rather than individually promoted; worth revisiting if one specific entrant's community engagement keeps growing independent of the wave",
+      "date": "2026-12-20"
+    },
+    {
+      "repo_url": "privacy-web-analytics wave (philippdubach/gocounter, spcaeo/skald, velixio/supermetry, nexmoe/MetriBee)",
+      "reason": "same-day cluster of new 'cookie-free Google Analytics alternative' entrants (20-45 stars each) in an already-saturated niche (GoatCounter/Umami/Plausible/Fathom already mainstream and excluded per AGENT.md section 7); none individually differentiated enough to vet deeply",
+      "date": "2026-12-20"
+    },
+    {
+      "repo_url": "https://github.com/hill-net/zabbix",
+      "reason": "repo description literally claims to BE Zabbix ('Zabbix is open source monitoring software...') rather than an alternative to it — misleading framing on a 187-star repo, not independently vetted further",
+      "date": "2026-12-20"
+    },
+    {
+      "repo_url": "admin-panel-for-Laravel-ports wave (tungstengo/tungsten, qalainau/asaka)",
+      "reason": "continuation of the 'declare a model, get a Laravel-style admin panel' trend already flagged on 2026-12-17 (halogenhq/halogen in that batch, reconfirmed rejected here too); no meaningful differentiation from catalogued AdminForth/AntelopeJS DMS",
+      "date": "2026-12-20"
     }
   ],
   "known_releases": {
@@ -4019,8 +4020,8 @@
       "date": "2026-09-16"
     },
     "PerpetualSoftware/pad": {
-      "version": "v0.16.0",
-      "date": "2026-09-14"
+      "version": "v0.27.0",
+      "date": "2026-12-18"
     },
     "abhinavxd/libredesk": {
       "version": "v2.10.0",
@@ -4527,8 +4528,8 @@
       "date": "2026-11-12"
     },
     "mcpspan/mcpspan": {
-      "version": "v0.7.0",
-      "date": "2026-10-16"
+      "version": "core/v0.17.0",
+      "date": "2026-12-10"
     },
     "simple-relay/simple-relay": {
       "version": "v0.9.0",
@@ -5433,16 +5434,28 @@
     "brekkylab/backlot": {
       "version": "v0.1.3",
       "date": "2026-12-18"
+    },
+    "shumaiOne/shumai": {
+      "version": "v0.7.5",
+      "date": "2026-12-16"
+    },
+    "antgroup/ai-vision": {
+      "version": "v0.7.1",
+      "date": "2026-12-10"
+    },
+    "loopwerk/Oxen": {
+      "version": "0.11.0",
+      "date": "2026-12-03"
     }
   },
   "source_health": {
     "WebSearch": {
       "last_ok": "2026-11-10",
-      "note": "Not used this run - GitHub search/repositories API supplied sufficient discovery volume."
+      "note": "Not used this run — GitHub search/repositories API supplied sufficient discovery volume across all slot-5 queries."
     },
     "raw.githubusercontent.com": {
-      "last_ok": "2026-12-19",
-      "note": "Fetched READMEs/LICENSE/DESIGN.md for RustXNG, backlot, edge-search, and hanji."
+      "last_ok": "2026-12-20",
+      "note": "Fetched READMEs for shumai, ai-vision, miracle, Oxen, mcpspan directly."
     },
     "api.github.com (Mac shell)": {
       "last_ok": "2026-08-29",
@@ -5457,8 +5470,8 @@
       "note": "UNUSABLE — returns years-stale cached content, confirmed 2026-08-29. Do not use as a source."
     },
     "api.github.com": {
-      "last_ok": "2026-12-19",
-      "note": "Direct from the GitHub Actions runner, GITHUB_TOKEN used. search/repositories across 12 topic queries plus /repos, /releases, /contributors lookups - well under 100 calls, no rate pressure (8,647/8,650 remaining at start)."
+      "last_ok": "2026-12-20",
+      "note": "Direct from the GitHub Actions runner, GITHUB_TOKEN used (8,697/8,700 remaining at start). search/repositories across self-hosted/productivity/analytics/admin-panel/billing queries plus /repos, /releases, /contributors, /issues lookups on ~30 candidates — well under rate limit."
     },
     "hn.algolia.com": {
       "last_ok": "2026-12-09",
@@ -5696,8 +5709,11 @@
     "Herald",
     "AsterDrive",
     "Egres",
-    "Zilla"
+    "Zilla",
+    "Shumai",
+    "Ant AI Vision",
+    "Oxen"
   ],
-  "notes": "2026-12-19 run (slot 4: data, search, documents, RAG): 4 new catalogued (RustXNG, Backlot, img-text-selection, hanji). No meaningful updates found (checked ontology-atlas's v2.11.2->v2.17.5 release history — all chores/CI/UI polish, not flagged). Rejected renruyi/edge-search after verifying its documented npm packages are not actually published, despite 199 stars and a heavily benchmark-marketed README. Reconfirmed standing rejection of codelibs/fess. Held r-uben/socr and evb0110/evb-viewer (both previously seen, not promoted) unchanged. 'Still Worth Trying' rotated to herdr, Xberg, and CATS.",
+  "notes": "2026-12-20 run (slot 5: self-hosted SaaS alternatives, productivity): 3 new catalogued (Shumai, Ant AI Vision, Oxen). 2 meaningful updates (Pad, mcpspan). Rejected the 'self-hosted AI-agent teammate chat' wave (mirabase/holon-run/mindroom-ai/kwant/vaultite/pile-in/stravia) as a cluster showing the solo-AI-agent-driven-development signature despite large star counts on some entrants (quiet-md 4,363 stars, agentes-chat 2,413 stars) — held those two specifically to Worth Watching rather than promoting or fully rejecting, since their issue/contributor patterns look more organic than the rest of the cluster. Also rejected a 4-repo privacy-analytics wave and a hill-net/zabbix repo that misleadingly describes itself as being Zabbix. 'Still Worth Trying' rotated to Agent Toolkit for AWS, Issuerd, and Bernstein (avoiding yesterday's herdr/Xberg/CATS).",
   "updated": "2026-12-14"
 }

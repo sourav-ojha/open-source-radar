@@ -51,3 +51,6 @@ MIT. No restrictions on commercial use, SaaS deployment, or embedding.
 ## Change History
 ### 2026-10-22
 First discovered via Hacker News Show HN. Verified via GitHub API (MIT, 20 stars, 0 subscribers, 0 forks, created 2026-10-03, 1 contributor).
+
+### 2026-12-20
+Meaningful update: v0.7.0 → core/v0.17.0 (25 stars, up from 20). `mcpspan-proxy` now lets a server in any language report to mcpspan with zero code changes (sits in front of it over stdio or HTTP, via `ghcr.io/mcpspan/proxy`), removing the one-SDK-call requirement that was previously the only integration path. A built-in MCP server at `/mcp` with OAuth sign-in lets Claude, Claude Code, Cursor or ChatGPT ask about your own instrumented servers directly. A new release report compares one server version against the one before it (errors, latency, failure kinds) with a verdict, and a "where agents get lost" view shows whether a failed tool call was retried, abandoned, or worked around. Score raised 7.8 → 8.3 — the proxy mode materially lowers integration effort and the release-regression report is a genuine differentiator. Still effectively single-maintainer; recommendation unchanged (PROTOTYPE).
