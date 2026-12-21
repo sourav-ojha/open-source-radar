@@ -1,6 +1,6 @@
 # Catalog
 
-_467 projects tracked. Last updated 2026-12-20._
+_472 projects tracked. Last updated 2026-12-21._
 
 | Project | Status | Score | Category | License | Integration | Last reviewed |
 |---|---|---|---|---|---|---|
@@ -182,6 +182,7 @@ _467 projects tracked. Last updated 2026-12-20._
 | [phonedriver](https://github.com/hridaya423/phonedriver) | PROTOTYPE | 7.9/10 | AI & agent infrastructure, developer productivity, testing, mobile automation | AGPL-3.0 | low | 2026-11-25 |
 | [SkillTotal](https://github.com/pezhik/skilltotal) | USE NOW | 7.9/10 | security tooling, AI & agent infrastructure, developer productivity, CI/CD | Apache-2.0 | low | 2026-12-02 |
 | [observability-mcp](https://github.com/ThoTischner/observability-mcp) | PROTOTYPE | 7.9/10 | AI-agent-infra, observability, MCP | Apache-2.0 | low | 2026-12-07 |
+| [StatLite](https://github.com/PVRLabs/statlite) | PROTOTYPE | 7.9/10 | developer productivity, infrastructure, observability | MIT | low | 2026-12-21 |
 | [OpenDocuments](https://github.com/joungminsung/OpenDocuments) | PROTOTYPE | 7.8/10 | RAG infrastructure, search, product building blocks | MIT | low | 2026-08-29 |
 | [Agent Vault](https://github.com/Infisical/agent-vault) | PROTOTYPE | 7.8/10 | AI agent infrastructure, secrets management, security tooling | MIT (core); an ee/ enterprise directory, if present, follows Infisical's standard separate enterprise license — verify before relying on any ee/-scoped feature | medium | 2026-08-30 |
 | [AnythingMCP](https://github.com/HelpCode-ai/anythingmcp) | PROTOTYPE | 7.8/10 | AI & agent infrastructure, product building blocks | AGPL-3.0 | medium | 2026-08-31 |
@@ -235,6 +236,7 @@ _467 projects tracked. Last updated 2026-12-20._
 | [AgentDock](https://github.com/uvwt/agentdock) | PROTOTYPE | 7.8/10 | AI & agent infrastructure, infrastructure, developer productivity | Apache-2.0 | high | 2026-12-16 |
 | [SMG (Shepherd Model Gateway)](https://github.com/smg-project/smg) | PROTOTYPE | 7.8/10 | AI & agent infrastructure, model gateways, local inference, infrastructure | Apache-2.0 | medium | 2026-12-16 |
 | [Herald](https://github.com/timzaak/herald) | PROTOTYPE | 7.8/10 | product building blocks, authentication/identity, payments, micro-SaaS building block | Apache-2.0 | medium | 2026-12-17 |
+| [c3x](https://github.com/c3xdev/c3x) | PROTOTYPE | 7.8/10 | infrastructure, developer productivity, AWS/Terraform tooling | Apache-2.0 | low | 2026-12-21 |
 | [Rebase](https://github.com/rebasepro/rebase) | PROTOTYPE | 7.7/10 | product infrastructure, backend-as-a-service, product building blocks, AI agent infrastructure | MIT | medium | 2026-09-03 |
 | [Flexprice](https://github.com/flexprice/flexprice) | PROTOTYPE | 7.7/10 | product building blocks, micro-SaaS building blocks | AGPL-3.0 | high | 2026-09-17 |
 | [Pixeltable](https://github.com/pixeltable/pixeltable) | STUDY | 7.7/10 | RAG infrastructure, AI & agent infrastructure, product building blocks, data infrastructure | Apache-2.0 | medium | 2026-09-29 |
@@ -321,6 +323,7 @@ _467 projects tracked. Last updated 2026-12-20._
 | [OWASP legacy2mcp](https://github.com/OWASP/legacy2mcp) | PROTOTYPE | 7.5/10 | AI & agent infrastructure, developer productivity | Apache-2.0 (verified via GitHub API). No commercial-use restrictions. | medium | 2026-12-01 |
 | [FileTomb (obit)](https://github.com/woodfishhhh/obituary) | USE NOW | 7.5/10 | small utilities, AI & agent infrastructure, developer productivity | MIT (confirmed via GitHub API). | low | 2026-12-08 |
 | [Superposition](https://github.com/juspay/superposition) | PROTOTYPE | 7.5/10 | product building blocks, feature flags, AI & agent infrastructure | Apache-2.0 | medium | 2026-12-10 |
+| [Sigillo](https://github.com/remorses/sigillo) | STUDY | 7.5/10 | AI & agent infrastructure, product building blocks, secrets management | Unclear based on available documentation (README claims MIT; no LICENSE file present; GitHub API reports no detected license) | medium | 2026-12-21 |
 | [Proval](https://github.com/seoes/proval) | PROTOTYPE | 7.4/10 | developer productivity, AI agent infrastructure, coding agents, CI/CD | AGPL-3.0 | low | 2026-08-30 |
 | [SSH Ache](https://github.com/SSH-Ache/ssh-ache) | PROTOTYPE | 7.4/10 | developer productivity, agent security | Apache-2.0 | low | 2026-09-01 |
 | [Shelve](https://github.com/HugoRCD/shelve) | PROTOTYPE | 7.4/10 | product building blocks, secrets management, developer productivity | Apache-2.0 | low | 2026-09-07 |
@@ -379,6 +382,7 @@ _467 projects tracked. Last updated 2026-12-20._
 | [OmOWright](https://github.com/code-yeongyu/omowright) | PROTOTYPE | 7.3/10 | AI & agent infrastructure, browser agents | MIT | medium | 2026-12-15 |
 | [Zilla](https://github.com/aklivity/zilla) | STUDY | 7.3/10 | AI & agent infrastructure, model gateways, API gateway, infrastructure | Aklivity Community License v1.0 (source-available, NOT OSI-approved) for most of the codebase, with selected components under Apache-2.0 | medium | 2026-12-17 |
 | [Oxen](https://github.com/loopwerk/Oxen) | PROTOTYPE | 7.3/10 | product building blocks, self-hosted SaaS alternatives, billing/invoicing | MIT | low | 2026-12-20 |
+| [Kulshan](https://github.com/MissionFinOps/kulshan) | PROTOTYPE | 7.3/10 | small high-leverage utilities, infrastructure, FinOps, security | Apache-2.0 | low | 2026-12-21 |
 | [Laminar](https://github.com/lmnr-ai/lmnr) | PROTOTYPE | 7.2/10 | AI agent infrastructure, LLM observability, agent evaluation | Apache-2.0 | medium | 2026-08-29 |
 | [Edda](https://github.com/fagemx/edda) | PROTOTYPE | 7.2/10 | AI agent infrastructure, agent memory / coordination, developer productivity | MIT OR Apache-2.0 | low | 2026-09-09 |
 | [MillionSend](https://github.com/MillionSend/millionsend) | PROTOTYPE | 7.2/10 | product building blocks, email infrastructure, self-hosted SaaS alternative | AGPL-3.0 (core); MIT (SDKs) | low | 2026-09-15 |
@@ -431,6 +435,7 @@ _467 projects tracked. Last updated 2026-12-20._
 | [froGQL](https://github.com/pleiad/frogql) | STUDY | 7.0/10 | infrastructure, experimental | MIT (verified via GitHub API). No commercial-use restrictions. | medium | 2026-12-01 |
 | [Joern](https://github.com/joernio/joern) | STUDY | 7.0/10 | developer productivity, code analysis, security | Apache-2.0 | high | 2026-12-11 |
 | [Token Bank](https://github.com/wink-run/tokenbank) | STUDY | 7.0/10 | AI & agent infrastructure, model gateways, agent orchestration, experimental | Apache-2.0 | medium | 2026-12-16 |
+| [Consize](https://github.com/consize-oss/consize) | STUDY | 7.0/10 | infrastructure, FinOps, architecture / pattern study | Apache-2.0 | medium | 2026-12-21 |
 | [Weir](https://github.com/IdoGol24/weir) | WATCH | 6.9/10 | AI testing, agent evaluation, LLM observability, security | Apache-2.0 | low | 2026-08-29 |
 | [Capptivo](https://github.com/SECHAK-AG/capptivo) | PROTOTYPE | 6.9/10 | small utilities, developer productivity | MIT | low | 2026-09-06 |
 | [GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager) | PROTOTYPE | 6.9/10 | small high-leverage utilities, developer productivity, AI & agent infrastructure | MIT | low | 2026-09-20 |
