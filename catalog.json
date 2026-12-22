@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "projects": [
     {
       "name": "RustXNG",
@@ -19436,7 +19436,7 @@
         "developer productivity"
       ],
       "status": "USE NOW",
-      "relevance_score": 7.5,
+      "relevance_score": 7.6,
       "maturity": "emerging",
       "integration_effort": "low",
       "license": "MIT (confirmed via GitHub API).",
@@ -19475,10 +19475,10 @@
         "Desktop app distribution is early-stage; check release artifact signing before installing on a work machine"
       ],
       "first_seen": "2026-12-08",
-      "last_reviewed": "2026-12-08",
-      "last_meaningful_update": "2026-12-08",
-      "current_version": "v2.5.1",
-      "latest_release_date": "2026-12-08",
+      "last_reviewed": "2026-12-22",
+      "last_meaningful_update": "2026-12-22",
+      "current_version": "v2.8.2",
+      "latest_release_date": "2026-12-16",
       "source_links": [
         "https://github.com/woodfishhhh/obituary",
         "https://filetomb.woodfish.site"
@@ -19486,7 +19486,7 @@
       "aliases": [
         "Obituary"
       ],
-      "notes": "Verified stars/forks/subscribers/license/release via GitHub API. Surfaced via Hacker News Show HN feed (hn.algolia.com), rotation slot 7. Today's Small but High-Leverage Utility.",
+      "notes": "Verified stars/forks/subscribers/license/release via GitHub API. Surfaced via Hacker News Show HN feed (hn.algolia.com), rotation slot 7. Today's Small but High-Leverage Utility. Meaningful update 2026-12-22: recursive folder-policy scope + protected-folders exclusion added (v2.5.1->v2.8.2).",
       "acted_on": false
     },
     {
@@ -29516,6 +29516,304 @@
       ],
       "aliases": [],
       "notes": "small but high-leverage utility of the day, 2026-12-21",
+      "acted_on": false
+    },
+    {
+      "name": "Kaeso",
+      "slug": "kaeso-self-hosted-ai-gateway",
+      "repo_url": "https://github.com/logicplanes/kaeso",
+      "website": "https://kaeso.app",
+      "description": "Self-hosted AI gateway (Rust) unifying 51 model providers behind one OpenAI-compatible API, with routing/fallbacks, hard budgets, guardrails, request logging, SSO/SCIM, an MCP portal, and versioned-prompt evals. PostgreSQL + ClickHouse + Valkey.",
+      "category": [
+        "AI & agent infrastructure",
+        "model gateways",
+        "product infrastructure"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.8,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "No commercial-use restriction.",
+      "deployment": [
+        "One-line install script (Docker-based)",
+        "Platform deploy buttons: Render, DigitalOcean, AWS CloudFormation, Azure, Google Cloud Shell, Kubernetes, Railway, Fly.io, Coolify, Dokploy, CapRover"
+      ],
+      "interfaces": [
+        "OpenAI-compatible REST API",
+        "CLI",
+        "Web console",
+        "MCP portal"
+      ],
+      "use_cases": [
+        "Central provider-agnostic LLM gateway for multiple side projects",
+        "Per-project/key hard spend budgets",
+        "MCP portal exposing self-hosted MCP servers to claude.ai/ChatGPT",
+        "Prompt/eval versioning for regression testing agent prompts"
+      ],
+      "product_opportunities": [
+        "Multi-tenant per-customer LLM budgets/keys for a product feature without building billing-aware LLM proxying from scratch"
+      ],
+      "alternatives": [
+        "LiteLLM",
+        "Portkey (hosted/commercial)",
+        "Bifrost",
+        "hand-rolled provider abstraction"
+      ],
+      "why_it_matters": "Removes hand-written provider-fallback/retry logic and scattered per-app API keys with no central spend visibility; AWS CloudFormation quick-start deploys directly onto his existing infra.",
+      "why_not_build_it_myself": "Format-translation across 51 providers, a keyless public model/pricing registry, budgets, guardrails, SSO/SCIM, and an MCP portal is substantially more than a thin proxy script.",
+      "risks": [
+        "Solo-maintained with very rapid version churn (v0.10.x within weeks)",
+        "Benchmarks are self-published by the maintainer, not independently reproduced",
+        "Small community (103 stars, 1 subscriber)"
+      ],
+      "first_seen": "2026-12-22",
+      "last_reviewed": "2026-12-22",
+      "last_meaningful_update": "2026-12-22",
+      "current_version": "v0.10.5",
+      "latest_release_date": "2026-12-22",
+      "source_links": [
+        "https://github.com/logicplanes/kaeso",
+        "https://kaeso.app",
+        "https://docs.kaeso.app"
+      ],
+      "aliases": [],
+      "notes": "Rotation slot 7 (experimental/hidden gems). Surfaced via GitHub search/repositories.",
+      "acted_on": false
+    },
+    {
+      "name": "Corvus (AWPG)",
+      "slug": "corvus-self-hosted-waf-reverse-proxy",
+      "repo_url": "https://github.com/corvus-gateway/corvus",
+      "website": "https://corvusgateway.org/",
+      "description": "Self-hosted reverse proxy with a built-in WAF (OpenResty + Go + React): attack blocking on by default, automatic IP bans, per-host rate limits, CAPTCHA-free bot challenge, waiting room for traffic spikes, one-click virtual patches for recent CVEs, one Docker container.",
+      "category": [
+        "infrastructure",
+        "security",
+        "self-hosted SaaS alternative"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.6,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "No commercial-use restriction.",
+      "deployment": [
+        "One Docker container (ghcr.io/corvus-gateway/gateway or corvusgateway/gateway), amd64/arm64"
+      ],
+      "interfaces": [
+        "Web console",
+        "Reverse proxy (HTTP/HTTPS/TCP/UDP streams)"
+      ],
+      "use_cases": [
+        "Front an EC2/ALB-fronted app with attack blocking and automatic bans with no custom WAF rules",
+        "'Under attack' mode during a traffic spike or active incident",
+        "One-click virtual patch for a disclosed CVE ahead of a proper upgrade",
+        "Import an existing Nginx Proxy Manager configuration"
+      ],
+      "product_opportunities": [
+        "Read-only, no-third-party-telemetry framing and virtual-patch feature reusable as MSSP/PTaaS client engagement talking points"
+      ],
+      "alternatives": [
+        "Nginx Proxy Manager (no built-in WAF)",
+        "plain nginx + ModSecurity + fail2ban",
+        "Traefik/Caddy (no WAF)",
+        "BunkerWeb/SafeLine"
+      ],
+      "why_it_matters": "Directly applicable to his MSSP security admin-portal SaaS and PTaaS partnership \u2014 a self-hosted perimeter control with attack blocking, bans, and virtual patches in one box.",
+      "why_not_build_it_myself": "Exploit-path blocking, IP-ban escalation, a CAPTCHA-free bot challenge, a waiting room, and one-click CVE virtual patches is a lot of security-engineering surface to assemble from plain nginx.",
+      "risks": [
+        "Young (1.x, 7 weeks old); maintainer's own comparison page flags missing Docker-label config/SSO",
+        "A maintainer-reported throughput regression (vs nginx) was open at time of review",
+        "Small subscriber count (2) despite real star/fork growth"
+      ],
+      "first_seen": "2026-12-22",
+      "last_reviewed": "2026-12-22",
+      "last_meaningful_update": "2026-12-22",
+      "current_version": "v1.12.1",
+      "latest_release_date": "2026-12-22",
+      "source_links": [
+        "https://github.com/corvus-gateway/corvus",
+        "https://corvusgateway.org/"
+      ],
+      "aliases": [],
+      "notes": "Rotation slot 7 (experimental/hidden gems). Surfaced via GitHub search/repositories. Secondary relevance: MSSP/PTaaS context per AGENT.md section 0.",
+      "acted_on": false
+    },
+    {
+      "name": "SutraDB",
+      "slug": "sutradb-hybrid-agent-memory-db",
+      "repo_url": "https://github.com/Sam-CodesAI/SutraDB",
+      "website": "https://sutradb-cloud.vercel.app",
+      "description": "Embedded Rust hybrid retrieval engine (Python/Node.js/Rust/MCP) for AI-agent memory: fuses dense vector (HNSW), BM25, sparse/WAND, and ColBERT with time-decay RRF, adds atomic fact-superseding and native TTL. Zero Docker required; optional sync to a hosted multi-tenant cloud with identical API.",
+      "category": [
+        "data/search/documents/RAG",
+        "AI & agent infrastructure",
+        "agent memory"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.4,
+      "maturity": "experimental",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "No commercial-use restriction.",
+      "deployment": [
+        "pip/npm/cargo install (embedded, in-process)",
+        "npx -y sutradb-mcp (MCP server)",
+        "Optional hosted multi-tenant SutraDB Cloud"
+      ],
+      "interfaces": [
+        "Python library",
+        "Node.js library",
+        "Rust crate",
+        "MCP server"
+      ],
+      "use_cases": [
+        "Zero-API-key local agent memory server for Claude Desktop/Cursor/Windsurf via MCP",
+        "Embedded agent long-term memory in a Python/Node backend",
+        "TTL-based session-scoped memory that self-expires",
+        "Exact-identifier recall (error codes, API-key prefixes, file paths) that dense-only vector search misses"
+      ],
+      "product_opportunities": [
+        "Reusable agent-memory layer for a product feature needing per-user persistent AI memory without a separate vector-DB service"
+      ],
+      "alternatives": [
+        "Qdrant",
+        "ChromaDB",
+        "Weaviate",
+        "pgvector (would need separate BM25/TTL logic layered on top)"
+      ],
+      "why_it_matters": "Addresses two real gaps in plain dense-vector retrieval for agent workloads: exact-identifier recall and stale-memory rot, both unaddressed by typical append-only vector stores.",
+      "why_not_build_it_myself": "Native hybrid dense+BM25+sparse+ColBERT fusion with atomic superseding and TTL-aware LSM compaction is substantially more engineering than wrapping an existing vector DB.",
+      "risks": [
+        "Essentially solo with negligible external adoption (6 stars, 0 forks, 0 subscribers)",
+        "Very rapid major-version churn in a short window (v5.6.1\u2192v6.3.0 in ~3 weeks)",
+        "No independent recall/accuracy audit beyond the maintainer's own benchmark script"
+      ],
+      "first_seen": "2026-12-22",
+      "last_reviewed": "2026-12-22",
+      "last_meaningful_update": "2026-12-22",
+      "current_version": "v6.3.0",
+      "latest_release_date": "2026-12-18",
+      "source_links": [
+        "https://github.com/Sam-CodesAI/SutraDB",
+        "https://pypi.org/project/sutradb-core/",
+        "https://www.npmjs.com/package/sutradb-core",
+        "https://crates.io/crates/sutradb-core"
+      ],
+      "aliases": [],
+      "notes": "Rotation slot 7 (experimental/hidden gems). Surfaced via GitHub search/repositories; packages independently confirmed on PyPI/npm/crates.io.",
+      "acted_on": false
+    },
+    {
+      "name": "Grimoire",
+      "slug": "grimoire-agent-skill-practice-enforcement",
+      "repo_url": "https://github.com/jeffreytse/grimoire",
+      "website": "https://grimoire.jeffreytse.net",
+      "description": "Package manager for AI-agent 'best practice' skills: declare required practices in grimoire.toml, install from a 1,300+-skill official library (grimoire-core) or any packaged git repo, route automatically to the right skill, and verify (grimoire check) whether a project actually followed its declared practices, gating CI on the result.",
+      "category": [
+        "AI & agent infrastructure",
+        "developer productivity",
+        "CI/CD"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.3,
+      "maturity": "emerging",
+      "integration_effort": "medium",
+      "license": "MIT",
+      "commercial_use_notes": "No commercial-use restriction.",
+      "deployment": [
+        "CLI install",
+        "Shared ~/.agents/skills convention across 13+ agent tools"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP (on-demand skill search)",
+        "CI integration (grimoire check)"
+      ],
+      "use_cases": [
+        "Declare required practices (ADRs, contract testing, feature-toggle rollout) per project",
+        "Gate CI on criterion-by-criterion compliance with declared practices, not just file presence",
+        "MCP mode to search the full skill library on demand without bloating every agent's system prompt",
+        "Mix official skills with company-internal or personal skill packages in one grimoire.toml"
+      ],
+      "product_opportunities": [],
+      "alternatives": [
+        "Hand-written CLAUDE.md/AGENTS.md files (no versioning/enforcement)",
+        "generic skill-sharing repos (no CI-verification layer)"
+      ],
+      "why_it_matters": "Turns ad hoc agent-skill files into something versioned, lockfile-pinned, and CI-enforceable, with skills sourced to a named institution or study rather than invented prose.",
+      "why_not_build_it_myself": "A 1,300+-skill sourced library plus a semantic (not syntactic) compliance checker across 13+ agent tools is a large curation and verification effort to replicate.",
+      "risks": [
+        "Small community (48 stars, 1 subscriber) for an ambitious scope",
+        "'Semantic compliance' checking is itself LLM-mediated and can itself be wrong",
+        "Community (non-official) skill packages following the standard are not yet widely available"
+      ],
+      "first_seen": "2026-12-22",
+      "last_reviewed": "2026-12-22",
+      "last_meaningful_update": "2026-12-22",
+      "current_version": "v0.4.0",
+      "latest_release_date": "2026-12-07",
+      "source_links": [
+        "https://github.com/jeffreytse/grimoire",
+        "https://github.com/jeffreytse/grimoire-core",
+        "https://grimoire.jeffreytse.net"
+      ],
+      "aliases": [],
+      "notes": "Rotation slot 7 (experimental/hidden gems). Surfaced via GitHub search/repositories.",
+      "acted_on": false
+    },
+    {
+      "name": "UniSessions (session-export)",
+      "slug": "unisessions-ai-cli-session-converter",
+      "repo_url": "https://github.com/vibheksoni/session-export",
+      "website": "",
+      "description": "SDK-first Python tool (CLI + library + MCP server) converting AI coding CLI session transcripts between Codex, Claude Code, Pi, OpenCode, Devin, Factory, Windsurf Cascade, Grok Build, Freebuff Desktop, OMP, Command Code, and T3 Code (132 directions), plus trace export for fine-tuning (HuggingFace/OpenAI/ShareGPT).",
+      "category": [
+        "small high-leverage utilities",
+        "AI & agent infrastructure",
+        "developer productivity"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.0,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "No commercial-use restriction.",
+      "deployment": [
+        "pip install unisessions"
+      ],
+      "interfaces": [
+        "CLI",
+        "Python SDK",
+        "MCP server"
+      ],
+      "use_cases": [
+        "Convert a session between any two of 12 supported AI coding CLIs mid-task",
+        "MCP chat-recall server so an agent can search past sessions across projects/providers",
+        "Bulk trace export for fine-tuning or evaluation data"
+      ],
+      "product_opportunities": [],
+      "alternatives": [
+        "Manually copy-pasting session history between tools; no equivalent converter of this scope found"
+      ],
+      "why_it_matters": "Switching coding-agent CLIs currently loses conversation history; this is a narrow, zero-adoption-cost fix.",
+      "why_not_build_it_myself": "Parsing and round-tripping 12 different session formats across 132 conversion directions is more plumbing than a one-off script.",
+      "risks": [
+        "Session-format parsing for 12 tools is fragile to upstream format changes in any one of them",
+        "Small community \u2014 a provider format change may lag until noticed"
+      ],
+      "first_seen": "2026-12-22",
+      "last_reviewed": "2026-12-22",
+      "last_meaningful_update": "2026-12-22",
+      "current_version": "unisessions 0.5.0",
+      "latest_release_date": "2026-12-15",
+      "source_links": [
+        "https://github.com/vibheksoni/session-export",
+        "https://pypi.org/project/unisessions/"
+      ],
+      "aliases": [],
+      "notes": "Rotation slot 7 (experimental/hidden gems). Today's Small but High-Leverage Utility. Surfaced via Show HN.",
       "acted_on": false
     }
   ]

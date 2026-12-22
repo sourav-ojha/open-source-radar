@@ -51,3 +51,6 @@ USE NOW — low-risk, local-only, directly addresses a real failure mode of AI-a
 ## Change History
 ### 2026-12-08
 First discovered and reviewed. Rotation slot 7 (experimental projects and hidden gems), surfaced via Hacker News Show HN feed (hn.algolia.com). Today's Small but High-Leverage Utility.
+
+### 2026-12-22
+Meaningful update: v2.5.1 → v2.8.2 (five releases). The material change is folder-policy scope moving from top-level-only to recursive (`--scope recursive`, per-file aging up to 8 levels deep, with leaf-empty-directory cleanup), plus a new protected-folders exclusion (`IgnoreDirs`/`--ignore-dir`) so specific subtrees can opt out of burial entirely. Remaining releases (v2.6.0, v2.8.0, v2.8.2) are desktop-UI polish and a Windows tray boot-race bug fix — not independently meaningful. Now 169 stars, 13→(unchanged tier) forks not re-checked individually this run. Recommendation unchanged (USE NOW); score nudged 7.5 → 7.6 to reflect the recursive-scope capability expansion.

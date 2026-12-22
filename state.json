@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-21",
-  "last_successful_run": "2026-12-21",
-  "run_count": 108,
-  "rotation_slot_last_used": 6,
+  "last_run": "2026-12-22",
+  "last_successful_run": "2026-12-22",
+  "run_count": 109,
+  "rotation_slot_last_used": 7,
   "recent_categories": [
     "developer utilities, debugging, testing (slot 3) \u2014 a self-hosted Datadog-agent-compatible observability platform from the real Replit org (DataCat), a rigorously verified profile-port-to-Rust-and-prove-it-matches CLI (fast-anything, real npm/crates.io packages despite an elevated star ratio), a 165-check deterministic agent-trace eval framework (agentest), a Datadog-Systems-Research agentic property-testing library with a real upstream-bug trophy case (ephyra, Rust-only, STUDY), and a Claude Code context-briefing-plus-verification steering layer (rashomon/AutoSteer) distinct from the already-saturated time-travel-debugging-for-agents niche. schemagate (v1.18.0->v1.23.0) added saved-connection reuse for VS Code/SQL Developer via system keyring storage plus two real bug fixes, score 8.2->8.3. Rejected a 3-repo cluster from one author (cifuse/devrescue/ForgeScope) showing the same inflated-engagement signature (100-plus:1 star:subscriber ratios, near-zero issues/forks) flagged repeatedly in this catalog, and held capture0x/redwitness (AGPL, 7 days old), karaa1122/trailscope and Blinks44/hearth to Worth Watching.",
     "slot 4 (data, search, documents, RAG) \u2014 a permission-aware hybrid RAG engine that puts the access-control fence inside every retrieval SQL statement rather than filtering results after the fact, with a published threat model naming the specific leakage channels (top-k starvation, hidden-document counts/snippets/spelling-suggestions) a naive post-filter RAG setup suffers from (louvain-ai/louvain-engine, Apache-2.0, solo- maintained, PROTOTYPE 8.2), a universal document-to-Markdown converter that backs its format/structure/speed claims with a reproducible benchmark against 6 named competitors including an un-tunable fresh round of PDFs pulled after the comparison was announced (hyeonsang010716/OpenDocKit, MIT, PROTOTYPE 8.0), a legitimate small team's S3-native, disposable-compute Elasticsearch alternative that honestly publishes its own current ~2x latency gap rather than hiding it (decover-tech/kosha, Apache-2.0, STUDY 7.6), and a zero-dependency pure-Go PDF table-extraction library for invoice/statement processing (razvandimescu/gopdf, MIT, USE NOW 7.3). csvql (melihbirim/csvql, MIT, structurally read-only and network-incapable SQL-on-CSV engine with an MCP server and column deny-list) was today's Small but High-Leverage Utility. Two meaningful updates: pdf-mcp (v3.8.0->v3.8.3, added a self-hosted embedding backend plus a security-only filelock fix, score 8.2->8.3) and Markdown Vault MCP (v6.1.1->v7.1.0, OKF 0.3 spec compliance plus a bulk replace_text write tool, score 7.3->7.5). Checked ClickHouse/loom (v1.2.0->v1.4.2) and Dicklesworthstone/frankensearch (v1.10.0->v1.13.0) for meaningful updates \u2014 both routine patch/packaging churn, not flagged. Held codecoradev/uteke (agent-memory tool with unusually rigorous, reproducible LongMemEval-S benchmarking and committed raw outputs) to Worth Watching \u2014 the agent-memory niche is already saturated in this catalog (mcp-memory-service, ctx, CaviraOSS/LongMemory) and uteke showed no clear capability edge over what's tracked, despite genuine rigor. Held daemonp/batdoc (small 'cat for Office documents' Rust CLI with a clever rotated-watermark-stripping feature) to Worth Watching as thin/solo but worth a second look. Rejected a cluster of same-day inflated-star repos (storytold/pdfcraft 22,552\u2605 created 2026-09-30, xerj-org/xerj 23,162\u2605 created 2026-06-30, volcengine/OpenViking 43,223\u2605 created 2026-01-05, virgiliojr94/book-to-skill 39,727\u2605 created 2026-05-01) consistent with the star-inflation pattern flagged repeatedly in this catalog, and reconfirmed the standing rejection of rocketride-org/rocketride-server (19,930\u2605, no corroborating footprint). pipeshub-ai/pipeshub-ai and xberg-io/html-to-markdown resurfaced in discovery but were already catalogued with no new release to check. 'Still Worth Trying' rotated to LibreDB Studio, Destructive Command Guard and NestLens \u2014 none used in the recent rotations. GitHub's search/repositories API across rag/vector-database/document-processing/embeddings/ocr/search-engine/knowledge-graph/data-extraction/full-text-search/markdown-converter/csv topic queries, /repos, /releases, /contributors and /issues lookups, and raw.githubusercontent.com README fetches supplied all of today's signal; WebSearch/WebFetch/HN Algolia were not needed.",
@@ -17,22 +17,10 @@
     "product infrastructure, APIs, backend components (slot 2) \u2014 a self-hosted payment-orchestration hub in one Go binary unifying Razorpay/Stripe/Cashfree/PayU India/Zoho Payments/Whop/Paddle behind one ledger, with GST invoicing and UPI AutoPay under RBI/NPCI rules built in rather than bolted on (Paymux, velixio/paymux, Apache-2.0, beta, PROTOTYPE 8.3), a self-hosted multi-tenant auth+billing platform in Rust designed for products built with AI coding tools \u2014 realms, RBAC, passkeys, TOTP 2FA, Stripe/Creem/WeChat Pay, prepaid credits, admin console, MCP server (Herald, timzaak/herald, Apache-2.0, solo-maintained, PROTOTYPE 7.8), a narrowly-scoped self-hosted file-infrastructure service in Rust \u2014 reliable large-file uploads, storage-policy routing, WebDAV/WOPI, deliberately not a full private-cloud suite (AsterDrive, AsterCommunity/AsterDrive, dual MIT/Apache-2.0, PROTOTYPE 7.6), a from-scratch Postgres-wire-compatible multi-tenant database in Zig from Dgraph/Badger creator Manish Rjain, Jepsen-tested for snapshot isolation (Egres, manishrjain/egres, Apache-2.0, experimental, STUDY 7.4), and a 5-year-old multi-protocol gateway unifying LLM routing, MCP tool governance, and Kafka streaming in one declarative runtime \u2014 flagged loudly for a non-OSI source-available license (Aklivity Community License) that excludes competing-SaaS use, discovered as NOASSERTION via the API and confirmed only by reading the actual LICENSE file (Zilla, aklivity/zilla, STUDY 7.3). Three meaningful updates: Infino (v0.11.11->v1.0.0, first stable release, status PROTOTYPE->USE NOW, score 7.8->8.0), Dagu (v2.17.2->v2.30.1, added native coding-agent CLI steps for Claude/Codex/Copilot/Cursor/Goose/Kilo/Kiro/OpenCode/Cline/Pi/Qwen/Droid/Oh-My-Pi, OAuth/MCP \"Connections\", MCP-driven skill management, and a beta Dagu Desktop app, score 8.5->8.6), and Meteroid (v2.2.3->v2.5.2, added an AI-gateway module with LiteLLM-compatible routes, a licensing system, and a standalone ClickHouse-ingestion image, score 7.4->7.6). Rejected keyorixhq/keyorix (29/30 sampled issues self-filed by the sole author at an extremely high per-contributor commit count \u2014 the same solo-AI-agent-driven-development signature flagged repeatedly in this catalog) and noted several same-day waves without individually vetting them: a cluster of near-zero-traction feature-flag libraries (Flagvane, Detent, Controlvar, iof, and others alongside the already-mainstream Flipt/Flagsmith/GrowthBook/go-feature-flag), a crypto/stablecoin \"open-source Stripe alternative\" wave (zoneless, arxmint, OpenReceive, TPT Pay, Paymug), a same-day Postgres-backed job-queue wave (tammar/tammarpg, keel, remige, TaskQ, job-queue, rationd, osmia, relay), and a same-day admin-panel-template wave (stationmaster, backroom, halogen, admin-dashboard-template). Held basaltkit/basalt (4-star Node SaaS toolkit bundling tenancy/auth/billing/permissions/queues/audit, too early to vet), johnnycube/stellwerk (1-star webhook-to-Matrix/mail/ntfy notification router with fallbacks and a canary), and coreyhaines31/endpointforms (20-star AGPL-3.0 form builder optimizing for revenue with an agent-callable endpoint, solo-maintained with all 30 sampled issues self-filed but no star/fork inflation) to Worth Watching. No Small but High-Leverage Utility found today \u2014 mqlite (3-star single-binary Go+SQLite message queue) and lazy-ants/webhook-guard (1-day-old zero-dependency webhook signature/replay guard) were checked and held back as too thin or too new to call out individually. 'Still Worth Trying' rotated to Floci, Kingfisher, and Artifact Keeper \u2014 none used in the immediately preceding rotations despite a 357-item unacted USE NOW/PROTOTYPE backlog. GitHub's search/repositories API across feature-flags/payments/webhooks/job-queue/workflow-engine/admin-panel/audit-log/secrets-management/api-gateway/notifications/form-builder/object-storage topic queries, plus /repos, /releases, /contributors, and /issues lookups and raw.githubusercontent.com README/LICENSE fetches (the latter catching Zilla's real license behind the API's NOASSERTION label), supplied all of today's signal; WebSearch/WebFetch/HN Algolia/lobste.rs were not needed.",
     "slot 4 (data, search, documents, RAG) \u2014 a from-scratch Rust rewrite of SearXNG purpose-built for AI-agent grounding rather than human metasearch UX, single binary, MCP-native (search/read_page/scrape_page/research tools), optional local Tantivy index, real multi-contributor team (RustXNG, AGPL-3.0, flagged loudly, PROTOTYPE 8.3), a local emulator reproducing 11 enterprise SaaS APIs' (Slack/Gmail/Drive/Teams/GitHub/Jira/Confluence/Notion/Linear/HubSpot/S3) real response shapes, pagination, auth and per-document ACLs over a deterministic corpus, from a genuine small funded team (Backlot, brekkylab/backlot, Apache-2.0, PROTOTYPE 8.0), and a very early (2 stars, 1 contributor, unreleased) Rust CLI for round-trip-safe DOCX/PPTX/XLSX/HWPX editing via formal GetPut/PutGet lens-law invariants and explicit refuse-not-silently-drop semantics, held to STUDY for its architecture alone (hanji, sinteric/hanji, Apache-2.0). img-text-selection (vergil-lai/img-text-selection, MIT, npm-published, in-browser WebGPU/WASM OCR adding a real selectable text/table layer over <img> elements) was today's Small but High-Leverage Utility, PROTOTYPE 7.3. Checked wlsdks/ontology-atlas (already catalogued, v2.11.2->v2.17.5) against section 10 \u2014 all 2026-12-13 through 2026-12-18 releases were chores, CI fixes and UI polish (e.g. 'keep the Neural map in place through every gesture'), no meaningful capability change, not flagged. Reconfirmed the standing rejection of codelibs/fess (thin differentiation over configuring OpenSearch/Elasticsearch directly). Rejected renruyi/edge-search on inspection despite 199 stars and a heavily benchmark-marketed README: its documented `npm install @edge-search/sqlite @edge-search/core` quick start references packages that are not published to the npm registry under any name checked (@edge-search/core, @edge-search/sqlite, edge-search) \u2014 unusable today despite the polish, consistent with the standing 'repos created mostly for marketing' quality filter. Noted a broad same-day wave of giant inflated-star document/search repos already flagged in prior runs (storytold/pdfcraft 23,925\u2605, rocketride-org/rocketride-server 19,839\u2605, virgiliojr94/book-to-skill 40,566\u2605) resurfacing in topic searches, not re-litigated. Held r-uben/socr (multi-engine OCR with cascading fallback, previously seen but not promoted) and evb0110/evb-viewer (AI-agent-operable scanned-document workbench, previously seen but not promoted) unchanged. 'Still Worth Trying' rotated to herdr, Xberg and CATS \u2014 the three highest-scored unacted USE NOW/PROTOTYPE entries not surfaced in the five immediately preceding rotations. GitHub's search/repositories API across rag/vector-database/document-processing/embeddings/ocr/knowledge-graph/full-text-search/data-extraction/markdown-converter/pdf/search-engine/csv topic queries, plus /repos, /releases, and /contributors lookups, raw.githubusercontent.com README/LICENSE/DESIGN.md fetches, and the crates.io, PyPI and npm registries (the latter catching edge-search's unpublished-package gap) supplied all of today's signal; WebSearch/WebFetch/HN Algolia/lobste.rs were not needed.",
     "slot 5 (self-hosted SaaS alternatives, productivity) \u2014 a self-hosted Frame.io alternative with frame-accurate review, NLE round-trip export, and an optional (not forced) AI-agent layer (shumaiOne/shumai, MIT, PROTOTYPE 8.2), a company-backed (Ant Group + OceanBase) self-hosted agent observability platform with real MCP/skill-call tracing and historical cost recalculation (antgroup/ai-vision, Apache-2.0, PROTOTYPE 8.1), and a deliberately minimal self-hosted time-tracking + invoicing tool built to replace Harvest without a payment-processor cut (loopwerk/Oxen, MIT, PROTOTYPE 7.3). Rejected an entire same-day wave of 'self-hosted AI-agent teammate chat' repos (mirabase, holon-run, mindroom-ai, kwant, Vaultite, pile-in, Stravia-AI) showing the now-familiar solo-AI-agent-driven-development signature, and a four-repo privacy-web-analytics wave in an already-saturated niche. Meaningful updates: Pad (v0.16.0\u2192v0.27.0, new no-standing-admin-access security model and agent presence indicators, 8.3\u21928.5) and mcpspan (v0.7.0\u2192core/v0.17.0, zero-code proxy instrumentation and a release-regression report, 7.8\u21928.3).",
-    "infrastructure, observability, deployment (slot 6) \u2014 Terraform cost estimation with no SaaS account (c3x), a Node/Express/NestJS-native lightweight app monitor replacing a Prometheus/Grafana stack for small servers (StatLite), a self-hostable secrets manager built for the agent-context-leak threat model (Sigillo, held to STUDY pending license clarification -- README claims MIT but no LICENSE file exists), and a guarded-rollback infra-cost-optimization control plane (Consize, STUDY -- real architecture, Kubernetes+Prometheus-only alpha). Utility of the day: Kulshan, a local-first read-only AWS cost+security+drift audit CLI. Rejected a mock-data-only 'cloud cost optimization hub' (436 forks on 218 stars -- a first-contributions/Hacktoberfest practice repo, not a real tool) and a solo-author secrets-manager wave. Re-confirmed CodesWhat/drydock (already catalogued 2026-12-14) had no meaningful update since last review despite resurfacing in search -- same v1.8.1, same feature set. 'Still Worth Trying' rotated to pgschema, agentOS (Rivet), and SkillSpector (avoiding the last two runs' herdr/Xberg/CATS and Agent Toolkit for AWS/Issuerd/Bernstein)."
+    "infrastructure, observability, deployment (slot 6) \u2014 Terraform cost estimation with no SaaS account (c3x), a Node/Express/NestJS-native lightweight app monitor replacing a Prometheus/Grafana stack for small servers (StatLite), a self-hostable secrets manager built for the agent-context-leak threat model (Sigillo, held to STUDY pending license clarification -- README claims MIT but no LICENSE file exists), and a guarded-rollback infra-cost-optimization control plane (Consize, STUDY -- real architecture, Kubernetes+Prometheus-only alpha). Utility of the day: Kulshan, a local-first read-only AWS cost+security+drift audit CLI. Rejected a mock-data-only 'cloud cost optimization hub' (436 forks on 218 stars -- a first-contributions/Hacktoberfest practice repo, not a real tool) and a solo-author secrets-manager wave. Re-confirmed CodesWhat/drydock (already catalogued 2026-12-14) had no meaningful update since last review despite resurfacing in search -- same v1.8.1, same feature set. 'Still Worth Trying' rotated to pgschema, agentOS (Rivet), and SkillSpector (avoiding the last two runs' herdr/Xberg/CATS and Agent Toolkit for AWS/Issuerd/Bernstein).",
+    "experimental projects and hidden gems (slot 7) \u2014 a self-hosted open-source AI gateway in Rust unifying 51 model providers behind one OpenAI-compatible API with budgets/guardrails/MCP portal and a published benchmark beating LiteLLM/Portkey/Bifrost (Kaeso, logicplanes/kaeso, MIT, PROTOTYPE 7.8), a self-hosted reverse proxy with a built-in WAF directly relevant to his MSSP/PTaaS work -- attack blocking by default, auto IP bans, one-click CVE virtual patches, SLSA3/OpenSSF scorecard rigor (Corvus/AWPG, corvus-gateway/corvus, Apache-2.0, PROTOTYPE 7.6), an embedded Rust hybrid vector+BM25+ColBERT agent-memory DB with atomic fact-superseding and native TTL, real published PyPI/npm/crates.io packages despite near-zero adoption and rapid solo-maintainer version churn (SutraDB, Sam-CodesAI/SutraDB, MIT, PROTOTYPE 7.4), and a package manager for AI-agent 'best practice' skills that verifies semantic compliance in CI rather than just linting file presence (Grimoire, jeffreytse/grimoire, MIT, PROTOTYPE 7.3). UniSessions (session-export, vibheksoni/session-export, MIT, PROTOTYPE 7.0), a 132-direction AI-coding-CLI session format converter with an MCP chat-recall server, was today's Small but High-Leverage Utility. FileTomb (woodfishhhh/obituary) had a meaningful update: v2.5.1->v2.8.2 added recursive per-file folder-policy scope (previously top-level only) and a protected-folders exclusion; score 7.5->7.6. Rejected ineedfoundmyway/planrelay (142 stars against 0 forks/0 subscribers -- the same inflated-engagement signature flagged repeatedly in this catalog) and opensendhq/opensend (NOASSERTION license despite being pitched as open source, 0 forks on 62 stars), and noted a broad same-day wave of near-identical 'self-hosted AI teammate / background agent control plane' repos (tedix, turno, Pelago, kombinat, Open-Habitat, paseo-follow-up, xmatrix, latch, towerline, friday-code, big-agentic-brain, ducter, branchloom, localixai, hydor, dreamshift, clawtrate, godbot, Argo, harness-maxxing) overlapping the already-repeatedly-flagged saturated multi-agent-control-plane niche, not individually vetted. Held day50-dev/unrefuse (LLM-refusal-fallback switcher for Pi/OpenCode/Claude Code, 54 HN points, created the same day) and Krshs90/rattle-guard (a formal-verification auditor for Anthropic's newly released Rattle language -- anthropics/rattle confirmed real via API, 30k+ stars, created 2026-12-17 -- itself created today at 1 star) to Worth Watching, both too new to recommend yet. GitHub's search/repositories and /repos/.../contributors/issues/releases APIs, raw.githubusercontent.com README/LICENSE fetches, PyPI/npm/crates.io registries, and hn.algolia.com's Show HN feed supplied all of today's signal."
   ],
   "evaluated_repos": [
-    "FlowElement-xinliuyuansu/m_flow",
-    "jeffhajewski/latticedb",
-    "scrypster/muninndb",
-    "benmaster82/Kwipu",
-    "xr843/fojin",
-    "slothflowlabs/duckle",
-    "fastcrw/crw",
-    "aegif/NemakiWare",
-    "marc-ing/permission-aware-agentic-rag",
-    "unclecode/crawl4ai",
-    "Heilonng23/openheard",
-    "getvelox/velox",
-    "itswadesh/gocommerce",
     "trieu/leo-cdp-framework",
     "alexanderritik/BYOT",
     "peters/localci",
@@ -1519,24 +1507,22 @@
     "dellarb/registreasy",
     "elleVas/cloudrift",
     "ThePun1sh3R/costhound",
-    "OmarCodes022/bedrock-lens"
+    "OmarCodes022/bedrock-lens",
+    "logicplanes/kaeso",
+    "corvus-gateway/corvus",
+    "Sam-CodesAI/SutraDB",
+    "jeffreytse/grimoire",
+    "jeffreytse/grimoire-core",
+    "vibheksoni/session-export",
+    "ineedfoundmyway/planrelay",
+    "opensendhq/opensend",
+    "day50-dev/unrefuse",
+    "Krshs90/rattle-guard",
+    "woodfishhhh/obituary",
+    "gopkg-dev/damail",
+    "jcode-works/ragmir"
   ],
   "rejected": [
-    {
-      "repo_url": "https://github.com/fosrl/pangolin",
-      "reason": "already mainstream \u2014 22,634-star self-hosted tunnel/networking platform; Show HN post repurposing it for LLM access via SSO+WireGuard is a use-case writeup, not a new capability",
-      "date": "2026-09-06"
-    },
-    {
-      "repo_url": "https://github.com/authorizerdev/authorizer",
-      "reason": "crowded/mature niche \u2014 self-hosted auth space already covered by Keycloak (excluded per spec) plus Ory Kratos/Authelia/SuperTokens/Zitadel, no clear differentiation surfaced",
-      "date": "2026-09-06"
-    },
-    {
-      "repo_url": "bensblueprints/* wave (boardly-kanban-mvp, receipt-scanner-expense-mvp, budget-planner-personal-mvp, uptime-monitor-mvp, and ~15 more)",
-      "reason": "marketing/portfolio dump \u2014 same-day zero-star '-mvp' template repos from one account, no differentiation",
-      "date": "2026-09-06"
-    },
     {
       "repo_url": "https://github.com/mustbeperfect/definitive-opensource",
       "reason": "directory not tool \u2014 a curated list of open-source alternatives, not installable software itself",
@@ -3521,6 +3507,21 @@
       "repo_url": "https://github.com/tokentimerch/tokentimer-core",
       "reason": "solo-AI-agent-driven-development signature -- 15/15 sampled recent issues self-filed by the sole org author, 813 commits from that one account, license NOASSERTION despite being pitched as open-source",
       "date": "2026-12-21"
+    },
+    {
+      "repo_url": "https://github.com/ineedfoundmyway/planrelay",
+      "reason": "inflated-engagement signature -- 142 stars against 0 forks and 0 subscribers, the same pattern flagged repeatedly in this catalog",
+      "date": "2026-12-22"
+    },
+    {
+      "repo_url": "https://github.com/opensendhq/opensend",
+      "reason": "license is NOASSERTION despite being pitched as 'open-source email'; 0 forks on 62 stars, solo-authored (207 commits from one account)",
+      "date": "2026-12-22"
+    },
+    {
+      "repo_url": "self-hosted-AI-teammate / background-agent-control-plane wave (tedix-hq/tedix, wimo-dev/turno, UCAS-ZTC/Pelago, Danilqa/kombinat, Open-Habitat/open-habitat, tomgrin10/paseo-follow-up, LambdaLabsHQ/xmatrix, latch-code/latch, thiagodmont/towerline, splashxmoon/friday-code, enhesa/big-agentic-brain, wey-gu/ducter, mschr703/branchloom, localixai/plugins, algoprog/hydor, dreamshiftdev/dreamshift, sidebandstudio/clawtrate, renjiegod/godbot, Celaris-dev1/Argo, makushingu/harness-maxxing)",
+      "reason": "same-day cluster of near-identical 'coordinate background AI agents across your machines/phone' repos, overlapping the already-repeatedly-flagged saturated multi-agent-control-plane niche; none individually vetted",
+      "date": "2026-12-22"
     }
   ],
   "known_releases": {
@@ -5265,8 +5266,8 @@
       "date": "unclear"
     },
     "woodfishhhh/obituary": {
-      "version": "v2.5.1",
-      "date": "2026-12-08"
+      "version": "v2.8.2",
+      "date": "2026-12-16"
     },
     "can1357/oh-my-pi": {
       "version": "v19.4.9",
@@ -5463,6 +5464,26 @@
     "consize-oss/consize": {
       "version": "v0.2.0",
       "date": "2026-09-09"
+    },
+    "logicplanes/kaeso": {
+      "version": "v0.10.5",
+      "date": "2026-12-22"
+    },
+    "corvus-gateway/corvus": {
+      "version": "v1.12.1",
+      "date": "2026-12-22"
+    },
+    "Sam-CodesAI/SutraDB": {
+      "version": "v6.3.0",
+      "date": "2026-12-18"
+    },
+    "jeffreytse/grimoire": {
+      "version": "v0.4.0",
+      "date": "2026-12-07"
+    },
+    "vibheksoni/session-export": {
+      "version": "unisessions 0.5.0",
+      "date": "2026-12-15"
     }
   },
   "source_health": {
@@ -5471,8 +5492,8 @@
       "note": "Not used this run -- GitHub search/repositories API supplied sufficient discovery volume across all slot-6 queries."
     },
     "raw.githubusercontent.com": {
-      "last_ok": "2026-12-21",
-      "note": "Fetched READMEs/LICENSE checks for c3x, statlite, sigillo, drydock, consize, kulshan, cloud-cost-optimization-hub directly."
+      "last_ok": "2026-12-22",
+      "note": "Fetched READMEs/LICENSE for kaeso, corvus, SutraDB, grimoire, session-export, rattle-guard, unrefuse."
     },
     "api.github.com (Mac shell)": {
       "last_ok": "2026-08-29",
@@ -5487,20 +5508,20 @@
       "note": "UNUSABLE \u2014 returns years-stale cached content, confirmed 2026-08-29. Do not use as a source."
     },
     "api.github.com": {
-      "last_ok": "2026-12-21",
-      "note": "Direct from the GitHub Actions runner, GITHUB_TOKEN used. ~16 search/repositories queries across observability/GitOps/FinOps/secrets/registry/migration/deployment terms plus /repos, /releases, /contributors, /issues lookups on ~12 shortlisted candidates. Well under rate limit (8697/8700 remaining at start)."
+      "last_ok": "2026-12-22",
+      "note": "Direct from the GitHub Actions runner, GITHUB_TOKEN used. ~10 search/repositories queries plus /repos, /releases, /contributors, /issues lookups on ~15 shortlisted candidates. Well under rate limit (8697/8700 remaining at start)."
     },
     "hn.algolia.com": {
-      "last_ok": "2026-12-09",
-      "note": "Show HN feed (search_by_date, last 3 days) checked; today's front page was all very low-engagement (1-2 point, 0-comment) launches, nothing worth individually vetting."
+      "last_ok": "2026-12-22",
+      "note": "Show HN feed (search_by_date, last 3 days) checked; surfaced unrefuse (54 points) among mostly low-engagement launches."
     },
     "pypi.org": {
-      "last_ok": "2026-12-19",
-      "note": "Confirmed backlot v0.1.3 directly."
+      "last_ok": "2026-12-22",
+      "note": "Confirmed sutradb-core v6.3.0 and unisessions v0.5.0 directly."
     },
     "registry.npmjs.org": {
-      "last_ok": "2026-12-19",
-      "note": "Confirmed img-text-selection v0.3.1 directly; confirmed @edge-search/core, @edge-search/sqlite and edge-search are NOT published (404), catching a README claim that doesn't match reality."
+      "last_ok": "2026-12-22",
+      "note": "Confirmed sutradb-core v6.3.0 published directly."
     },
     "postgresql.org": {
       "last_ok": "2026-09-06",
@@ -5511,8 +5532,8 @@
       "note": "newest.json checked; today's front page was general tech/security blog posts with no new OSS project links worth cataloguing."
     },
     "crates.io": {
-      "last_ok": "2026-12-19",
-      "note": "Confirmed rustxng v0.70.1 (20 downloads) directly; confirmed hanji has no published crate under that name."
+      "last_ok": "2026-12-22",
+      "note": "Confirmed sutradb-core v6.3.0 published directly (19 downloads)."
     },
     "api.github.com stargazers endpoint": {
       "last_ok": null,
@@ -5734,7 +5755,11 @@
     "StatLite",
     "Sigillo",
     "Consize",
-    "Kulshan"
+    "Kulshan",
+    "Kaeso (logicplanes/kaeso) \u2014 2026-12-22, PROTOTYPE, 7.8",
+    "Corvus/AWPG (corvus-gateway/corvus) \u2014 2026-12-22, PROTOTYPE, 7.6",
+    "SutraDB (Sam-CodesAI/SutraDB) \u2014 2026-12-22, PROTOTYPE, 7.4",
+    "Grimoire (jeffreytse/grimoire) \u2014 2026-12-22, PROTOTYPE, 7.3"
   ],
   "notes": "2026-12-21 run (slot 6: infrastructure, observability, deployment): 5 new catalogued (c3x, StatLite, Sigillo, Consize, Kulshan). No meaningful updates found on resurfaced previously-catalogued projects (drydock resurfaced but unchanged since 2026-12-14). Rejected a mock-data 'cloud cost optimization hub' with an inflated fork count from first-contributions practice forking, a solo-secrets-manager wave, and a solo-AI-agent-driven tokentimer-core. 'Still Worth Trying' rotated to pgschema, agentOS (Rivet), SkillSpector.",
   "updated": "2026-12-14"
