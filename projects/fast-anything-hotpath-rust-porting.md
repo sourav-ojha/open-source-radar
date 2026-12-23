@@ -5,7 +5,7 @@ A CLI that profiles a running app, has a coding agent (Claude, Codex, or any age
 prompt on stdin) port only the hot, deterministic, pure-data functions to Rust, replay-
 verifies the port against real recorded calls plus held-out and edge cases, and swaps it in
 only if every case matches and it's actually faster. Covers Python, JS/TS, Ruby, Java,
-Kotlin, Go, PHP, C/C++, C#, R and PowerShell.
+Kotlin, Go, PHP, C/C++, C#, R, PowerShell and, as of v3.2.0, Rust (Cargo projects).
 
 ## Why I Should Care
 Automates a task that otherwise takes days of manual profiling and hand-written Rust FFI
@@ -52,10 +52,9 @@ Python and JS/TS get native bindings (PyO3, napi-rs); other languages call the p
 single C entry point.
 
 ## Maturity
-Emerging. 5,895 stars, 461 forks, 16 subscribers, 3 open issues; created 2026-11-21, pushed
-2026-12-03. npm package has 18 published versions since creation, ~8,045 downloads in the
-trailing month; crates.io package also published. CI passing. Carries a Trendshift "Rust
-repository of the day" badge.
+Emerging. 8,194 stars, 659 forks, 23 subscribers, 7 open issues; created 2026-11-21, pushed
+2026-12-22. npm package has 18+ published versions since creation; crates.io package also
+published. CI passing. Carries a Trendshift "Rust repository of the day" badge.
 
 ## License
 Dual MIT OR Apache-2.0. No restrictions on commercial or embedded use.
@@ -87,3 +86,13 @@ despite the project's youth.
 Discovered. GitHub API verified dual MIT/Apache-2.0, 5,895★/461 forks/16 subscribers, created
 2026-11-21. npm registry confirms @el4cteo/fast-anything 1.5.1, 18 versions, ~8k monthly
 downloads. crates.io confirms published fast-anything crate.
+
+### 2026-12-23
+Meaningful update: v1.5.1 → v3.2.0. Added Rust/Cargo-project profiling support (previously
+single-file `rustc` only) and fixed Node query timing through `pg`/`better-sqlite3`/`mysql2`
+ES-module imports, package-manager workspace flag parsing (`npm -w`, `pnpm --dir`,
+`yarn workspace`, `bun --cwd`), and Ruby `shuffle`/`sample` non-determinism detection. Several
+fixes merged from real external contributors (#241/#243/#244/#245), not solo-authored. Star:
+subscriber ratio has improved somewhat (8,194/23, ~356:1) but remains elevated — treated as a
+secondary signal given corroborating npm/crates.io activity and genuine external PRs.
+Recommendation unchanged (PROTOTYPE); score 8.5 → 8.6.

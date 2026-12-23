@@ -33,7 +33,7 @@ Detects agents already installed (Claude Code, Codex, Cursor, VS Code, Gemini CL
 Renders each screen as a short numbered list of elements (the README shows a Settings screen as numbered rows a model reads and references by index) instead of a screenshot — this is the stated basis for the claimed 6.9x token reduction versus mobile-mcp. The payment guard holds the tap and asks the human via the MCP client before completing a "Buy"-type action; the demo shows this working on a real e-commerce checkout.
 
 ## Maturity
-Emerging. Created 2026-11-08, v0.1.7 (tagged 2026-11-21) at review — about two and a half weeks old, but with a docs site, published benchmarks, CI, and localized READMEs in four languages, suggesting more engineering discipline than a weekend project despite the short age.
+Emerging. Created 2026-11-08, v0.2.1 (tagged 2026-12-14) at latest review — about six weeks old, but with a docs site, published benchmarks, CI, and localized READMEs in four languages, suggesting more engineering discipline than a weekend project despite the short age.
 
 ## License
 AGPL-3.0, confirmed via npm registry metadata (`phonedriver@0.1.7`, license `AGPL-3.0-only`) matching the repo's license badge. Flagged per licensing policy: fine for local/personal use as a CLI or MCP server; embedding it into a hosted, multi-tenant product or offering it as a network service to others would trigger AGPL's source-disclosure requirement, so review before any commercial-product integration.
@@ -52,3 +52,13 @@ PROTOTYPE — worth trying against a real mobile app's signup or checkout flow t
 ## Change History
 ### 2026-11-25
 First seen and reviewed. Discovered via GitHub search for mobile/Android/iOS agent-control keywords (slot 1: AI agents, MCP, coding productivity). Verified license, stars/forks/subscribers and release tag via the GitHub API and npm registry; README read directly to confirm the text-based screen-reading architecture and payment-approval behavior.
+
+### 2026-12-23
+Meaningful update: v0.1.7 → v0.2.1. Real safety/security fixes: secrets under 4 characters now
+stay masked across `snapshot`/`find`/`check`/trace output (previously a short code could leak);
+a linked MCP-client config file (e.g. `~/.cursor/mcp.json` as a symlink) is no longer silently
+detached or exposed to other users on the machine; a cancelled tool call (Esc in Claude Code, a
+client timeout) now actually stops instead of leaving a call running for up to 300s; a
+price/total that changes mid-approval now re-prompts instead of auto-erroring into autonomous
+mode. GitHub API reconfirmed 501 stars/55 forks/1 subscriber. Recommendation unchanged
+(PROTOTYPE); score 7.9 → 8.1 given the security-hardening substance of this release.
