@@ -70,3 +70,13 @@ through MCP clients and the Web UI, ssh-agent-based signing for SSH/git steps, a
 beta Dagu Desktop app with apt/dnf packages. This moves Dagu from a script/DAG
 orchestrator toward a plausible lightweight control plane for a small fleet of coding
 agents, not just cron jobs. Score 8.5 → 8.6. Still USE NOW. Slot 2 run.
+
+### 2026-12-24
+Meaningful update: v2.30.1 → v2.31.1. Added `harness.run`/`agent.run` ACP agent
+sessions that can continue a named session across steps (`with.session`), A2A
+(Agent2Agent protocol) agent support, chat steps for `chat.completion`, and a
+`fail_on` step option that fails an otherwise-successful command on a matching
+exit code or output pattern (so `retry_policy`/`continue_on` can act on it). Extends
+the coding-agent-control-plane direction from the prior update with actual
+cross-step agent session continuity and a real interop protocol (A2A), not just more
+CLI wrappers. Does not change the USE NOW recommendation. Slot 2 run.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "projects": [
     {
       "name": "RustXNG",
@@ -1994,10 +1994,10 @@
         "Smaller community than Airflow means fewer third-party integrations/StackOverflow answers"
       ],
       "first_seen": "2026-09-07",
-      "last_reviewed": "2026-12-17",
-      "last_meaningful_update": "2026-12-17",
-      "current_version": "v2.30.1",
-      "latest_release_date": "2026-12-16",
+      "last_reviewed": "2026-12-24",
+      "last_meaningful_update": "2026-12-24",
+      "current_version": "v2.31.1",
+      "latest_release_date": "2026-12-20",
       "source_links": [
         "https://github.com/dagucloud/dagu",
         "https://docs.dagu.sh",
@@ -3718,10 +3718,10 @@
         "Compression is inherently lossy in the general case; correctness depends on the router picking the right compressor and the CCR fallback actually getting invoked when detail is needed"
       ],
       "first_seen": "2026-09-16",
-      "last_reviewed": "2026-10-24",
-      "last_meaningful_update": "2026-10-24",
-      "current_version": "v0.41.0",
-      "latest_release_date": "2026-10-14",
+      "last_reviewed": "2026-12-24",
+      "last_meaningful_update": "2026-12-24",
+      "current_version": "v0.46.0",
+      "latest_release_date": "2026-12-09",
       "source_links": [
         "https://github.com/headroomlabs-ai/headroom",
         "https://docs.headroomlabs.ai/docs",
@@ -30128,6 +30128,181 @@
       ],
       "aliases": [],
       "notes": "GitHub API verified: MIT, 1,408 stars, 200 forks, 25 subscribers, 3 open issues, created 2026-11-30, pushed 2026-12-22. Issue tracker shows a real external contributor (NikolayAIML/Lookoff-AIMLAPI) adding a new model-provider integration, alongside the primary author's own feature requests, healthier than a pure solo-self-filed pattern, though still early and single-author-led on the core code.",
+      "acted_on": false
+    },
+    {
+      "name": "glide-mq",
+      "slug": "glide-mq-node-queue",
+      "repo_url": "https://github.com/avifenesh/glide-mq",
+      "website": "https://www.glidemq.dev/",
+      "description": "Node.js message/job queue on Valkey/Redis Streams via Rust NAPI bindings (valkey-glide), with built-in AI-orchestration primitives: cost tracking, token streaming, suspend/resume, model fallback chains, TPM/budget caps.",
+      "category": [
+        "product infrastructure",
+        "job queues",
+        "AI agent infrastructure"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 8.1,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0, no commercial-use restrictions.",
+      "deployment": [
+        "npm library",
+        "self-hosted (needs Valkey/Redis)",
+        "serverless (Lambda/Edge via ServerlessPool)"
+      ],
+      "interfaces": [
+        "library (TypeScript)",
+        "REST/SSE via framework plugins (Hono/Fastify/NestJS/Hapi/Express)",
+        "HTTP proxy for cross-language workers"
+      ],
+      "use_cases": [
+        "background jobs on an existing Redis/Valkey instance",
+        "LLM inference queues with per-job cost/token accounting",
+        "human-in-the-loop agent approval workflows",
+        "multi-provider LLM failover chains"
+      ],
+      "product_opportunities": [
+        "usage-based billing/metering layer for products that resell LLM calls, built on the budget-cap/usage-summary primitives"
+      ],
+      "alternatives": [
+        "BullMQ (assumed known)",
+        "Sidequest/pg-boss (already catalogued, Redis-free alternative)"
+      ],
+      "why_it_matters": "A BullMQ-shaped queue for the same Node stack with a published throughput benchmark and AI-pipeline bookkeeping (cost/token tracking, fallback, suspend/resume) built into the core API instead of hand-rolled on top of generic job data.",
+      "why_not_build_it_myself": "The Valkey Function (FCALL) based single-round-trip claim/complete logic and the AI-native primitives (budget caps, TPM limiting, fallback chains) are nontrivial to get right and are already implemented, tested, and benchmarked.",
+      "risks": [
+        "only 2 real contributors — bus-factor risk",
+        "at-least-once delivery only, requires idempotent processors",
+        "self-published benchmark against an unnamed competitor, not independently reproduced"
+      ],
+      "first_seen": "2026-12-24",
+      "last_reviewed": "2026-12-24",
+      "last_meaningful_update": "2026-12-24",
+      "current_version": "v0.20.0",
+      "latest_release_date": "2026-10-24",
+      "source_links": [
+        "https://github.com/avifenesh/glide-mq",
+        "https://www.npmjs.com/package/glide-mq",
+        "https://github.com/avifenesh/glidemq-hono"
+      ],
+      "aliases": [],
+      "notes": "Companion @glidemq/hono middleware (16 stars) and small ecosystem (@glidemq/dashboard, @glidemq/fastify, @glidemq/nestjs, @glidemq/hapi) from the same author.",
+      "acted_on": false
+    },
+    {
+      "name": "notifyd",
+      "slug": "notifyd-agent-notification-service",
+      "repo_url": "https://github.com/rmzlb/notifyd",
+      "website": "",
+      "description": "Single ~12MB Rust binary giving one API call for email/SMS/WhatsApp/push/in-app/Telegram/Discord/Slack notifications with queueing, provider failover, retries and quiet hours, backed only by PostgreSQL, with an MCP server for agent-driven operation.",
+      "category": [
+        "product infrastructure",
+        "notifications",
+        "AI agent infrastructure"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.6,
+      "maturity": "experimental",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, no commercial-use restrictions.",
+      "deployment": [
+        "Docker (ghcr.io/rmzlb/notifyd)",
+        "self-hosted binary (crates.io)"
+      ],
+      "interfaces": [
+        "REST API",
+        "MCP server"
+      ],
+      "use_cases": [
+        "unified multi-channel notification API replacing direct Resend/Twilio/FCM SDK calls",
+        "agent-operated on-call notification infra via MCP digest/retry tools",
+        "self-hosted Novu/Courier alternative"
+      ],
+      "product_opportunities": [
+        "bundled notification layer inside a self-hosted product (e.g. MSSP admin-portal SaaS) without per-seat SaaS notification pricing"
+      ],
+      "alternatives": [
+        "Novu, Courier (hosted SaaS, assumed known)",
+        "Apprise (push fan-out CLI, no queue/failover/MCP layer)"
+      ],
+      "why_it_matters": "Removes per-project notification-provider integration, retry/failover logic, and quiet-hours handling, and treats an AI agent as a first-class operator via MCP instead of requiring a human-facing admin UI.",
+      "why_not_build_it_myself": "Provider failover, idempotency, priority queueing and per-recipient quiet-hours math are exactly the kind of infrastructure code that's tedious to get right and easy to under-build.",
+      "risks": [
+        "solo-maintained, 20 stars — bus-factor/longevity risk",
+        "latest tagged release (Sept) lags recent repo activity",
+        "\"three production instances\" claim is self-reported, unverified"
+      ],
+      "first_seen": "2026-12-24",
+      "last_reviewed": "2026-12-24",
+      "last_meaningful_update": "2026-12-24",
+      "current_version": "v0.4.0",
+      "latest_release_date": "2026-09-14",
+      "source_links": [
+        "https://github.com/rmzlb/notifyd",
+        "https://crates.io/crates/notifyd"
+      ],
+      "aliases": [],
+      "notes": "",
+      "acted_on": false
+    },
+    {
+      "name": "Mailbox (benethos-hub)",
+      "slug": "benethos-mailbox-ai-agent-mail",
+      "repo_url": "https://github.com/benethos-hub/mailbox",
+      "website": "",
+      "description": "Self-hosted mail gateway split into a credential-holding service, a Python client, an MCP server, and small scoped agents, unifying IMAP/SMTP/Microsoft Graph/JMAP/POP3/Gmail behind one REST API with per-caller scoped tokens.",
+      "category": [
+        "product infrastructure",
+        "email",
+        "AI agent infrastructure"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.5,
+      "maturity": "experimental",
+      "integration_effort": "medium",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, no commercial-use restrictions.",
+      "deployment": [
+        "self-hosted (5 PyPI packages + matching container images)"
+      ],
+      "interfaces": [
+        "REST API",
+        "MCP server",
+        "Python client library"
+      ],
+      "use_cases": [
+        "AI-assistant mailbox triage/search/forward across multiple providers",
+        "single integration point for an app reading mail across personal Gmail + company Microsoft 365",
+        "scoped-token mail automation scripts"
+      ],
+      "product_opportunities": [
+        "the per-caller scoped-token broker pattern is reusable for any feature that lets an agent act on a user's connected third-party account"
+      ],
+      "alternatives": [
+        "direct IMAP/Graph API integration per provider (status quo)",
+        "Postmark/SendGrid (sending-only, not a unified inbox-reading gateway)"
+      ],
+      "why_it_matters": "Centralizes multi-provider mail protocol handling once, and isolates every consumer (including AI agents) from raw provider credentials via scoped tokens.",
+      "why_not_build_it_myself": "OAuth flows and protocol differences across IMAP/Graph/JMAP/Gmail are tedious boilerplate that's easy to under-secure when built ad hoc per integration.",
+      "risks": [
+        "solo-maintained, 9 stars, 6 months old",
+        "OAuth setup per provider adds real integration overhead",
+        "granting mailbox access to any system, even scoped, is a sensitive trust boundary"
+      ],
+      "first_seen": "2026-12-24",
+      "last_reviewed": "2026-12-24",
+      "last_meaningful_update": "2026-12-24",
+      "current_version": "v0.19.0",
+      "latest_release_date": "2026-12-20",
+      "source_links": [
+        "https://github.com/benethos-hub/mailbox",
+        "https://pypi.org/project/benethos-mailbox-service/"
+      ],
+      "aliases": [],
+      "notes": "",
       "acted_on": false
     }
   ]

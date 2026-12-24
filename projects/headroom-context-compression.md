@@ -98,3 +98,14 @@ new `HEADROOM_LICENSE` env var — the project remains Apache-2.0 end-to-end (re
 is the first sign of a commercial-tier layer being built alongside the OSS core, worth re-checking
 on a future review. Stars grew 72k → 77.7k (not meaningful alone per AGENT.md §10, noted only for
 context). Status and score unchanged.
+
+### 2026-12-24
+Meaningful update: v0.41.0 → v0.46.0. v0.43.0 ported the MCP servers to MCP SDK 2.x
+(a breaking change for anyone embedding Headroom's MCP server), v0.44.0 dropped
+PyTorch from the default extras to shrink the install, and v0.46.0 added lossless
+CSV-schema-aware reformats plus an `HEADROOM_MCP_STATS=off` toggle. No change to the
+Apache-2.0 licensing or the opt-in `HEADROOM_LICENSE` usage-reporting flag noted last
+review — still a straight feature/packaging cadence, not a monetization-model shift.
+Stars continued to 82.5k (not meaningful alone per AGENT.md §10, noted only for scale
+context: this is now larger by star count than most "mainstream" tools this catalog
+otherwise declines to cover). Status and score unchanged. Slot 2 run.

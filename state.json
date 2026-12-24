@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-23",
-  "last_successful_run": "2026-12-23",
-  "run_count": 110,
-  "rotation_slot_last_used": 1,
+  "last_run": "2026-12-24",
+  "last_successful_run": "2026-12-24",
+  "run_count": 111,
+  "rotation_slot_last_used": 2,
   "recent_categories": [
     "developer utilities, debugging, testing (slot 3) — a self-hosted Datadog-agent-compatible observability platform from the real Replit org (DataCat), a rigorously verified profile-port-to-Rust-and-prove-it-matches CLI (fast-anything, real npm/crates.io packages despite an elevated star ratio), a 165-check deterministic agent-trace eval framework (agentest), a Datadog-Systems-Research agentic property-testing library with a real upstream-bug trophy case (ephyra, Rust-only, STUDY), and a Claude Code context-briefing-plus-verification steering layer (rashomon/AutoSteer) distinct from the already-saturated time-travel-debugging-for-agents niche. schemagate (v1.18.0->v1.23.0) added saved-connection reuse for VS Code/SQL Developer via system keyring storage plus two real bug fixes, score 8.2->8.3. Rejected a 3-repo cluster from one author (cifuse/devrescue/ForgeScope) showing the same inflated-engagement signature (100-plus:1 star:subscriber ratios, near-zero issues/forks) flagged repeatedly in this catalog, and held capture0x/redwitness (AGPL, 7 days old), karaa1122/trailscope and Blinks44/hearth to Worth Watching.",
     "slot 4 (data, search, documents, RAG) — a permission-aware hybrid RAG engine that puts the access-control fence inside every retrieval SQL statement rather than filtering results after the fact, with a published threat model naming the specific leakage channels (top-k starvation, hidden-document counts/snippets/spelling-suggestions) a naive post-filter RAG setup suffers from (louvain-ai/louvain-engine, Apache-2.0, solo- maintained, PROTOTYPE 8.2), a universal document-to-Markdown converter that backs its format/structure/speed claims with a reproducible benchmark against 6 named competitors including an un-tunable fresh round of PDFs pulled after the comparison was announced (hyeonsang010716/OpenDocKit, MIT, PROTOTYPE 8.0), a legitimate small team's S3-native, disposable-compute Elasticsearch alternative that honestly publishes its own current ~2x latency gap rather than hiding it (decover-tech/kosha, Apache-2.0, STUDY 7.6), and a zero-dependency pure-Go PDF table-extraction library for invoice/statement processing (razvandimescu/gopdf, MIT, USE NOW 7.3). csvql (melihbirim/csvql, MIT, structurally read-only and network-incapable SQL-on-CSV engine with an MCP server and column deny-list) was today's Small but High-Leverage Utility. Two meaningful updates: pdf-mcp (v3.8.0->v3.8.3, added a self-hosted embedding backend plus a security-only filelock fix, score 8.2->8.3) and Markdown Vault MCP (v6.1.1->v7.1.0, OKF 0.3 spec compliance plus a bulk replace_text write tool, score 7.3->7.5). Checked ClickHouse/loom (v1.2.0->v1.4.2) and Dicklesworthstone/frankensearch (v1.10.0->v1.13.0) for meaningful updates — both routine patch/packaging churn, not flagged. Held codecoradev/uteke (agent-memory tool with unusually rigorous, reproducible LongMemEval-S benchmarking and committed raw outputs) to Worth Watching — the agent-memory niche is already saturated in this catalog (mcp-memory-service, ctx, CaviraOSS/LongMemory) and uteke showed no clear capability edge over what's tracked, despite genuine rigor. Held daemonp/batdoc (small 'cat for Office documents' Rust CLI with a clever rotated-watermark-stripping feature) to Worth Watching as thin/solo but worth a second look. Rejected a cluster of same-day inflated-star repos (storytold/pdfcraft 22,552★ created 2026-09-30, xerj-org/xerj 23,162★ created 2026-06-30, volcengine/OpenViking 43,223★ created 2026-01-05, virgiliojr94/book-to-skill 39,727★ created 2026-05-01) consistent with the star-inflation pattern flagged repeatedly in this catalog, and reconfirmed the standing rejection of rocketride-org/rocketride-server (19,930★, no corroborating footprint). pipeshub-ai/pipeshub-ai and xberg-io/html-to-markdown resurfaced in discovery but were already catalogued with no new release to check. 'Still Worth Trying' rotated to LibreDB Studio, Destructive Command Guard and NestLens — none used in the recent rotations. GitHub's search/repositories API across rag/vector-database/document-processing/embeddings/ocr/search-engine/knowledge-graph/data-extraction/full-text-search/markdown-converter/csv topic queries, /repos, /releases, /contributors and /issues lookups, and raw.githubusercontent.com README fetches supplied all of today's signal; WebSearch/WebFetch/HN Algolia were not needed.",
@@ -19,19 +19,10 @@
     "slot 5 (self-hosted SaaS alternatives, productivity) — a self-hosted Frame.io alternative with frame-accurate review, NLE round-trip export, and an optional (not forced) AI-agent layer (shumaiOne/shumai, MIT, PROTOTYPE 8.2), a company-backed (Ant Group + OceanBase) self-hosted agent observability platform with real MCP/skill-call tracing and historical cost recalculation (antgroup/ai-vision, Apache-2.0, PROTOTYPE 8.1), and a deliberately minimal self-hosted time-tracking + invoicing tool built to replace Harvest without a payment-processor cut (loopwerk/Oxen, MIT, PROTOTYPE 7.3). Rejected an entire same-day wave of 'self-hosted AI-agent teammate chat' repos (mirabase, holon-run, mindroom-ai, kwant, Vaultite, pile-in, Stravia-AI) showing the now-familiar solo-AI-agent-driven-development signature, and a four-repo privacy-web-analytics wave in an already-saturated niche. Meaningful updates: Pad (v0.16.0→v0.27.0, new no-standing-admin-access security model and agent presence indicators, 8.3→8.5) and mcpspan (v0.7.0→core/v0.17.0, zero-code proxy instrumentation and a release-regression report, 7.8→8.3).",
     "infrastructure, observability, deployment (slot 6) — Terraform cost estimation with no SaaS account (c3x), a Node/Express/NestJS-native lightweight app monitor replacing a Prometheus/Grafana stack for small servers (StatLite), a self-hostable secrets manager built for the agent-context-leak threat model (Sigillo, held to STUDY pending license clarification -- README claims MIT but no LICENSE file exists), and a guarded-rollback infra-cost-optimization control plane (Consize, STUDY -- real architecture, Kubernetes+Prometheus-only alpha). Utility of the day: Kulshan, a local-first read-only AWS cost+security+drift audit CLI. Rejected a mock-data-only 'cloud cost optimization hub' (436 forks on 218 stars -- a first-contributions/Hacktoberfest practice repo, not a real tool) and a solo-author secrets-manager wave. Re-confirmed CodesWhat/drydock (already catalogued 2026-12-14) had no meaningful update since last review despite resurfacing in search -- same v1.8.1, same feature set. 'Still Worth Trying' rotated to pgschema, agentOS (Rivet), and SkillSpector (avoiding the last two runs' herdr/Xberg/CATS and Agent Toolkit for AWS/Issuerd/Bernstein).",
     "experimental projects and hidden gems (slot 7) — a self-hosted open-source AI gateway in Rust unifying 51 model providers behind one OpenAI-compatible API with budgets/guardrails/MCP portal and a published benchmark beating LiteLLM/Portkey/Bifrost (Kaeso, logicplanes/kaeso, MIT, PROTOTYPE 7.8), a self-hosted reverse proxy with a built-in WAF directly relevant to his MSSP/PTaaS work -- attack blocking by default, auto IP bans, one-click CVE virtual patches, SLSA3/OpenSSF scorecard rigor (Corvus/AWPG, corvus-gateway/corvus, Apache-2.0, PROTOTYPE 7.6), an embedded Rust hybrid vector+BM25+ColBERT agent-memory DB with atomic fact-superseding and native TTL, real published PyPI/npm/crates.io packages despite near-zero adoption and rapid solo-maintainer version churn (SutraDB, Sam-CodesAI/SutraDB, MIT, PROTOTYPE 7.4), and a package manager for AI-agent 'best practice' skills that verifies semantic compliance in CI rather than just linting file presence (Grimoire, jeffreytse/grimoire, MIT, PROTOTYPE 7.3). UniSessions (session-export, vibheksoni/session-export, MIT, PROTOTYPE 7.0), a 132-direction AI-coding-CLI session format converter with an MCP chat-recall server, was today's Small but High-Leverage Utility. FileTomb (woodfishhhh/obituary) had a meaningful update: v2.5.1->v2.8.2 added recursive per-file folder-policy scope (previously top-level only) and a protected-folders exclusion; score 7.5->7.6. Rejected ineedfoundmyway/planrelay (142 stars against 0 forks/0 subscribers -- the same inflated-engagement signature flagged repeatedly in this catalog) and opensendhq/opensend (NOASSERTION license despite being pitched as open source, 0 forks on 62 stars), and noted a broad same-day wave of near-identical 'self-hosted AI teammate / background agent control plane' repos (tedix, turno, Pelago, kombinat, Open-Habitat, paseo-follow-up, xmatrix, latch, towerline, friday-code, big-agentic-brain, ducter, branchloom, localixai, hydor, dreamshift, clawtrate, godbot, Argo, harness-maxxing) overlapping the already-repeatedly-flagged saturated multi-agent-control-plane niche, not individually vetted. Held day50-dev/unrefuse (LLM-refusal-fallback switcher for Pi/OpenCode/Claude Code, 54 HN points, created the same day) and Krshs90/rattle-guard (a formal-verification auditor for Anthropic's newly released Rattle language -- anthropics/rattle confirmed real via API, 30k+ stars, created 2026-12-17 -- itself created today at 1 star) to Worth Watching, both too new to recommend yet. GitHub's search/repositories and /repos/.../contributors/issues/releases APIs, raw.githubusercontent.com README/LICENSE fetches, PyPI/npm/crates.io registries, and hn.algolia.com's Show HN feed supplied all of today's signal.",
-    "AI agents, MCP, coding productivity (slot 1) — a security reviewer scanning both code and the calling AI agent's own setup (MCP configs, Claude Code/Codex hooks and skills) with real external contributors (safe-anything, erkamyaman/safe-anything, MIT, USE NOW 8.6), the legitimate, 4-month-old original of a same-week plagiarism dispute over an AI-design-slop filter tuned for Tailwind/shadcn (anti-slop, miqdadbadjuber/anti-slop, MIT, PROTOTYPE 8.0; accused clone mocasus/unprompted rejected), a benchmarked local-first PDF/Office document-retrieval MCP matching PageIndex's FinanceBench accuracy with no model at indexing time (pdfctx, StanislavV01/pdfctx, MIT, PROTOTYPE 7.8), a Lima/QEMU one-VM-per-project sandbox for running coding agents with broad permissions off the host machine (devvm, devvmhq/devvm, MIT, PROTOTYPE 7.6, author is Coding Garden's w3cj), and a coding-agent harness running a blind-judged 'Fast Arena' of competing patches plus an independent test-writer (shift, chen9965/shift, MIT, PROTOTYPE 7.4). Meaningful updates: fast-anything (v1.5.1→v3.2.0, added Rust/Cargo profiling, 8.5→8.6) and phonedriver (v0.1.7→v0.2.1, real secret-masking and cancellation-safety fixes, 7.9→8.1). Rejected a near-saturated MCP-gateway wave (bifrost-scale and smaller clones, already past the household-name threshold or too thin to vet individually) and noisy agent-observability/context-engineering waves with no standout beyond what's held to Worth Watching (pdd-kit, clara, tastelab). 'Still Worth Trying' rotated to Planning with Files, LibreDB Studio, and Outpost (Hookdeck), avoiding the last three runs' herdr/Xberg/CATS, Agent Toolkit for AWS/Issuerd/Bernstein, and pgschema/agentOS/SkillSpector."
+    "AI agents, MCP, coding productivity (slot 1) — a security reviewer scanning both code and the calling AI agent's own setup (MCP configs, Claude Code/Codex hooks and skills) with real external contributors (safe-anything, erkamyaman/safe-anything, MIT, USE NOW 8.6), the legitimate, 4-month-old original of a same-week plagiarism dispute over an AI-design-slop filter tuned for Tailwind/shadcn (anti-slop, miqdadbadjuber/anti-slop, MIT, PROTOTYPE 8.0; accused clone mocasus/unprompted rejected), a benchmarked local-first PDF/Office document-retrieval MCP matching PageIndex's FinanceBench accuracy with no model at indexing time (pdfctx, StanislavV01/pdfctx, MIT, PROTOTYPE 7.8), a Lima/QEMU one-VM-per-project sandbox for running coding agents with broad permissions off the host machine (devvm, devvmhq/devvm, MIT, PROTOTYPE 7.6, author is Coding Garden's w3cj), and a coding-agent harness running a blind-judged 'Fast Arena' of competing patches plus an independent test-writer (shift, chen9965/shift, MIT, PROTOTYPE 7.4). Meaningful updates: fast-anything (v1.5.1→v3.2.0, added Rust/Cargo profiling, 8.5→8.6) and phonedriver (v0.1.7→v0.2.1, real secret-masking and cancellation-safety fixes, 7.9→8.1). Rejected a near-saturated MCP-gateway wave (bifrost-scale and smaller clones, already past the household-name threshold or too thin to vet individually) and noisy agent-observability/context-engineering waves with no standout beyond what's held to Worth Watching (pdd-kit, clara, tastelab). 'Still Worth Trying' rotated to Planning with Files, LibreDB Studio, and Outpost (Hookdeck), avoiding the last three runs' herdr/Xberg/CATS, Agent Toolkit for AWS/Issuerd/Bernstein, and pgschema/agentOS/SkillSpector.",
+    "product infrastructure, APIs, backend components (slot 2) — a Node-native BullMQ-shaped message queue on Valkey/Redis Streams via Rust NAPI bindings with built-in AI-orchestration primitives (cost tracking, token streaming, suspend/resume, fallback chains) and a published throughput benchmark (glide-mq, Apache-2.0, 2 real contributors, PROTOTYPE 8.1), a single-Postgres-only Rust binary unifying email/SMS/WhatsApp/push notifications behind one API call with an MCP server for agent-driven operation (notifyd, MIT, solo-maintained, PROTOTYPE 7.6), and a scoped-token mail gateway unifying IMAP/Graph/JMAP/Gmail behind one REST API plus an MCP server (Mailbox/benethos-hub, MIT, solo-maintained, PROTOTYPE 7.5). Dagu (v2.30.1->v2.31.1) added A2A agent-session continuity and chat.completion steps, score 8.5->8.6; Headroom (v0.41.0->v0.46.0) ported its MCP servers to SDK 2.x and crossed 82k stars, re-confirmed Apache-2.0 end to end. Rejected durable-workflow/server (same solo-author org as the already-rejected durable-workflow/workflow; 100% self-filed issues, 0 subscribers, inflated 3.77.0 version number despite 13 stars), a self-hosted-BaaS-over-Postgres wave (corabase et al., already flagged 2026-12-10), a self-hosted-transactional-email wave (reloop-labs/reloop, already flagged 2026-09-10 as inferior to catalogued posthorn), and getsotto/sotto (solid crypto engineering but a 1-contributor 1821:40 commit ratio with 100% self-filed issues, in an already-crowded secrets-manager niche with 7 catalogued entrants)."
   ],
   "evaluated_repos": [
-    "TNT-Likely/BeeCount",
-    "oss-apps/split-pro",
-    "getpoka/poka-ce",
-    "InvoicePlane/InvoicePlane",
-    "Bookipi-Group/bookipi-cli",
-    "bilalpiaic/Easy-Books",
-    "Rabbit-Company/RabbitPay-Server",
-    "Hydrodamalishassle177/pnlcs",
-    "Abhishekpundir23/formo",
-    "PaNdassauro/forms-oss",
     "artifact-keeper/artifact-keeper",
     "mormor83/terraducktel",
     "devZero-Security/redStackPRO",
@@ -1521,34 +1512,19 @@
     "maximhq/bifrost",
     "EL4CTEO/fast-anything",
     "hridaya423/phonedriver",
-    "shanselman/sandbox-mcp"
+    "shanselman/sandbox-mcp",
+    "avifenesh/glide-mq",
+    "avifenesh/glidemq-hono",
+    "rmzlb/notifyd",
+    "benethos-hub/mailbox",
+    "durable-workflow/server",
+    "getsotto/sotto",
+    "reloop-labs/reloop",
+    "hanzoai/commerce",
+    "msqd/harp",
+    "KingsleyOWO/Semark"
   ],
   "rejected": [
-    {
-      "repo_url": "https://github.com/MikkoParkkola/mcp-gateway",
-      "reason": "unclear/restrictive licensing — mixed per-file license; the runnable gateway core is PolyForm Noncommercial 1.0.0 (only files with an explicit MIT SPDX header are MIT), so commercial use requires a paid license despite the MIT badge in search results — same class of issue as DFKHelper/token-goat (2026-09-04)",
-      "date": "2026-09-09"
-    },
-    {
-      "repo_url": "agent-memory wave (okf-agent-memory, metronix-memory, sivtr, dense-mem, memorizer, cass_memory_system, total-agent-memory, RecallWeave, zenbrain, Zengram, inite-brain-service, and dozens more, all pushed within the same ~24h window)",
-      "reason": "duplicate/hype wave — dozens of near-identical 'persistent memory for AI coding agents' repos surfaced in one discovery pass with overlapping pitches (temporal knowledge graphs, MCP memory servers, spaced-repetition/consolidation framing); niche already covered by catalogued mex; inite-brain-service filed separately as Worth Watching for its bitemporal-graph architecture despite AGPL-3.0",
-      "date": "2026-09-09"
-    },
-    {
-      "repo_url": "MCP gateway wave (smg, sbproxy, llmkit, gridctl, NyxID, Opendray, lnwjud, aliangboard, 1flowbase, cmcp, and others, all pushed within the same ~24h window)",
-      "reason": "duplicate/hype wave — dozens of near-identical 'MCP/AI gateway with budgets and multi-provider routing' repos; niche already covered by catalogued anythingmcp and mcp-compressor without clear differentiation from any single new entry",
-      "date": "2026-09-09"
-    },
-    {
-      "repo_url": "R44VC0RP/opensend",
-      "reason": "too new to evaluate — created the day before review, 0 issues, no license file at time of review",
-      "date": "2026-09-10"
-    },
-    {
-      "repo_url": "Notifuse/notifuse",
-      "reason": "unclear/restrictive licensing — Business Source License 1.1 (BSL), not an OSI open-source license, same issue class as billabear (2026-08-29); self-hosted email-sending niche already better covered by posthorn (Apache-2.0)",
-      "date": "2026-09-10"
-    },
     {
       "repo_url": "savvyagents/larasend and self-hosted-SES-email wave (reloop-labs/reloop)",
       "reason": "duplicate/inferior fit — same 'self-hosted transactional email via AWS SES' pitch as posthorn (catalogued today) but narrower (Laravel-specific for larasend) or thinner docs (reloop); posthorn's provider-agnostic three-ingress design and docs site were clearly more complete",
@@ -3523,6 +3499,31 @@
       "repo_url": "context-engineering wave (Sev7eEn7/dsh-sieve, memory-overflow/flowagent, donghp/beyond-vibe-coding, jhalek90/Corvid-Official, AdilShamim8/Context-Engineering, Erikdai/clause, Pautovv/swe-agent, GinckL/ast-pack)",
       "reason": "same-day cluster of 'context engineering' tools/courses/frameworks, mostly educational or too early (3-102 stars) to differentiate; none individually vetted beyond GinckL/ast-pack held to Worth Watching",
       "date": "2026-12-23"
+    },
+    {
+      "repo_url": "https://github.com/durable-workflow/server",
+      "reason": "solo-AI-agent-driven-development signature — 7,384 commits from one account (rmcdaniel), 0 subscribers, 2 forks, and 100% of sampled issues self-filed by that same account despite a polished 5-language SDK story; same org as the already-rejected durable-workflow/workflow (2026-10-01). Version tag 3.77.0 is disproportionate maturity theater for 13 real stars.",
+      "date": "2026-12-24"
+    },
+    {
+      "repo_url": "https://github.com/getsotto/sotto",
+      "reason": "genuinely solid crypto engineering (Kani proofs, native/WASM shared core, golden vectors) but a 1-contributor 1,821:40 commit ratio with 100% of sampled issues self-filed by that author, plus an unusual 116-fork/39-star ratio; already-crowded secrets-manager niche with 7 catalogued entrants (Infisical Agent Vault, Shelve, Markdown Vault MCP, Stashbase, Dopbase, keypaste, Sigillo) and no standout differentiation to justify an 8th.",
+      "date": "2026-12-24"
+    },
+    {
+      "repo_url": "self-hosted-BaaS-over-Postgres wave (corabase/corabase)",
+      "reason": "re-surfaced wave already flagged 2026-12-10 as recurring with no standout differentiation between entrants; not re-reviewed.",
+      "date": "2026-12-24"
+    },
+    {
+      "repo_url": "reloop-labs/reloop",
+      "reason": "re-surfaced; already flagged 2026-09-10 as inferior to catalogued posthorn's provider-agnostic design and more complete docs.",
+      "date": "2026-12-24"
+    },
+    {
+      "repo_url": "hanzoai/commerce",
+      "reason": "license NOASSERTION despite commerce/billing pitch, only 6 stars; matches the recurring NOASSERTION-license red flag this catalog penalizes.",
+      "date": "2026-12-24"
     }
   ],
   "known_releases": {
@@ -3759,8 +3760,8 @@
       "date": "2026-08-05"
     },
     "dagucloud/dagu": {
-      "version": "v2.30.1",
-      "date": "2026-12-16"
+      "version": "v2.31.1",
+      "date": "2026-12-20"
     },
     "slothflowlabs/duckle": {
       "version": "v0.7.1",
@@ -3959,8 +3960,8 @@
       "date": "2026-08-23"
     },
     "headroomlabs-ai/headroom": {
-      "version": "v0.44.0",
-      "date": "2026-11-09"
+      "version": "v0.46.0",
+      "date": "2026-12-09"
     },
     "snapotter-hq/SnapOtter": {
       "version": "v2.2.0",
@@ -5505,6 +5506,18 @@
     "chen9965/shift": {
       "version": "v0.4.0",
       "date": "2026-12-22"
+    },
+    "avifenesh/glide-mq": {
+      "version": "v0.20.0",
+      "date": "2026-10-24"
+    },
+    "rmzlb/notifyd": {
+      "version": "v0.4.0",
+      "date": "2026-09-14"
+    },
+    "benethos-hub/mailbox": {
+      "version": "v0.19.0",
+      "date": "2026-12-20"
     }
   },
   "source_health": {
@@ -5513,8 +5526,8 @@
       "note": "Not used this run — GitHub search/repositories API supplied sufficient discovery volume across all slot-1 queries."
     },
     "raw.githubusercontent.com": {
-      "last_ok": "2026-12-23",
-      "note": "Fetched READMEs/LICENSE for safe-anything, anti-slop, unprompted, pdfctx, devvm, pdd-kit, shift, tastelab."
+      "last_ok": "2026-12-24",
+      "note": "Fetched READMEs for glide-mq, durable-workflow/server, notifyd, mailbox, sotto."
     },
     "api.github.com (Mac shell)": {
       "last_ok": "2026-08-29",
@@ -5529,20 +5542,20 @@
       "note": "UNUSABLE — returns years-stale cached content, confirmed 2026-08-29. Do not use as a source."
     },
     "api.github.com": {
-      "last_ok": "2026-12-23",
-      "note": "Direct from the GitHub Actions runner, GITHUB_TOKEN used. ~20 search/repositories queries plus /repos, /releases, /contributors, /issues, /orgs lookups on ~15 shortlisted candidates. Well under rate limit."
+      "last_ok": "2026-12-24",
+      "note": "Direct from the GitHub Actions runner, GITHUB_TOKEN used. ~20 search/repositories queries across feature-flags/api-gateway/admin-panel/workflow-engine/job-queue/secrets-manager/form-builder/notification-service/webhooks/audit-log/mcp-server/rag/cli-tool/observability/billing topics, plus /repos, /releases, /contributors, /issues lookups on ~20 shortlisted candidates. Well under rate limit (8,697/8,700 remaining at start)."
     },
     "hn.algolia.com": {
       "last_ok": "2026-12-22",
       "note": "Show HN feed (search_by_date, last 3 days) checked; surfaced unrefuse (54 points) among mostly low-engagement launches."
     },
     "pypi.org": {
-      "last_ok": "2026-12-23",
-      "note": "Confirmed pdfctx v0.4.1 directly."
+      "last_ok": "2026-12-24",
+      "note": "Confirmed benethos-mailbox-service and related packages live."
     },
     "registry.npmjs.org": {
-      "last_ok": "2026-12-23",
-      "note": "Confirmed @el4cteo/fast-anything 3.2.0, antislop-ai 4.1.5, phonedriver 0.2.1 directly."
+      "last_ok": "2026-12-24",
+      "note": "Confirmed glide-mq 0.20.0 and @durable-workflow/sdk 0.6.2 directly."
     },
     "postgresql.org": {
       "last_ok": "2026-09-06",
@@ -5553,8 +5566,8 @@
       "note": "newest.json checked; today's front page was general tech/security blog posts with no new OSS project links worth cataloguing."
     },
     "crates.io": {
-      "last_ok": "2026-12-23",
-      "note": "Confirmed safe-anything v1.2.1, 645 downloads, directly."
+      "last_ok": "2026-12-24",
+      "note": "Attempted notifyd lookup via /api/v1/crates/notifyd — request failed to return valid JSON this run; version taken from GitHub release tag instead."
     },
     "api.github.com stargazers endpoint": {
       "last_ok": null,
@@ -5582,13 +5595,6 @@
     }
   },
   "previous_recommendations": [
-    "Atomic (kenforthewin/atomic) — 2026-10-25, PROTOTYPE, 7.5",
-    "Shoutrrr (coollabsio/shoutrrr) — 2026-10-25, PROTOTYPE, 6.8",
-    "brief (git-pkgs/brief) — 2026-10-25, USE NOW, 7.2",
-    "formae (platform-engineering-labs/formae) — 2026-10-26, PROTOTYPE, 8.2",
-    "Nora (getnora-io/nora) — 2026-10-26, PROTOTYPE, 7.8",
-    "Dopbase (dopbase/dopbase) — 2026-10-26, PROTOTYPE, 7.3",
-    "detest (k1LoW) - STUDY - 2026-10-27",
     "Rostam (rostamlabs) - PROTOTYPE - 2026-10-27",
     "GuardianWAF - PROTOTYPE - 2026-10-27",
     "Shopnex (shopnex-ai) - PROTOTYPE - 2026-10-27",
@@ -5785,8 +5791,11 @@
     "anti-slop (miqdadbadjuber/anti-slop) — 2026-12-23, PROTOTYPE, 8.0",
     "pdfctx (StanislavV01/pdfctx) — 2026-12-23, PROTOTYPE, 7.8",
     "devvm (devvmhq/devvm) — 2026-12-23, PROTOTYPE, 7.6",
-    "shift (chen9965/shift) — 2026-12-23, PROTOTYPE, 7.4"
+    "shift (chen9965/shift) — 2026-12-23, PROTOTYPE, 7.4",
+    "glide-mq",
+    "notifyd",
+    "Mailbox (benethos-hub)"
   ],
-  "notes": "2026-12-21 run (slot 6: infrastructure, observability, deployment): 5 new catalogued (c3x, StatLite, Sigillo, Consize, Kulshan). No meaningful updates found on resurfaced previously-catalogued projects (drydock resurfaced but unchanged since 2026-12-14). Rejected a mock-data 'cloud cost optimization hub' with an inflated fork count from first-contributions practice forking, a solo-secrets-manager wave, and a solo-AI-agent-driven tokentimer-core. 'Still Worth Trying' rotated to pgschema, agentOS (Rivet), SkillSpector.",
+  "notes": "2026-12-24 run: slot 2 (product infrastructure, APIs, backend components). 3 new discoveries, 2 meaningful updates (Dagu, Headroom). Rejected durable-workflow/server and getsotto/sotto for solo-AI-agent-driven-development signatures despite technical polish.",
   "updated": "2026-12-23"
 }
