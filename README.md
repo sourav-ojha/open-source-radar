@@ -8,7 +8,7 @@ operating spec is `AGENT.md`.
 
 ## How it runs
 
-`.github/workflows/radar.yml` fires daily at 07:00 IST (`30 1 * * *` UTC) and on manual
+`.github/workflows/radar.yml` fires every other day (odd days of the month) at 07:00 IST (`30 1 1-31/2 * *` UTC) and on manual
 dispatch from the Actions tab. Fully unattended — no computer needs to be online.
 
 | Step | What happens |
@@ -54,7 +54,7 @@ the same usage limits."* This run is not free in the sense of "doesn't touch any
 it draws from the **same rolling usage window as every other Claude Code session and
 claude.ai conversation on this account.**
 
-Concretely: a ~15-25 minute daily research run (dozens of web searches, GitHub API
+Concretely: a ~15-25 minute research run (dozens of web searches, GitHub API
 lookups, and file writes) will use a real chunk of the account's usage allowance before
 the day's interactive coding work even starts, especially if it fires early morning
 right before Sourav sits down to work. If Claude Code starts feeling rate-limited on
@@ -68,8 +68,8 @@ can't run away indefinitely regardless of which auth mode is used.
 ## Costs
 
 - **GitHub Actions minutes:** a run is ~15-25 minutes on a standard Linux runner.
-  Free plans include 2,000 minutes/month for private repos — a daily run uses roughly
-  500-750/month, comfortably inside that.
+  Free plans include 2,000 minutes/month for private repos — running every other day uses roughly
+  240-400/month, comfortably inside that.
 - **Claude usage:** no separate dollar cost — see "The real tradeoff" above. The cost is
   paid in shared usage-window headroom, not billing.
 
