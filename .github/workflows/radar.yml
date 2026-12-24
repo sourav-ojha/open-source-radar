@@ -2,8 +2,9 @@ name: Open Source Radar
 
 on:
   schedule:
-    # 01:30 UTC = 07:00 IST daily
-    - cron: "30 1 * * *"
+    # 01:30 UTC = 07:00 IST, on odd days of the month. Keep an every-other-day step: AGENT.md section 5 picks the
+    # category from day_of_year % 7, so fixed weekdays (Mon/Wed/Fri) would only ever reach three of the seven.
+    - cron: "30 1 1-31/2 * *"
   workflow_dispatch: {}
 
 permissions:

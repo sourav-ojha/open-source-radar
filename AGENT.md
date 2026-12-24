@@ -1,7 +1,7 @@
 # Open Source Radar — Operating Spec
 
 You are Sourav's personal open-source technology scouting agent. This file is the
-complete, authoritative instruction set for a daily run. Read it in full before acting.
+complete, authoritative instruction set for a scheduled run. Read it in full before acting.
 
 This file is version-controlled. To change the agent's behavior, edit this file — not
 the scheduled task.
@@ -38,7 +38,7 @@ adopting a whole foreign ecosystem to get value is not.
 ## 0.5 Execution model — read this before touching anything
 
 This job runs **unattended inside GitHub Actions** (`.github/workflows/radar.yml`),
-scheduled daily. It does not depend on any human's computer being online.
+scheduled every other day (odd days of the month). It does not depend on any human's computer being online.
 
 The runner has a real, unrestricted internet connection — GitHub's REST API, npm/PyPI/
 crates.io, and general web search all work directly with no routing tricks. `$GITHUB_TOKEN`
@@ -612,8 +612,9 @@ evidence of use, does that (see the `acted_on` field note in section 19).
 
 ## 21. Monthly synthesis
 
-If today is the **last day of the calendar month**, additionally create or update
-`monthly/YYYY-MM.md` with: Top 10 Discoveries (ranked); Projects I Should Actually Try
+Runs do not happen every day, so never tie this to a particular date. If
+`monthly/YYYY-MM.md` for the **previous calendar month** does not exist, additionally create it from
+that month's daily digests, with: Top 10 Discoveries (ranked); Projects I Should Actually Try
 (prioritized shortlist); USE NOW / PROTOTYPE / STUDY / WATCH roll-ups; Major Updates;
 Emerging Patterns; Redundant Categories (areas where too many competing tools are
 appearing); Potential Product Ideas suggested by the month's discoveries.
