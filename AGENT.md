@@ -613,8 +613,8 @@ evidence of use, does that (see the `acted_on` field note in section 19).
 ## 21. Monthly synthesis
 
 Runs do not happen every day, so never tie this to a particular date. If
-`monthly/YYYY-MM.md` for the **previous calendar month** does not exist, or was last updated
-before that month's final daily digest, additionally create or update it from that month's daily digests, with: Top 10 Discoveries (ranked); Projects I Should Actually Try
+`monthly/YYYY-MM.md` for the **previous calendar month** does not exist, additionally create it from
+that month's daily digests, with: Top 10 Discoveries (ranked); Projects I Should Actually Try
 (prioritized shortlist); USE NOW / PROTOTYPE / STUDY / WATCH roll-ups; Major Updates;
 Emerging Patterns; Redundant Categories (areas where too many competing tools are
 appearing); Potential Product Ideas suggested by the month's discoveries.
