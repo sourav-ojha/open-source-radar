@@ -49,8 +49,8 @@ local record rather than parsing the agent's reply — the same design principle
 already-catalogued DvalinCode (never ask the model that made the change whether it worked).
 
 ## Maturity
-Emerging. 183 stars, 8 forks, 3 subscribers, 34 open issues; created 2026-09-18, pushed
-2026-12-03; 5 releases, latest tagged `v1.0-AutoSteer`.
+Emerging. 253 stars, 6 forks, 3 subscribers, 24 open issues; created 2026-09-18, pushed
+2026-12-25; 7 releases, latest tagged `v1.2.1-AutoSteer`.
 
 ## License
 Apache-2.0. No restrictions.
@@ -79,3 +79,16 @@ regardless of language); revisit repo-graph briefing once Node/TS support lands.
 ### 2026-12-04
 Discovered. GitHub API verified Apache-2.0, 183★/8 forks/3 subscribers/34 open issues, created
 2026-09-18, 5 releases (latest v1.0-AutoSteer).
+
+### 2026-12-25
+v1.0 → v1.1 → v1.2.1-AutoSteer. The repo-graph hook now builds and refreshes
+`.rashomon/graph.json`/`graph.jsonl` itself (ships `pgraph` in the release/plugin instead of
+requiring a separate build), and verification got measurably more conservative: it now says
+"not known" rather than "failed" when it can't see where a build command started, tracks
+multi-repo turns with a per-repo outcome, and keeps a test runner's actual pass/fail/skip
+counts. v1.2 added `rashomon demo` (a zero-setup, no-token scripted demo of it catching a false
+"tests pass" claim) and per-request test-note hints with no setup required. The core risk from
+the last review is unchanged: full repo-graph-aware briefing is still Go/Python only — the
+primary Node/TS stack still only gets the baseline note+verify behavior. Score and
+recommendation unchanged (7.6, PROTOTYPE) — this is real maturity/UX progress, not a
+capability-axis change for this stack. Catalog updated: Yes.
