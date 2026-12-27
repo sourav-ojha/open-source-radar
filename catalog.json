@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "projects": [
     {
       "name": "RustXNG",
@@ -3027,7 +3027,7 @@
         "AI & agent infrastructure"
       ],
       "status": "PROTOTYPE",
-      "relevance_score": 8.4,
+      "relevance_score": 8.5,
       "maturity": "mature",
       "integration_effort": "medium",
       "license": "MIT",
@@ -3066,17 +3066,17 @@
         "No independent production case studies found beyond the project's own demo/changelog"
       ],
       "first_seen": "2026-11-08",
-      "last_reviewed": "2026-11-08",
-      "last_meaningful_update": "2026-11-08",
-      "current_version": "v0.37.20",
-      "latest_release_date": "2026-11-08",
+      "last_reviewed": "2026-12-27",
+      "last_meaningful_update": "2026-12-27",
+      "current_version": "v1.9.0",
+      "latest_release_date": "2026-12-26",
       "source_links": [
         "https://github.com/pdovhomilja/nextcrm-app",
         "https://nextcrm.app",
         "https://docs.nextcrm.app"
       ],
       "aliases": [],
-      "notes": "GitHub API verified: MIT, 739 stars, 287 forks, 8 subscribers, 22 open issues, created 2023-07-06, pushed/released 2026-11-08 (today, v0.37.20).",
+      "notes": "GitHub API verified: MIT, 739 stars, 287 forks, 8 subscribers, 22 open issues, created 2023-07-06, pushed/released 2026-11-08 (today, v0.37.20). | 2026-12-27: crossed 1.0; added UBL/EN16931 and ISDOC 6.0.2 invoice export, project-from-template, lead-to-deal conversion tracking.",
       "acted_on": false
     },
     {
@@ -7316,16 +7316,16 @@
         "2 subscribers on GitHub is thin; sustained maintenance is unproven beyond ~7 months of history"
       ],
       "first_seen": "2026-10-25",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-27",
       "last_meaningful_update": "2026-11-01",
-      "current_version": "v0.1.19",
-      "latest_release_date": "2026-10-28",
+      "current_version": "v0.1.24",
+      "latest_release_date": "2026-12-27",
       "source_links": [
         "https://github.com/tabloy/keygate",
         "https://keygate.app"
       ],
       "aliases": [],
-      "notes": "GitHub API verified: AGPL-3.0, 135 stars, 32 forks, 2 subscribers, 7 contributors (lead author alanisme: 43/61 commits across top contributors), created 2026-03-26, pushed 2026-10-24, not archived, 7 open issues. Go backend confirmed via pkg.go.dev. Active weekly release cadence since March. UPDATE 2026-11-01: v0.1.16 -> v0.1.19 (135 -> 188 stars, 32 -> 64 forks). Added per-seat licensing (buyers pick seat count at checkout, change it later in the portal; webhook event license.quantity_changed) and per-member license keys with per-device revocation on member removal (v0.1.17). Fixed two correctness issues: Stripe refunds/disputes now correctly scope what they revoke (a full refund or lost dispute of the current period cancels the subscription and revokes the license; a refund of a past period is only audited, not acted on) and a prior bug where failed webhook-driven license updates answered Stripe 200 instead of 500, so Stripe never retried them (v0.1.18/v0.1.19). Meaningful update: per-seat licensing is new functionality, and the refund/dispute scoping fix closes a real correctness gap in the billing path.",
+      "notes": "GitHub API verified: AGPL-3.0, 135 stars, 32 forks, 2 subscribers, 7 contributors (lead author alanisme: 43/61 commits across top contributors), created 2026-03-26, pushed 2026-10-24, not archived, 7 open issues. Go backend confirmed via pkg.go.dev. Active weekly release cadence since March. UPDATE 2026-11-01: v0.1.16 -> v0.1.19 (135 -> 188 stars, 32 -> 64 forks). Added per-seat licensing (buyers pick seat count at checkout, change it later in the portal; webhook event license.quantity_changed) and per-member license keys with per-device revocation on member removal (v0.1.17). Fixed two correctness issues: Stripe refunds/disputes now correctly scope what they revoke (a full refund or lost dispute of the current period cancels the subscription and revokes the license; a refund of a past period is only audited, not acted on) and a prior bug where failed webhook-driven license updates answered Stripe 200 instead of 500, so Stripe never retried them (v0.1.18/v0.1.19). Meaningful update: per-seat licensing is new functionality, and the refund/dispute scoping fix closes a real correctness gap in the billing path. | 2026-12-27: two published security advisories fixed (GHSA-wwg6-q3qc-7vq8 CSRF-style write; cross-origin credentialed requests outside production); score held at 8.1.",
       "acted_on": false
     },
     {
@@ -7994,7 +7994,7 @@
         "self-hosted SaaS alternatives"
       ],
       "status": "PROTOTYPE",
-      "relevance_score": 8.0,
+      "relevance_score": 8.3,
       "maturity": "emerging",
       "integration_effort": "low",
       "license": "AGPL-3.0",
@@ -8032,17 +8032,17 @@
         "Prominent donation/star-solicitation language for its size \u2014 watch release cadence"
       ],
       "first_seen": "2026-09-13",
-      "last_reviewed": "2026-09-16",
-      "last_meaningful_update": "2026-09-16",
-      "current_version": "v1.0.0",
-      "latest_release_date": "2026-09-15",
+      "last_reviewed": "2026-12-27",
+      "last_meaningful_update": "2026-12-27",
+      "current_version": "v2.1.0",
+      "latest_release_date": "2026-12-21",
       "source_links": [
         "https://github.com/croffasia/itsaplan",
         "https://itsaplan.dev",
         "https://github.com/croffasia/itsaplan/blob/main/docs/self-hosting.md"
       ],
       "aliases": [],
-      "notes": "Scanned in passing on 2026-08-31 without a catalog decision; resurfaced with a real self-hosting doc, OIDC SSO, and a tagged release, justifying full review now. | 2026-09-16: v1.0.0 released \u2014 multi-tenant Teams architecture (roles/agents/skills/credentials scoped per team), structured MCP tool responses with domain error codes, security hardening (CSP/HSTS, API key expiry, session invalidation on password reset, pre-migration DB backups). Resolves the 'pre-stable, breaking changes expected' risk noted at first review.",
+      "notes": "Scanned in passing on 2026-08-31 without a catalog decision; resurfaced with a real self-hosting doc, OIDC SSO, and a tagged release, justifying full review now. | 2026-09-16: v1.0.0 released \u2014 multi-tenant Teams architecture (roles/agents/skills/credentials scoped per team), structured MCP tool responses with domain error codes, security hardening (CSP/HSTS, API key expiry, session invalidation on password reset, pre-migration DB backups). Resolves the 'pre-stable, breaking changes expected' risk noted at first review. | 2026-12-27: open-core model confirmed (free AGPL Community + paid Team $240/yr flat-fee and Pro $500/yr self-hosted tiers unlocked via license key; separate hosted Cloud SaaS in beta). Stars 494->3502.",
       "acted_on": false
     },
     {
@@ -30534,6 +30534,236 @@
       ],
       "aliases": [],
       "notes": "GitHub API verified official nestjs org ownership (5,238 followers, owns nestjs/nest at 77k stars), 47 stars/29 forks/18 contributors, created 2026-08-21. License confirmed via repo LICENSE/NOTICE files: custom NestJS Observe Agent License, not MIT past v0.3.20, not OSI-approved; GitHub reports NOASSERTION.",
+      "acted_on": false
+    },
+    {
+      "name": "Worthnook",
+      "slug": "worthnook-selfhosted-budgeting",
+      "repo_url": "https://github.com/mr-karan/worthnook",
+      "website": "https://worthnook.app",
+      "description": "Self-hosted envelope-budgeting app (web app + HTTP API + MCP server) in one SQLite file, from the listmonk maintainer.",
+      "category": [
+        "self-hosted SaaS alternatives",
+        "product building blocks",
+        "AI & agent infrastructure"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.6,
+      "maturity": "experimental",
+      "integration_effort": "low",
+      "license": "AGPL-3.0-only",
+      "commercial_use_notes": "AGPL network-use clause not a practical concern for personal self-hosted use; would matter if adapted into a hosted multi-tenant offering.",
+      "deployment": [
+        "docker",
+        "self-hosted"
+      ],
+      "interfaces": [
+        "HTTP API",
+        "MCP server",
+        "web UI"
+      ],
+      "use_cases": [
+        "personal/household budgeting",
+        "agent-readable finance queries (read-only MCP mode)"
+      ],
+      "product_opportunities": [
+        "agent-driven install-and-setup onboarding pattern (install.md fed to a coding agent, agent never sees the password)"
+      ],
+      "alternatives": [
+        "Actual Budget",
+        "YNAB (proprietary)"
+      ],
+      "why_it_matters": "Zero-external-dependency (single SQLite file) self-hosted budgeting with a native read-only/full-access MCP server, from a maintainer with a strong track record (listmonk).",
+      "why_not_build_it_myself": "Envelope budgeting logic, recurring bills/targets, and a careful migration-safe SQLite schema are non-trivial to get right from scratch.",
+      "risks": [
+        "solo maintainer, bus factor of one",
+        "functionality is days old as of review",
+        "no bank sync/import by design"
+      ],
+      "first_seen": "2026-12-27",
+      "last_reviewed": "2026-12-27",
+      "last_meaningful_update": "2026-12-27",
+      "current_version": "v0.8.0",
+      "latest_release_date": "2026-12-27",
+      "source_links": [
+        "https://github.com/mr-karan/worthnook"
+      ],
+      "aliases": [],
+      "notes": "Hidden-gem pick: 3 stars but maintainer-reputation and changelog discipline justify review despite low popularity.",
+      "acted_on": false
+    },
+    {
+      "name": "CloudMeet",
+      "slug": "cloudmeet-calendly-alternative",
+      "repo_url": "https://github.com/dennisklappe/CloudMeet",
+      "website": "https://meet.klappe.dev/cloudmeet",
+      "description": "Single-admin, open-source Calendly alternative deployed as a GitHub template running entirely on Cloudflare's free tier.",
+      "category": [
+        "self-hosted SaaS alternatives",
+        "product building blocks"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.4,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, no restrictions on commercial or client use.",
+      "deployment": [
+        "Cloudflare Workers/Pages/D1 (template deploy, no server to run)"
+      ],
+      "interfaces": [
+        "web UI",
+        "booking pages"
+      ],
+      "use_cases": [
+        "client-call booking page",
+        "lead-capture scheduling for a side project"
+      ],
+      "product_opportunities": [
+        "fork-and-brand as a bundled booking tool",
+        "zero-infra-cost deployment pattern via GitHub template + Actions"
+      ],
+      "alternatives": [
+        "Cal.com",
+        "Calendly (proprietary)"
+      ],
+      "why_it_matters": "Genuinely $0-to-run Calendly alternative (no server/DB bill) via Cloudflare free tier, with real multi-contributor bug activity.",
+      "why_not_build_it_myself": "Google/Outlook calendar sync, availability computation, and timezone/DST edge cases are fiddly to reimplement correctly.",
+      "risks": [
+        "single-admin only, not multi-tenant",
+        "tied to Cloudflare platform",
+        "only 1 GitHub subscriber"
+      ],
+      "first_seen": "2026-12-27",
+      "last_reviewed": "2026-12-27",
+      "last_meaningful_update": "2026-12-27",
+      "current_version": "v1.0.0",
+      "latest_release_date": "2026-12-19",
+      "source_links": [
+        "https://github.com/dennisklappe/CloudMeet"
+      ],
+      "aliases": [],
+      "notes": "",
+      "acted_on": false
+    },
+    {
+      "name": "wacrm (Fabula CRM)",
+      "slug": "wacrm-whatsapp-crm",
+      "repo_url": "https://github.com/ArnasDon/wacrm",
+      "website": "https://fabulacrm.tech",
+      "description": "Open-core, MIT self-hosted CRM built around the official WhatsApp Business Cloud API: shared inbox, pipelines, broadcasts, no-code automations, BYOK AI replies.",
+      "category": [
+        "self-hosted SaaS alternatives",
+        "product building blocks"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.8,
+      "maturity": "emerging",
+      "integration_effort": "medium",
+      "license": "MIT",
+      "commercial_use_notes": "MIT on the open repo; managed hosted version (Fabula CRM) sold separately as a standard open-core model, not a license restriction.",
+      "deployment": [
+        "self-hosted (Next.js + Supabase)",
+        "Hostinger one-click deploy"
+      ],
+      "interfaces": [
+        "web UI",
+        "WhatsApp Business Cloud API"
+      ],
+      "use_cases": [
+        "WhatsApp-based sales/support inbox for a small business or client",
+        "white-labeled rebrand/resale"
+      ],
+      "product_opportunities": [
+        "fork-and-rebrand is an explicit, designed-for use case",
+        "open-core pricing reference for Sourav's own SaaS work"
+      ],
+      "alternatives": [
+        "Chatwoot",
+        "Kommo",
+        "Trengo",
+        "WATI",
+        "respond.io (proprietary)"
+      ],
+      "why_it_matters": "Purpose-built around the official WhatsApp Cloud API rather than WhatsApp-as-one-channel-among-many, on a Next.js/Supabase stack, with an honest sourced comparison to incumbents.",
+      "why_not_build_it_myself": "Shared inbox, pipeline, broadcast-with-approved-templates, and automation-builder logic against the WhatsApp Business API is substantial to build correctly.",
+      "risks": [
+        "adds a Supabase dependency if not already using it",
+        "WhatsApp Business API onboarding (Meta verification) is a separate real cost",
+        "primary author holds majority of commits"
+      ],
+      "first_seen": "2026-12-27",
+      "last_reviewed": "2026-12-27",
+      "last_meaningful_update": "2026-12-27",
+      "current_version": "v0.8.0",
+      "latest_release_date": "2026-12-14",
+      "source_links": [
+        "https://github.com/ArnasDon/wacrm"
+      ],
+      "aliases": [
+        "Fabula CRM",
+        "wacrm.tech"
+      ],
+      "notes": "",
+      "acted_on": false
+    },
+    {
+      "name": "Endatix API",
+      "slug": "endatix-headless-forms-api",
+      "repo_url": "https://github.com/endatix/endatix",
+      "website": "https://endatix.com",
+      "description": "Free, self-hosted headless REST API for enterprise-grade form/survey management (.NET 10), built around the SurveyJS ecosystem.",
+      "category": [
+        "self-hosted SaaS alternatives",
+        "product building blocks"
+      ],
+      "status": "STUDY",
+      "relevance_score": 7.2,
+      "maturity": "mature",
+      "integration_effort": "medium",
+      "license": "MIT",
+      "commercial_use_notes": "MIT on the API (this repo); the companion Endatix Hub no-code UI is commercially licensed.",
+      "deployment": [
+        "Docker",
+        "on-prem",
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "interfaces": [
+        "REST API",
+        "webhooks"
+      ],
+      "use_cases": [
+        "multi-tenant form/survey collection product",
+        "SurveyJS-based form builder backend"
+      ],
+      "product_opportunities": [
+        "backend for a vertical form/survey SaaS without building versioning/RBAC/SSO from scratch"
+      ],
+      "alternatives": [
+        "Typeform",
+        "Qualtrics",
+        "Formstack (proprietary)",
+        "lightweight Formspree-style form backends (formlander etc.)"
+      ],
+      "why_it_matters": "The heavier, multi-tenant/RBAC/SSO-capable option in the forms space, distinct from today's wave of single-purpose form-backend Docker images.",
+      "why_not_build_it_myself": "Form versioning, partial-submission resume, multi-tenant isolation, and SSO are substantial to build correctly from scratch.",
+      "risks": [
+        ".NET-only backend adds a second runtime to operate",
+        "full no-code UI is commercial, not in this repo",
+        "modest community size (59 stars) for its feature scope"
+      ],
+      "first_seen": "2026-12-27",
+      "last_reviewed": "2026-12-27",
+      "last_meaningful_update": "2026-12-27",
+      "current_version": "v0.9.5",
+      "latest_release_date": "2026-12-12",
+      "source_links": [
+        "https://github.com/endatix/endatix"
+      ],
+      "aliases": [],
+      "notes": "",
       "acted_on": false
     }
   ]

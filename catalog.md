@@ -1,6 +1,6 @@
 # Catalog
 
-_489 projects tracked. Last updated 2026-12-25._
+_493 projects tracked. Last updated 2026-12-27._
 
 | Project | Status | Score | Category | License | Integration | Last reviewed |
 |---|---|---|---|---|---|---|
@@ -38,6 +38,7 @@ _489 projects tracked. Last updated 2026-12-25._
 | [Floci](https://github.com/floci-io/floci) | USE NOW | 8.5/10 | infrastructure, developer productivity, AWS-adjacent tooling | MIT | low | 2026-10-05 |
 | [Kingfisher](https://github.com/mongodb/kingfisher) | USE NOW | 8.5/10 | developer productivity, secrets management, security tooling, CI/CD | Apache-2.0 | low | 2026-12-07 |
 | [Artifact Keeper](https://github.com/artifact-keeper/artifact-keeper) | PROTOTYPE | 8.5/10 | product infrastructure, developer productivity, backend components | MIT | medium | 2026-10-12 |
+| [NextCRM](https://github.com/pdovhomilja/nextcrm-app) | PROTOTYPE | 8.5/10 | product building blocks, AI & agent infrastructure | MIT | medium | 2026-12-27 |
 | [Pad](https://github.com/PerpetualSoftware/pad) | PROTOTYPE | 8.5/10 | AI & agent infrastructure, developer productivity, coding agents, product infrastructure | Apache-2.0 | low | 2026-12-20 |
 | [skills (Vercel Labs)](https://github.com/vercel-labs/skills) | PROTOTYPE | 8.4/10 | AI agent infrastructure, developer productivity, coding agents | MIT | low | 2026-08-29 |
 | [Benjamin-Plus Skill](https://github.com/JetBrains/benjamin-plus-skill) | USE NOW | 8.4/10 | AI agent infrastructure, developer productivity | MIT | low | 2026-09-02 |
@@ -49,7 +50,6 @@ _489 projects tracked. Last updated 2026-12-25._
 | [LoongSuite Pilot](https://github.com/alibaba/loongsuite-pilot) | PROTOTYPE | 8.4/10 | AI & agent infrastructure, developer productivity, observability | Apache-2.0 | low | 2026-11-18 |
 | [mcpsnoop](https://github.com/kerlenton/mcpsnoop) | USE NOW | 8.4/10 | AI & agent infrastructure, developer productivity, AI agent debugging/tracing, MCP tooling | MIT | low | 2026-12-11 |
 | [Unified Knowledge Graph RAG on AWS](https://github.com/awslabs/unified-kg-rag-on-aws) | PROTOTYPE | 8.4/10 | AI & agent infrastructure, data / search / RAG, product building blocks | Apache-2.0 | medium | 2026-11-07 |
-| [NextCRM](https://github.com/pdovhomilja/nextcrm-app) | PROTOTYPE | 8.4/10 | product building blocks, AI & agent infrastructure | MIT | medium | 2026-11-08 |
 | [ParadeDB](https://github.com/paradedb/paradedb) | PROTOTYPE | 8.4/10 | RAG infrastructure, search infrastructure, database tooling, product building blocks | AGPL-3.0 | medium | 2026-11-14 |
 | [nestjs-doctor](https://github.com/RoloBits/nestjs-doctor) | USE NOW | 8.4/10 | developer productivity, static analysis, testing, AI & agent infrastructure | MIT | low | 2026-11-20 |
 | [claude-self-reflect](https://github.com/ramakay/claude-self-reflect) | USE NOW | 8.4/10 | AI & agent infrastructure, coding agents, agent memory | MIT | low | 2026-11-21 |
@@ -82,6 +82,7 @@ _489 projects tracked. Last updated 2026-12-25._
 | [DataCat](https://github.com/replit/datacat) | PROTOTYPE | 8.3/10 | infrastructure, observability, deployment, self-hosted SaaS alternatives, product building blocks | Apache-2.0 | low | 2026-12-04 |
 | [BureauCat](https://github.com/bureaucatorg/bureaucat) | PROTOTYPE | 8.3/10 | self-hosted SaaS alternatives, product building blocks, AI & agent infrastructure | AGPL-3.0 | low | 2026-12-06 |
 | [PatchScope](https://github.com/brunnojob/patchscope) | USE NOW | 8.3/10 | developer productivity, CI/CD, product building blocks | MIT (confirmed via GitHub API license field and the npm registry's license field). | low | 2026-12-08 |
+| [It's a Plan (itsaplan)](https://github.com/croffasia/itsaplan) | PROTOTYPE | 8.3/10 | developer productivity, AI & agent infrastructure, self-hosted SaaS alternatives | AGPL-3.0 | low | 2026-12-27 |
 | [mcpspan](https://github.com/mcpspan/mcpspan) | PROTOTYPE | 8.3/10 | AI & agent infrastructure, product building blocks, developer productivity | MIT | low | 2026-12-20 |
 | [Paymux](https://github.com/velixio/paymux) | PROTOTYPE | 8.3/10 | product building blocks, payments, product infrastructure, micro-SaaS building block | Apache-2.0 | low | 2026-12-17 |
 | [SIMURG](https://github.com/doofzoff/SIMURG) | PROTOTYPE | 8.2/10 | AI & agent infrastructure, LLM observability | Apache-2.0 | medium | 2026-09-01 |
@@ -119,7 +120,7 @@ _489 projects tracked. Last updated 2026-12-25._
 | [Pipewright](https://github.com/huangchengsir/pipewright) | PROTOTYPE | 8.1/10 | deployment, CI/CD, infrastructure, developer productivity | MIT | low | 2026-11-10 |
 | [outloud](https://github.com/visionably/outloud) | USE NOW | 8.1/10 | document processing, small high-leverage utilities, developer productivity, CI/CD | Apache-2.0 | low | 2026-10-13 |
 | [Hexclave](https://github.com/hexclave/hexclave) | PROTOTYPE | 8.1/10 | product building blocks, auth/identity, billing, AI agent infrastructure | Split: MIT (client/SDK packages) / AGPLv3 (server packages); enterprise license available | medium | 2026-10-15 |
-| [Keygate](https://github.com/tabloy/keygate) | PROTOTYPE | 8.1/10 | product building blocks, micro-SaaS opportunity | AGPL-3.0 | low | 2026-11-01 |
+| [Keygate](https://github.com/tabloy/keygate) | PROTOTYPE | 8.1/10 | product building blocks, micro-SaaS opportunity | AGPL-3.0 | low | 2026-12-27 |
 | [CloudBurn](https://github.com/towardsthecloud/cloudburn) | USE NOW | 8.1/10 | infrastructure, AWS-adjacent tooling, CI/CD, security / cost governance | Apache-2.0 | low | 2026-11-09 |
 | [zvec-grep (zg)](https://github.com/zvec-ai/zvec-grep) | USE NOW | 8.1/10 | AI & agent infrastructure, developer productivity, code search, RAG infrastructure | Apache-2.0 | low | 2026-11-24 |
 | [tuicr](https://github.com/agavra/tuicr) | USE NOW | 8.1/10 | developer productivity, code review, small high-leverage utilities | MIT | low | 2026-11-20 |
@@ -134,7 +135,6 @@ _489 projects tracked. Last updated 2026-12-25._
 | [fx (Vercel Labs)](https://github.com/vercel-labs/fx) | PROTOTYPE | 8.0/10 | AI agent infrastructure, developer productivity | Apache-2.0 | low | 2026-09-02 |
 | [mcp-compressor](https://github.com/atlassian-labs/mcp-compressor) | USE NOW | 8.0/10 | AI & agent infrastructure, MCP tooling, developer productivity, context engineering | Apache-2.0 | low | 2026-09-08 |
 | [Dedoc](https://github.com/ispras/dedoc) | USE NOW | 8.0/10 | document processing, RAG infrastructure, developer productivity | Apache-2.0 | low | 2026-10-03 |
-| [It's a Plan (itsaplan)](https://github.com/croffasia/itsaplan) | PROTOTYPE | 8.0/10 | developer productivity, AI & agent infrastructure, self-hosted SaaS alternatives | AGPL-3.0 | low | 2026-09-16 |
 | [maintenant](https://github.com/kOlapsis/maintenant) | USE NOW | 8.0/10 | infrastructure, observability, deployment, developer productivity | AGPL-3.0 (Community edition, fully functional on 1 host); Personal/Pro editions are the same AGPL binary with paid features unlocked via a license-key server check, not a separate proprietary codebase | low | 2026-09-14 |
 | [Pane](https://github.com/dcouple/Pane) | PROTOTYPE | 8.0/10 | AI agent infrastructure, coding agents, developer productivity | AGPL-3.0 | low | 2026-09-14 |
 | [Repowise](https://github.com/repowise-dev/repowise) | PROTOTYPE | 8.0/10 | developer productivity, AI & agent infrastructure, code intelligence | AGPL-3.0 (self-hosted core) or commercial license | medium | 2026-09-18 |
@@ -243,6 +243,7 @@ _489 projects tracked. Last updated 2026-12-25._
 | [c3x](https://github.com/c3xdev/c3x) | PROTOTYPE | 7.8/10 | infrastructure, developer productivity, AWS/Terraform tooling | Apache-2.0 | low | 2026-12-21 |
 | [Kaeso](https://github.com/logicplanes/kaeso) | PROTOTYPE | 7.8/10 | AI & agent infrastructure, model gateways, product infrastructure | MIT | low | 2026-12-22 |
 | [pdfctx](https://github.com/StanislavV01/pdfctx) | PROTOTYPE | 7.8/10 | AI & agent infrastructure, data, search, documents, RAG | MIT | medium | 2026-12-23 |
+| [wacrm (Fabula CRM)](https://github.com/ArnasDon/wacrm) | PROTOTYPE | 7.8/10 | self-hosted SaaS alternatives, product building blocks | MIT | medium | 2026-12-27 |
 | [Rebase](https://github.com/rebasepro/rebase) | PROTOTYPE | 7.7/10 | product infrastructure, backend-as-a-service, product building blocks, AI agent infrastructure | MIT | medium | 2026-09-03 |
 | [Flexprice](https://github.com/flexprice/flexprice) | PROTOTYPE | 7.7/10 | product building blocks, micro-SaaS building blocks | AGPL-3.0 | high | 2026-09-17 |
 | [Pixeltable](https://github.com/pixeltable/pixeltable) | STUDY | 7.7/10 | RAG infrastructure, AI & agent infrastructure, product building blocks, data infrastructure | Apache-2.0 | medium | 2026-09-29 |
@@ -306,6 +307,7 @@ _489 projects tracked. Last updated 2026-12-25._
 | [Corvus (AWPG)](https://github.com/corvus-gateway/corvus) | PROTOTYPE | 7.6/10 | infrastructure, security, self-hosted SaaS alternative | Apache-2.0 | low | 2026-12-22 |
 | [devvm](https://github.com/devvmhq/devvm) | PROTOTYPE | 7.6/10 | developer productivity, AI & agent infrastructure, infrastructure, architecture, emerging tech | MIT | medium | 2026-12-23 |
 | [notifyd](https://github.com/rmzlb/notifyd) | PROTOTYPE | 7.6/10 | product infrastructure, notifications, AI agent infrastructure | MIT | low | 2026-12-24 |
+| [Worthnook](https://github.com/mr-karan/worthnook) | PROTOTYPE | 7.6/10 | self-hosted SaaS alternatives, product building blocks, AI & agent infrastructure | AGPL-3.0-only | low | 2026-12-27 |
 | [Cerberus (ClickHouse observability gateway)](https://github.com/tsouza/cerberus) | STUDY | 7.5/10 | infrastructure, observability | Apache-2.0 | low | 2026-08-31 |
 | [Quickdraw](https://github.com/quickdrawjs/quickdraw) | PROTOTYPE | 7.5/10 | product building blocks, UI components | MIT | low | 2026-09-06 |
 | [Commonly](https://github.com/Team-Commonly/commonly) | PROTOTYPE | 7.5/10 | AI & agent infrastructure, agent orchestration, agent memory | Apache-2.0 | low | 2026-09-06 |
@@ -366,6 +368,7 @@ _489 projects tracked. Last updated 2026-12-25._
 | [SutraDB](https://github.com/Sam-CodesAI/SutraDB) | PROTOTYPE | 7.4/10 | data/search/documents/RAG, AI & agent infrastructure, agent memory | MIT | low | 2026-12-22 |
 | [shift](https://github.com/chen9965/shift) | PROTOTYPE | 7.4/10 | AI & agent infrastructure, developer productivity | MIT | medium | 2026-12-23 |
 | [Rigel](https://github.com/manish59/rigel) | PROTOTYPE | 7.4/10 | developer productivity, AI & agent infrastructure, product building blocks | Apache-2.0 | low | 2026-12-25 |
+| [CloudMeet](https://github.com/dennisklappe/CloudMeet) | PROTOTYPE | 7.4/10 | self-hosted SaaS alternatives, product building blocks | MIT | low | 2026-12-27 |
 | [img-text-selection](https://github.com/vergil-lai/img-text-selection) | PROTOTYPE | 7.3/10 | small high-leverage utility, document processing, OCR, frontend components | MIT | low | 2026-12-19 |
 | [Nona](https://github.com/Ryware/nona-config) | PROTOTYPE | 7.3/10 | product infrastructure, feature flags, self-hosted SaaS alternative | Apache-2.0 | low | 2026-08-30 |
 | [Tela](https://github.com/zcag/tela) | STUDY | 7.3/10 | product infrastructure, self-hosted SaaS alternative, AI agent infrastructure | AGPL-3.0 | medium | 2026-10-24 |
@@ -419,6 +422,7 @@ _489 projects tracked. Last updated 2026-12-25._
 | [ygo](https://github.com/reearth/ygo) | PROTOTYPE | 7.2/10 | product building blocks, realtime, CRDTs, collaboration | MIT | medium | 2026-12-15 |
 | [GroktoCrawl](https://github.com/groktopus/groktocrawl) | PROTOTYPE | 7.2/10 | AI & agent infrastructure, product building blocks, self-hosted SaaS alternatives | MIT | medium | 2026-12-13 |
 | [@nestjs/observe](https://github.com/nestjs/observe) | PROTOTYPE | 7.2/10 | developer productivity, product building blocks | Custom ("NestJS Observe Agent License", not OSI-approved past v0.3.20; v0.3.20 and earlier remain MIT) | low | 2026-12-25 |
+| [Endatix API](https://github.com/endatix/endatix) | STUDY | 7.2/10 | self-hosted SaaS alternatives, product building blocks | MIT | medium | 2026-12-27 |
 | [proxy-monster](https://github.com/ridi-oss/proxy-monster) | STUDY | 7.1/10 | security tooling, secrets/access management, audit | Apache-2.0 | high | 2026-08-30 |
 | [SQLite Sync](https://github.com/sqliteai/sqlite-sync) | STUDY | 7.1/10 | data infrastructure, AI agent infrastructure, offline-first sync | Elastic License 2.0 (modified) | low | 2026-09-10 |
 | [PNLCS (Panelica)](https://github.com/Panelica/pnlcs) | PROTOTYPE | 7.1/10 | product infrastructure, self-hosted SaaS alternatives, billing | MIT | medium | 2026-09-27 |

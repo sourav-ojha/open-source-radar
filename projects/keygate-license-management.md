@@ -52,3 +52,13 @@ Discovered via GitHub search for self-hosted license/subscription management too
 
 ### 2026-11-01
 Meaningful update: v0.1.16 → v0.1.19 (135 → 188 stars, 32 → 64 forks). Added per-seat licensing (buyers pick seat count at checkout, change it later in the self-service portal; new `license.quantity_changed` webhook) and per-member license keys with per-device revocation on member removal (v0.1.17). Fixed two correctness issues in the billing path: Stripe refunds/disputes now correctly scope what they revoke (a full refund or lost dispute of the current period cancels the subscription and revokes the license; a refund of a past period is only audited), and a prior bug where failed webhook-driven license updates answered Stripe 200 instead of 500 — so Stripe never retried them — is fixed (v0.1.18/v0.1.19).
+
+### 2026-12-27
+Minor update, noted but not score-moving: v0.1.20 → v0.1.24 (315 stars, 119 forks). Two
+real security fixes with published advisories — a CSRF-style issue where a page on a
+sibling subdomain/port could make a signed-in admin's browser write to Keygate
+(GHSA-wwg6-q3qc-7vq8, v0.1.23), and credentialed cross-origin requests being possible
+outside `ENVIRONMENT=production` (v0.1.24) — plus a license-key brute-force lockout gap
+closed in v0.1.22. Worth knowing about given this tool sits in front of real payment and
+licensing data, but incremental security patching rather than a capability change;
+status and score held at PROTOTYPE / 8.1.

@@ -107,3 +107,18 @@ resolves the "pre-stable, breaking changes expected" risk noted at first review 
 project has crossed into a genuine 1.0. Score raised 7.7 → 8.0 to reflect the maturity
 jump; status held at PROTOTYPE pending a short observation window on the new
 architecture.
+
+### 2026-12-27
+**Meaningful update.** v1.0.0 → v2.1.0 (stars 494 → 3,502; forks → 477). The project has
+settled into a clear open-core business model since last review: a free AGPL Community
+edition plus two paid self-hosted tiers unlocked with one license key in the same
+codebase/database ("same database, new images, one key") — Team at $240/year flat (not
+per-seat) for cross-project reports/workflows/unlimited workspaces, Pro at $500/year or
+$50/month adding SSO/SCIM, audit log, and a public help center — and a separate hosted
+Cloud SaaS option (in beta, billed per workspace). Dashboards/reports, a cross-project
+workflow list, and a delivery-forecast roadmap view were all added as Pro-tier features
+across v1.13.0–v2.1.0. This is useful both as a potential Linear replacement (the flat-fee
+Team tier materially undercuts per-seat SaaS pricing) and as a concrete open-core pricing
+reference for Sourav's own SaaS work. Score raised 8.0 → 8.3 to reflect the proven
+monetization path and continued real feature growth; status held at PROTOTYPE — the
+Teams/Pro architecture is now commercially live but still young.

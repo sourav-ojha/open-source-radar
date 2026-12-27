@@ -52,3 +52,12 @@ MIT — no restrictions on commercial use, self-hosting, or embedding in a produ
 ## Change History
 ### 2026-11-08
 Initial discovery and review.
+
+### 2026-12-27
+**Meaningful update.** v0.37.20 → v1.9.0 — crossed the 1.0 milestone since last review,
+plus two concrete new capabilities: invoices can now be exported as UBL (EN 16931, the EU
+e-invoicing standard, with VAT validation at issuing) and as ISDOC 6.0.2, making the
+invoicing module viable for real EU-business legal compliance rather than just internal
+bookkeeping; projects can also be created from a template, and leads converting to deals
+are now tracked in the conversion-rate metric. Score raised 8.4 → 8.5 to reflect the 1.0
+crossing and the compliance-grade invoicing addition; status held at PROTOTYPE.
