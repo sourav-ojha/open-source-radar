@@ -1,6 +1,6 @@
 # Catalog
 
-_493 projects tracked. Last updated 2026-12-27._
+_498 projects tracked. Last updated 2026-12-29._
 
 | Project | Status | Score | Category | License | Integration | Last reviewed |
 |---|---|---|---|---|---|---|
@@ -497,3 +497,8 @@ _493 projects tracked. Last updated 2026-12-27._
 | [Bookshelf](https://github.com/murerkinn/bookshelf) | WATCH | 6.0/10 | small utility, self-hosted | MIT | low | 2026-09-15 |
 | [Dialog DB](https://github.com/dialog-db/dialog-db) | STUDY | 6.0/10 | infrastructure, architecture, emerging tech, product building blocks | MPL-2.0 | high | 2026-10-06 |
 | [LightMem](https://github.com/zjunlp/LightMem) | WATCH | 5.5/10 | agent memory, AI agent infrastructure | MIT | high | 2026-08-29 |
+| [Tern](https://github.com/stencil-hq/tern) | PROTOTYPE | 8.3/10 | developer productivity, terminal utilities, AI & agent infrastructure | MIT | medium | 2026-12-29 |
+| [9RouterX](https://github.com/yanstd888/9routerx) | PROTOTYPE | 8.1/10 | AI & agent infrastructure, LLM gateway, cost optimization | MIT | low | 2026-12-29 |
+| [React UI/UX Tool](https://github.com/RaditteAnggoro/react-uiux-tool) | PROTOTYPE | 7.6/10 | product building blocks, developer productivity | MIT | low | 2026-12-29 |
+| [AIDrive](https://github.com/icedracon/AIDrive) | WATCH | 7.3/10 | AI & agent infrastructure, agent memory, coding agents | Apache-2.0 OR MIT | high | 2026-12-29 |
+| [Botmop](https://github.com/czekaj/botmop) | PROTOTYPE | 7.7/10 | small high-leverage utilities, developer productivity | MIT | low | 2026-12-29 |

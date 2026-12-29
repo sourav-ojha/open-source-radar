@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "projects": [
     {
       "name": "RustXNG",
@@ -30761,6 +30761,288 @@
       "latest_release_date": "2026-12-12",
       "source_links": [
         "https://github.com/endatix/endatix"
+      ],
+      "aliases": [],
+      "notes": "",
+      "acted_on": false
+    },
+    {
+      "name": "Tern",
+      "slug": "tern-rust-neoterminal",
+      "repo_url": "https://github.com/stencil-hq/tern",
+      "website": "https://stencil.so/tern",
+      "description": "Native Rust terminal (no Electron/webview) with a persistent cross-device session daemon, native agent chat blocks, and a plugin SDK; from the team behind the already-catalogued oh-my-pi.",
+      "category": [
+        "developer productivity",
+        "terminal utilities",
+        "AI & agent infrastructure"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 8.3,
+      "maturity": "emerging",
+      "integration_effort": "medium",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, no restrictions.",
+      "deployment": [
+        "local install (macOS/Windows/Linux)",
+        "mobile apps (iOS/Android)",
+        "browser (WASM/WebGPU)",
+        "remote via tern remote serve"
+      ],
+      "interfaces": [
+        "CLI",
+        "GUI",
+        "plugin SDK (Rust/Python/Go/TypeScript)"
+      ],
+      "use_cases": [
+        "daily-driver terminal replacement",
+        "persistent remote dev sessions",
+        "native coding-agent chat panes"
+      ],
+      "product_opportunities": [],
+      "alternatives": [
+        "Warp",
+        "Ghostty",
+        "WezTerm",
+        "iTerm2",
+        "tmux"
+      ],
+      "why_it_matters": "Combines a non-Electron native GPU-rendered UI, a cross-device persistent session daemon, and native in-terminal agent chat blocks in one tool, built by a previously-vetted author (can1357/oh-my-pi).",
+      "why_not_build_it_myself": "A from-scratch native terminal UI stack with GPU rendering and multi-device session sync is a multi-year engineering effort.",
+      "risks": [
+        "3 weeks old; stability/maintenance unproven",
+        "switching daily-driver terminal has real behavioral cost",
+        "benchmark claims vs. Ghostty/Electron are self-published"
+      ],
+      "first_seen": "2026-12-29",
+      "last_reviewed": "2026-12-29",
+      "last_meaningful_update": "2026-12-29",
+      "current_version": "v1.0.7",
+      "latest_release_date": "2026-12-29",
+      "source_links": [
+        "https://github.com/stencil-hq/tern"
+      ],
+      "aliases": [],
+      "notes": "",
+      "acted_on": false
+    },
+    {
+      "name": "9RouterX",
+      "slug": "9routerx-llm-gateway",
+      "repo_url": "https://github.com/yanstd888/9routerx",
+      "website": "https://9routerx.yanstd.dev/",
+      "description": "Self-hosted LLM gateway in a single Go binary: 416 providers, 248 free models, automatic failover, and a tool-output compressor (Token Saver) for Claude Code/Cursor/Codex and other agent clients.",
+      "category": [
+        "AI & agent infrastructure",
+        "LLM gateway",
+        "cost optimization"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 8.1,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, no restrictions. Not affiliated with 9Router/OpenRouter/LiteLLM/OmniRoute; using it does not override each provider's own ToS.",
+      "deployment": [
+        "single binary (Linux/macOS/Windows)",
+        "Docker (GHCR)",
+        "npm"
+      ],
+      "interfaces": [
+        "REST API (OpenAI/Anthropic/Responses/Ollama-compatible)",
+        "MCP server",
+        "A2A routes (opt-in)"
+      ],
+      "use_cases": [
+        "multi-provider failover for coding-agent clients",
+        "per-key budget/rate-limit enforcement",
+        "tool-output token compression"
+      ],
+      "product_opportunities": [
+        "internal LLM-routing layer behind an AI feature in a commercial product, given zero external infra dependency"
+      ],
+      "alternatives": [
+        "LiteLLM",
+        "Archestra (already catalogued, AGPL + paid enterprise tier)",
+        "OpenRouter (hosted)",
+        "9Router (original Node project)"
+      ],
+      "why_it_matters": "Fully MIT and zero-infra-dependency alternative to the only other catalogued LLM gateway (Archestra, AGPL core + enterprise paywall), purpose-built around coding-agent clients.",
+      "why_not_build_it_myself": "Multi-provider failover, per-key budgeting, and tool-output compression tuned for agent workloads is a nontrivial amount of plumbing to maintain in-house.",
+      "risks": [
+        "6 weeks old",
+        "self-reported development-process metrics (tokens/requests) are unverifiable marketing",
+        "default local password must be changed before any non-local exposure"
+      ],
+      "first_seen": "2026-12-29",
+      "last_reviewed": "2026-12-29",
+      "last_meaningful_update": "2026-12-29",
+      "current_version": "v1.13.0",
+      "latest_release_date": "2026-12-24",
+      "source_links": [
+        "https://github.com/yanstd888/9routerx"
+      ],
+      "aliases": [],
+      "notes": "",
+      "acted_on": false
+    },
+    {
+      "name": "React UI/UX Tool",
+      "slug": "react-uiux-tool-visual-editor",
+      "repo_url": "https://github.com/RaditteAnggoro/react-uiux-tool",
+      "website": "",
+      "description": "Local-first visual editor for React projects (click/drag/edit saved back to JSX/TSX, Git-reviewable) bundled with a separate Report Studio for designing invoices/statements/reports exportable to PDF/HTML/CSV/XLSX/DOCX.",
+      "category": [
+        "product building blocks",
+        "developer productivity"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.6,
+      "maturity": "experimental",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, no restrictions.",
+      "deployment": [
+        "local (Node.js, no Docker/DB/cloud account)"
+      ],
+      "interfaces": [
+        "GUI (browser-based local app)",
+        "CLI (analyze/open/new)"
+      ],
+      "use_cases": [
+        "visual tweaking of existing React UI with Git-diffable output",
+        "invoice/statement/report design and export for a billing feature"
+      ],
+      "product_opportunities": [
+        "Report Studio (design-once, export PDF/HTML/CSV/XLSX/DOCX, barcode/QR) as a shortcut for an invoicing/reporting feature in a commercial product"
+      ],
+      "alternatives": [
+        "Plasmic",
+        "Builder.io",
+        "Figma-to-code tools",
+        "v0"
+      ],
+      "why_it_matters": "Writes directly back to an existing project's own JSX/TSX with no cloud account and no vendor lock-in, unlike cloud design-to-code tools; the bundled report/invoice designer is a distinct, directly product-relevant bonus.",
+      "why_not_build_it_myself": "A drag-and-drop visual editor with source-accurate JSX write-back, plus a separate print-document designer with multi-format export, is substantial UI/tooling work.",
+      "risks": [
+        "pre-1.0 (0.1.0), not on npm, single maintainer, 3 stars \u2014 minimal external validation",
+        "Tailwind/PostCSS styling not rendered in canvas preview (documented limitation)",
+        ".yrf editor explicitly experimental"
+      ],
+      "first_seen": "2026-12-29",
+      "last_reviewed": "2026-12-29",
+      "last_meaningful_update": "2026-12-29",
+      "current_version": "0.1.0 (README/package.json; no GitHub release tag published)",
+      "latest_release_date": "Unclear based on available documentation",
+      "source_links": [
+        "https://github.com/RaditteAnggoro/react-uiux-tool"
+      ],
+      "aliases": [],
+      "notes": "",
+      "acted_on": false
+    },
+    {
+      "name": "AIDrive",
+      "slug": "aidrive-multi-agent-handoff",
+      "repo_url": "https://github.com/icedracon/AIDrive",
+      "website": "https://driveforai.com",
+      "description": "Local workspace giving Claude Code, Codex, OpenCode, Cursor, and Antigravity a shared, versioned project state with structured, version-cited handoffs between assistants and optimistic-concurrency write protection.",
+      "category": [
+        "AI & agent infrastructure",
+        "agent memory",
+        "coding agents"
+      ],
+      "status": "WATCH",
+      "relevance_score": 7.3,
+      "maturity": "experimental",
+      "integration_effort": "high",
+      "license": "Apache-2.0 OR MIT",
+      "commercial_use_notes": "Open-core: this repo's core/CLI is Apache-2.0 OR MIT, but separate paid Free/Pro Windows desktop apps exist outside the repo with their own versioning.",
+      "deployment": [
+        "Windows Desktop (Tauri, bundled PostgreSQL)",
+        "Linux/Windows CLI archive"
+      ],
+      "interfaces": [
+        "MCP server",
+        "local REST API",
+        "dashboard"
+      ],
+      "use_cases": [
+        "handing off an in-progress task between two different coding agents without re-explaining context",
+        "reviewable, version-cited cross-assistant handoffs"
+      ],
+      "product_opportunities": [],
+      "alternatives": [
+        "claude-self-reflect (already catalogued)",
+        "Graft (already catalogued)",
+        "Beads (already catalogued)",
+        "manual CLAUDE.md/scratch-file conventions"
+      ],
+      "why_it_matters": "Targets handoff *between* different coding assistants with versioned, conflict-checked writes, distinct from existing single-assistant agent-memory tools already in this catalog.",
+      "why_not_build_it_myself": "Optimistic-concurrency file versioning plus a structured cross-assistant handoff protocol is more plumbing than a quick internal script.",
+      "risks": [
+        "project's own README calls it an experimental preview not yet safe to rely on",
+        "macOS support unconfirmed; Linux is CLI-only",
+        "open-core structure with a separate paid Windows Pro app",
+        "11 stars, single maintainer"
+      ],
+      "first_seen": "2026-12-29",
+      "last_reviewed": "2026-12-29",
+      "last_meaningful_update": "2026-12-29",
+      "current_version": "v0.0.3",
+      "latest_release_date": "2026-12-21",
+      "source_links": [
+        "https://github.com/icedracon/AIDrive"
+      ],
+      "aliases": [],
+      "notes": "",
+      "acted_on": false
+    },
+    {
+      "name": "Botmop",
+      "slug": "botmop-worktree-cleanup",
+      "repo_url": "https://github.com/czekaj/botmop",
+      "website": "https://botmop.dev",
+      "description": "Rust CLI/TUI that finds and reclaims disk space from idle Codex and Claude Code Git worktrees on macOS/Linux, with APFS-aware size estimates, cleanup previews, and opt-in hourly automation.",
+      "category": [
+        "small high-leverage utilities",
+        "developer productivity"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.7,
+      "maturity": "experimental",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, no restrictions.",
+      "deployment": [
+        "local CLI (Homebrew/Cargo, macOS/Linux)"
+      ],
+      "interfaces": [
+        "CLI/TUI"
+      ],
+      "use_cases": [
+        "reclaiming disk space from finished/idle Claude Code or Codex worktrees",
+        "scripted cleanup previews via --json for an agent or hook to reason about"
+      ],
+      "product_opportunities": [],
+      "alternatives": [
+        "manual rm -rf / git worktree prune",
+        "ad-hoc shell scripts (no dedicated existing tool for this)"
+      ],
+      "why_it_matters": "Solves a narrow, currently-unaddressed pain specific to multi-worktree, multi-agent coding workflows, with unusually careful safety design (merge-base rechecks, APFS shared-space accounting, local recovery copy) for its age.",
+      "why_not_build_it_myself": "Correctly detecting squash-merged worktrees, accounting for APFS copy-on-write space, and safely scheduling automated deletion is more edge-case work than it looks.",
+      "risks": [
+        "12 days old, 1 star, single maintainer \u2014 essentially unproven outside the author's own use",
+        "destructive-by-design tool category; needs a dry-run pass before enabling automatic cleanup",
+        "macOS/Linux only"
+      ],
+      "first_seen": "2026-12-29",
+      "last_reviewed": "2026-12-29",
+      "last_meaningful_update": "2026-12-29",
+      "current_version": "v0.3.25",
+      "latest_release_date": "2026-12-28",
+      "source_links": [
+        "https://github.com/czekaj/botmop"
       ],
       "aliases": [],
       "notes": "",
