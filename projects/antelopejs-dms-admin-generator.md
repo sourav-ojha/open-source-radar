@@ -99,3 +99,12 @@ of whether the tool itself gets adopted.
 ### 2026-11-19
 Discovered via GitHub topic search (`topic:admin-panel`) during slot 2 (product
 infrastructure, APIs, backend components) discovery. Catalogued as PROTOTYPE, 7.9/10.
+
+### 2026-12-31
+Meaningful update: version jumped v0.21.3 → v0.34.0 (13 releases in ~6 weeks). New
+capability — the bundled MCP server now lets an AI agent read a generated page's
+figures, charts, and custom blocks directly, not just trigger generation. Several
+dashboard performance fixes (fewer queries for navigation badges, notification counts,
+table exports). Stars grew 27 → 70, forks 2 → 16, still only 2 subscribers. Still
+pre-1.0 and still PROTOTYPE, but the release cadence and new MCP read capability are a
+real maturity signal; score raised 7.9 → 8.1.

@@ -10770,7 +10770,7 @@
         "developer productivity"
       ],
       "status": "PROTOTYPE",
-      "relevance_score": 7.9,
+      "relevance_score": 8.1,
       "maturity": "experimental",
       "integration_effort": "medium",
       "license": "Apache-2.0",
@@ -10788,7 +10788,8 @@
       "use_cases": [
         "Generate a working back office for a new product or client project from a database connection string in one agent run",
         "Use as the internal admin tool for an existing Mongo/Postgres-backed product",
-        "Start a new product's admin UI from the included template"
+        "Start a new product's admin UI from the included template",
+        "Let an AI agent read a generated dashboard page's figures, charts and custom blocks directly via the bundled MCP server"
       ],
       "product_opportunities": [
         "Directly useful for client/consulting admin-panel work and as the internal admin layer for a new micro-SaaS product, shortening idea-to-shippable-product time"
@@ -10801,23 +10802,23 @@
       "why_it_matters": "Admin-panel generation aimed squarely at the Mongo/Postgres stack, producing reviewable TypeScript the developer owns rather than output locked inside a hosted no-code platform.",
       "why_not_build_it_myself": "The standard 80% of an admin panel - CRUD routes with permission checks, role-based access down to the action, multi-tenancy, dashboards - is tedious, recurring work across every new project; this provides a typed, agent-fillable scaffold for it.",
       "risks": [
-        "Pre-1.0 (v0.21.x) - expect breaking changes",
-        "Only 27 stars and 2 subscribers at review time - too early to judge maintenance trajectory",
-        "Generation quality depends on the underlying coding agent; the project's own demo reports partial failures on a 12-table schema",
-        "RethinkDB as a first-class backend is a declining-database signal"
+        "Pre-1.0 (v0.34.x) - still expect breaking changes, though the project went from v0.21.3 to v0.34.0 (13 releases) in six weeks, a fast but not yet stabilized cadence",
+        "70 stars, 16 forks, 2 subscribers at this review - growing but still early maintenance-trajectory signal",
+        "Generation quality depends on the underlying coding agent; the project's own demo previously reported partial failures on a 12-table schema",
+        "RethinkDB as a first-class backend remains a declining-database signal"
       ],
       "first_seen": "2026-11-19",
-      "last_reviewed": "2026-11-19",
-      "last_meaningful_update": "2026-11-19",
-      "current_version": "v0.21.3",
-      "latest_release_date": "2026-11-19",
+      "last_reviewed": "2026-12-31",
+      "last_meaningful_update": "2026-12-31",
+      "current_version": "v0.34.0",
+      "latest_release_date": "2026-12-28",
       "source_links": [
         "https://github.com/AntelopeJS/dms",
         "https://dms.antelopejs.com/docs",
         "https://dms-demo.antelopejs.com"
       ],
       "aliases": [],
-      "notes": "GitHub API verified: Apache-2.0, 27 stars, 2 subscribers, created 2026-09-16. Contributors: Upd4ting (696), github-actions[bot] (173), mwesto (35), alessaloisio (31), plus several smaller - a small real team, not solo.",
+      "notes": "GitHub API verified: Apache-2.0, 27 stars, 2 subscribers, created 2026-09-16. Contributors: Upd4ting (696), github-actions[bot] (173), mwesto (35), alessaloisio (31), plus several smaller - a small real team, not solo. 2026-12-31: version jumped v0.21.3->v0.34.0 (13 releases in ~6 weeks); stars grew 27->70, forks 2->16. New MCP capability lets agents read a generated page's figures/charts/custom blocks, plus assorted dashboard performance fixes (query-count reductions on navigation badges, notification counts, table exports). Meaningful update - status stays PROTOTYPE, score bumped 7.9->8.1 for maturity/capability growth.",
       "acted_on": false
     },
     {
@@ -31046,6 +31047,366 @@
       ],
       "aliases": [],
       "notes": "",
+      "acted_on": false
+    },
+    {
+      "name": "Buggregator",
+      "slug": "buggregator-local-dev-catchall-server",
+      "repo_url": "https://github.com/buggregator/server",
+      "website": "https://buggregator.dev",
+      "description": "Single ~40MB binary that catches everything a dev app sends in development - Sentry errors/traces/LLM calls, Symfony VarDumper/Spatie Ray dumps, Monolog logs, SMTP mail, XHProf profiles, arbitrary HTTP requests - and exposes it all through a local UI, an HTTP mock/proxy server, and an MCP server for AI agents.",
+      "category": [
+        "developer productivity",
+        "AI & agent infrastructure",
+        "observability"
+      ],
+      "status": "USE NOW",
+      "relevance_score": 8.3,
+      "maturity": "mature",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, verified via GitHub API license field. No restrictions.",
+      "deployment": [
+        "single binary (Linux/macOS/Windows, x86-64/ARM)",
+        "docker"
+      ],
+      "interfaces": [
+        "web UI",
+        "HTTP mock/proxy server",
+        "MCP server",
+        "Sentry-compatible endpoint",
+        "SMTP server"
+      ],
+      "use_cases": [
+        "Replace Mailhog/MailCatcher for local SMTP capture in a Node/Next.js app with screenshot/link extraction for E2E tests",
+        "Catch and inspect Sentry SDK errors/traces locally instead of burning a Sentry dev project or trusting console logs",
+        "Mock an external API from an OpenAPI spec or capture-and-replay rules while building against it before it is ready",
+        "Let an AI agent read captured errors, HTTP traffic, and LLM call logs (OpenAI/Anthropic/Gemini/Ollama, with token/cost estimates) over MCP while debugging",
+        "Proxy outgoing calls with injected delays/broken-connection rules to test resilience without a separate chaos-engineering tool"
+      ],
+      "product_opportunities": [
+        "Drop-in local observability for client projects during development without standing up Sentry/Mailhog/a mock server separately",
+        "The MCP + LLM-call-capture angle is directly reusable as a debugging aid while building or maintaining his own AI-agent-backed products"
+      ],
+      "alternatives": [
+        "Mailhog/MailCatcher - SMTP capture only, no errors/profiling/MCP",
+        "Prism, WireMock - API mocking only, no error/dump/mail capture",
+        "Sentry (hosted/self-hosted) - production-grade but heavier to run just for local dev, no local Xdebug/dump/mail capture",
+        "ngrok + manual console logging - ad hoc, no persistent UI or MCP access"
+      ],
+      "why_it_matters": "Consolidates five or six separate local-dev tools (mail catcher, error tracker, HTTP mock server, profiler, debugger-in-browser) into one binary, and the MCP server means a coding agent can read captured errors, requests and LLM-call logs directly while diagnosing a bug instead of the developer copy-pasting them in.",
+      "why_not_build_it_myself": "Each piece (fake SMTP, Sentry-compatible ingest, HTTP proxy/mock, dump viewer) is a small project on its own; maintaining five of them to get the same coverage is not worth it when one actively maintained binary does all of them with Docker pulls in the tens of thousands.",
+      "risks": [
+        "Originated in and still documents itself heavily around the PHP/Symfony ecosystem (VarDumper, XHProf, Xdebug); Node/JS coverage is real but secondary - verify Sentry JS SDK and SMTP/HTTP capture meet the actual workflow before relying on it daily",
+        "Single maintainer-led project (butschster) despite real community (Discord, 46 forks) - check bus-factor before treating as permanent infra",
+        "Local-only tool; not designed or intended for production use"
+      ],
+      "first_seen": "2026-12-31",
+      "last_reviewed": "2026-12-31",
+      "last_meaningful_update": "2026-12-31",
+      "current_version": "v2.24.0",
+      "latest_release_date": "2026-12-30",
+      "source_links": [
+        "https://github.com/buggregator/server",
+        "https://buggregator.dev"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: MIT, 1092 stars, 46 forks, 5 subscribers, created 2022-05-10, actively released (v2.24.0 on 2026-12-30). Discord community active. Distinct from buggregator/trap (a client-side dump library under the same org) which was logged as evaluated in a prior run but never catalogued separately.",
+      "acted_on": false
+    },
+    {
+      "name": "Better Auth Panel",
+      "slug": "better-auth-panel-admin-dashboard",
+      "repo_url": "https://github.com/Tranthanh98/better-auth-dashboard",
+      "website": "https://better-auth-panel.bythanh.dev",
+      "description": "Admin panel and dashboard plugin for Better Auth (the popular TypeScript auth library): add one plugin line to a Better Auth config and get a hosted-feeling UI at /api/auth/dashboard for managing users, organizations, sessions, impersonation, bans and CSV export, with no separate server or API key.",
+      "category": [
+        "product infrastructure",
+        "auth",
+        "admin panels"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.8,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, verified via npm registry metadata. No restrictions.",
+      "deployment": [
+        "npm package (plugin into an existing Node/Next.js app)"
+      ],
+      "interfaces": [
+        "embedded web UI",
+        "Better Auth plugin API"
+      ],
+      "use_cases": [
+        "Add a user/org/session admin UI to a Better-Auth-backed Next.js or Node app without building one",
+        "Impersonate a user to debug a support ticket without touching the database directly",
+        "Bulk-manage and CSV-export users for a growing multi-tenant product",
+        "Give a non-technical teammate a safe UI for user/org administration instead of DB access"
+      ],
+      "product_opportunities": [
+        "Removes a recurring piece of early-stage SaaS scaffolding - a user-management admin screen - that otherwise gets hand-built per project"
+      ],
+      "alternatives": [
+        "Hand-built admin screens per project",
+        "Full admin-panel generators (AdminJS, Refine, AntelopeJS DMS) - heavier, not Better-Auth-native",
+        "Clerk/Auth0 hosted dashboards - SaaS, not self-hosted, not usable if already on Better Auth"
+      ],
+      "why_it_matters": "Better Auth itself ships no admin UI; this fills that specific, recurring gap for anyone already using it, with a one-line integration rather than a separate service to deploy and secure.",
+      "why_not_build_it_myself": "A user/org/session management screen with search, bulk actions, impersonation and audit-safe CSV export is a few days of UI work every project repeats; this is already built and tied directly into Better Auth's own data model.",
+      "risks": [
+        "Emerging - 24 stars, 2 forks, 0 subscribers, previously renamed once already (from better-auth-admin to better-auth-panel/better-auth-dashboard), so expect further churn",
+        "Only useful if already committed to Better Auth as the auth layer",
+        "Requires Better Auth 1.7+; version-coupling risk as Better Auth evolves"
+      ],
+      "first_seen": "2026-12-31",
+      "last_reviewed": "2026-12-31",
+      "last_meaningful_update": "2026-12-31",
+      "current_version": "0.6.1",
+      "latest_release_date": "Unclear based on available documentation (npm registry gives version only, no publish date captured this run)",
+      "source_links": [
+        "https://github.com/Tranthanh98/better-auth-dashboard",
+        "https://better-auth-panel.bythanh.dev",
+        "https://www.npmjs.com/package/better-auth-panel"
+      ],
+      "aliases": [
+        "better-auth-admin"
+      ],
+      "notes": "GitHub API verified: MIT, 24 stars, 2 forks, 0 subscribers, created 2026-01-16. npm registry confirms better-auth-panel@0.6.1, license MIT. Live demo at better-auth-panel.bythanh.dev/demo/.",
+      "acted_on": false
+    },
+    {
+      "name": "OpenPrim",
+      "slug": "openprim-modular-saas-ts-packages",
+      "repo_url": "https://github.com/openprim/openprim",
+      "website": "https://openprim.net",
+      "description": "A set of independent, adapter-based TypeScript npm packages covering the recurring undifferentiated plumbing of a SaaS product - auth, tenancy/RBAC, billing (Stripe/PayPal), entitlements, audit log, affiliate/referral, commerce orders, file uploads - installed individually, each on Drizzle/Postgres (some also support Cloudflare D1).",
+      "category": [
+        "product infrastructure",
+        "micro-SaaS building blocks",
+        "billing"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.9,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "Apache-2.0",
+      "commercial_use_notes": "Apache-2.0, verified via npm registry metadata for @openprim/auth. No restrictions on commercial use or embedding.",
+      "deployment": [
+        "npm packages, installed individually into an existing TypeScript/Drizzle/Postgres app"
+      ],
+      "interfaces": [
+        "TypeScript library",
+        "React hooks (e.g. @openprim/auth-react)"
+      ],
+      "use_cases": [
+        "Bolt on usage-based entitlements/feature-gating (@openprim/entitlements) to a new product without hand-rolling a plan/feature matrix",
+        "Add an audit log (@openprim/audit) for 'who changed what, when' compliance asks with one package instead of a bespoke events table",
+        "Wire Stripe or PayPal billing with idempotent refund handling (@openprim/commerce-orders demonstrates double-refund protection) rather than re-learning Stripe's refund edge cases per project",
+        "Add an affiliate/referral program (@openprim/affiliate) to a micro-SaaS launch without building payout tracking from scratch",
+        "Swap a transactional-mail provider (Resend to Postmark) behind one adapter interface (@openprim/mail) instead of rewriting call sites"
+      ],
+      "product_opportunities": [
+        "Directly targets the 'shorten path from idea to shippable paid product' axis - pick 2-3 packages (auth, billing, entitlements) to skip a week of SaaS boilerplate on the next micro-SaaS idea"
+      ],
+      "alternatives": [
+        "Full-platform boilerplates (evomedia-net/evo.platform, SaaS Pegasus, BoxyHQ) - adopt-the-whole-stack, not pick-individual-pieces",
+        "Hand-rolled Stripe/RBAC/audit-log code per project",
+        "Clerk/WorkOS for auth specifically - hosted, not self-hosted, narrower scope than the full package set here"
+      ],
+      "why_it_matters": "Most SaaS boilerplates force adopting an entire stack; OpenPrim's bet is that auth, billing, entitlements, and audit logging can each be a small, swappable npm package with a documented adapter contract, which fits better with an existing Node/Postgres codebase than a fork-and-modify starter template.",
+      "why_not_build_it_myself": "Billing refund idempotency, entitlement/plan gating and audit logging all have real edge cases (partial refunds, plan downgrades mid-cycle, tamper-evident audit trails) that are easy to get subtly wrong; this packages tested handling for them individually, so only the pieces actually needed get adopted.",
+      "risks": [
+        "Very early - 3 stars, 2 forks, 0 subscribers, created 2026-06-22 - unproven in production outside the maintainer's own use",
+        "Drizzle-only (plus Cloudflare D1 for some packages) - a Prisma or raw-SQL-based project would need an adapter layer or a migration",
+        "Single-maintainer project; verify each package's own commit/release cadence before depending on it for billing-critical logic"
+      ],
+      "first_seen": "2026-12-31",
+      "last_reviewed": "2026-12-31",
+      "last_meaningful_update": "2026-12-31",
+      "current_version": "@openprim/auth 0.8.2 (per-package versioning)",
+      "latest_release_date": "Unclear based on available documentation",
+      "source_links": [
+        "https://github.com/openprim/openprim",
+        "https://openprim.net",
+        "https://openprim.net/packages",
+        "https://www.npmjs.com/org/openprim"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: Apache-2.0, 3 stars, 2 forks, created 2026-06-22. npm registry confirms @openprim/auth@0.8.2, license Apache-2.0.",
+      "acted_on": false
+    },
+    {
+      "name": "Konifer",
+      "slug": "konifer-self-hosted-image-backend",
+      "repo_url": "https://github.com/dmaiken/konifer",
+      "website": "https://konifer.io",
+      "description": "Self-hosted image backend exposed as one HTTP API: multipart/S3-ARN/URL upload, validation (size/dimensions/format), libvips-based resize/crop/convert with named variant profiles, a replacement-and-history model keyed by application-defined paths, and CDN/storage-backed delivery and cleanup. Deploys alongside Postgres and S3-compatible storage or a filesystem.",
+      "category": [
+        "product infrastructure",
+        "media processing",
+        "infrastructure"
+      ],
+      "status": "PROTOTYPE",
+      "relevance_score": 7.6,
+      "maturity": "emerging",
+      "integration_effort": "medium",
+      "license": "AGPL-3.0",
+      "commercial_use_notes": "AGPL-3.0, verified via GitHub API license field. **Flag loudly**: AGPL's network-use clause is commonly read to require offering source to anyone who interacts with the running service over a network, even without redistributing the binary. Running it as an unmodified internal service that only his own backend talks to is lower-risk than exposing it directly to paying customers or modifying it; Unclear based on available documentation whether the project offers a commercial/dual license - check before embedding in a customer-facing SaaS.",
+      "deployment": [
+        "docker",
+        "self-hosted service (requires Postgres + S3-compatible storage or filesystem)"
+      ],
+      "interfaces": [
+        "REST/HTTP API"
+      ],
+      "use_cases": [
+        "Centralize profile-picture, product-gallery, and tenant-brand-asset image handling for a MERN/Next.js product behind one API instead of spreading it across S3 buckets, Lambdas and ad hoc resize code",
+        "Replace a photo while keeping its history and the same application-facing URL (e.g. for a user avatar or listing image)",
+        "Generate named thumbnail/variant profiles on upload or on demand without a separate thumbnail-generation worker",
+        "Bulk-delete all images under a path (e.g. when a tenant or listing is deleted) through one API call instead of coordinating storage and DB records by hand"
+      ],
+      "product_opportunities": [
+        "Internal infra for any product needing image uploads (marketplace listings, user avatars, document attachments) without re-building the S3+Lambda+thumbnail pipeline each time"
+      ],
+      "alternatives": [
+        "Cloudinary/imgix/Uploadcare - hosted SaaS equivalents, ongoing per-request cost, not self-hostable",
+        "Hand-rolled S3 + Lambda + Sharp/libvips pipeline - what this replaces, typically rebuilt per project",
+        "imgproxy - URL-based on-the-fly transforms only, no upload/validation/history/replacement model"
+      ],
+      "why_it_matters": "Image upload/validate/transform/deliver/delete is a small but recurring piece of real infrastructure that most teams rebuild per project; this packages it as one deployable service with a documented replacement/history model, reached v1.0.0 today (2026-12-31).",
+      "why_not_build_it_myself": "The 80% case (validation, variant generation, replace-with-history, path-based bulk cleanup across storage and DB) is exactly the kind of plumbing that is tedious to get right and easy to under-build; this is a focused, tested implementation of just that slice.",
+      "risks": [
+        "AGPL-3.0 - the loudest flag here; confirm with counsel or avoid customer-facing exposure before relying on it in a commercial SaaS",
+        "Solo-maintainer project (dmaiken) despite real engineering rigor (CI, Codecov, published performance report) - 25 stars, 1 fork, 3 subscribers",
+        "Medium integration effort: requires standing up Postgres + S3-compatible storage alongside it, not a drop-in library"
+      ],
+      "first_seen": "2026-12-31",
+      "last_reviewed": "2026-12-31",
+      "last_meaningful_update": "2026-12-31",
+      "current_version": "v1.0.0",
+      "latest_release_date": "2026-12-31",
+      "source_links": [
+        "https://github.com/dmaiken/konifer",
+        "https://konifer.io",
+        "https://dmaiken.github.io/konifer/performance/report/"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: AGPL-3.0, 25 stars, 1 fork, 3 subscribers, created 2025-04-05, reached v1.0.0 on 2026-12-31 (same day as this review) after a v1.0.0-rc series. Primarily a breaking-change/housekeeping release at 1.0, not new features.",
+      "acted_on": false
+    },
+    {
+      "name": "EvoPlatform",
+      "slug": "evoplatform-multitenant-saas-toolkit",
+      "repo_url": "https://github.com/evomedia-net/evo.platform",
+      "website": "https://evomedia.net",
+      "description": "Multi-tenant SaaS platform-plus-template toolkit: a shared Node/NestJS+Prisma+Postgres platform service owning tenants/auth(JWT-JWKS)/billing/SMTP, two SDKs (Node, Python), a Next.js starter template with an offline-first IndexedDB sync layer, and an `evo new` scaffold CLI. Templates can run fully standalone (local users table, no platform dependency) and join the platform later by setting one env var.",
+      "category": [
+        "product infrastructure",
+        "micro-SaaS building blocks",
+        "architecture"
+      ],
+      "status": "STUDY",
+      "relevance_score": 7.1,
+      "maturity": "experimental",
+      "integration_effort": "medium",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, verified via GitHub API license field. No restrictions.",
+      "deployment": [
+        "self-hosted (NestJS platform service + Next.js template)",
+        "docker"
+      ],
+      "interfaces": [
+        "REST API",
+        "Node SDK (@evoplatform/sdk-node)",
+        "Python SDK (evoplatform-sdk)",
+        "CLI (evo new)"
+      ],
+      "use_cases": [
+        "Study the standalone-to-platform migration pattern (local-first app that later points PLATFORM_URL at a shared auth/billing/tenancy service) for his own multi-product setup",
+        "Reference for delegating login to a shared service while verifying JWTs locally against pulled JWKS keys so each app stays up if the platform is briefly down",
+        "Template for spinning up a new tenant-aware Next.js app via one CLI command when several small products need the same tenancy/auth/billing shape"
+      ],
+      "product_opportunities": [
+        "The shared-platform-service-plus-SDK architecture is a reusable pattern for running several small SaaS products (as he is already doing/considering) off one auth/billing/tenancy backend instead of duplicating it per product"
+      ],
+      "alternatives": [
+        "evomedia-net is one data point; openprim (pick-individual-packages) is the more modular alternative to a full adopt-the-platform approach",
+        "SaaS Pegasus, BoxyHQ, Supabase-based starters - heavier or more prescriptive full-stack boilerplates"
+      ],
+      "why_it_matters": "Directly matches the shape of the problem of maintaining several small products (he mentions an MSSP admin-portal SaaS and a PTaaS partnership already): one shared platform service for tenancy/auth/billing/email, each product talking to it through an SDK, with a documented offline-standalone fallback if the platform is down.",
+      "why_not_build_it_myself": "The claimed value is in the standalone-or-platform duality and the documented system flows (sign-up, tenant-site request, platform-down fallback) - exactly the kind of cross-cutting design decisions that are easy to get wrong when building a second or third product on shared infra; studying a worked example first is cheaper than iterating on his own.",
+      "risks": [
+        "0 stars, 0 forks, 0 subscribers, single named maintainer (Kelly Michels) - claims production use under three named apps (ProvenSheet, CivilCode, DocketMail); their domains resolve and respond but the production claim itself is otherwise unverified by this run",
+        "Experimental maturity - treat as an architecture reference rather than a dependency until it has outside users or a release history",
+        "NestJS+Prisma-specific; adopting the platform service (not just the pattern) means committing to that stack"
+      ],
+      "first_seen": "2026-12-31",
+      "last_reviewed": "2026-12-31",
+      "last_meaningful_update": "2026-12-31",
+      "current_version": "v1 (working, per README; no tagged GitHub release found)",
+      "latest_release_date": "Unclear based on available documentation",
+      "source_links": [
+        "https://github.com/evomedia-net/evo.platform",
+        "https://evomedia.net"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: MIT, 0 stars, created 2026-07-13. ProvenSheet, CivilCode and DocketMail domains were checked for basic HTTP liveness (all responded) but production traffic/usage was not independently verified.",
+      "acted_on": false
+    },
+    {
+      "name": "slop-check",
+      "slug": "slop-check-ai-diff-linter",
+      "repo_url": "https://github.com/tisankanj/slop-check",
+      "website": "https://github.com/tisankanj/slop-check",
+      "description": "Zero-dependency linter that reads only the lines a git diff adds and flags leftovers characteristic of AI-generated code - swallowed errors, pasted '... existing code ...' chat markers, narrating comments, `as any`, debug logs - giving the change a single 'slop score'. Runs as a CLI, GitHub Action, or pre-commit hook.",
+      "category": [
+        "developer productivity",
+        "AI & agent infrastructure",
+        "code quality"
+      ],
+      "status": "USE NOW",
+      "relevance_score": 7.7,
+      "maturity": "emerging",
+      "integration_effort": "low",
+      "license": "MIT",
+      "commercial_use_notes": "MIT, verified via npm registry metadata. No restrictions.",
+      "deployment": [
+        "npx/npm CLI",
+        "GitHub Action",
+        "pre-commit hook"
+      ],
+      "interfaces": [
+        "CLI",
+        "GitHub Action"
+      ],
+      "use_cases": [
+        "Run before committing agent-generated changes (Claude Code, Codex, Cursor) to catch swallowed errors and pasted chat markers before a reviewer does",
+        "Add as a CI gate on PRs to catch AI-slop patterns across a team that mixes human and agent-written code",
+        "Pre-commit hook to stop debug console.log/narrating comments from an agent session from ever reaching a commit"
+      ],
+      "product_opportunities": [],
+      "alternatives": [
+        "Manual code review - what this shortens by flagging obvious leftovers before a human looks",
+        "General-purpose linters (ESLint) - not targeted at AI-specific leftover patterns like pasted chat markers or narrating comments"
+      ],
+      "why_it_matters": "Directly addresses a recurring cost of agent-heavy development: the small leftovers (swallowed try/catch, pasted ellipsis markers, narrating comments, stray console.log) that agents introduce and that are tedious to catch by eye on every diff.",
+      "why_not_build_it_myself": "The rule set (vendored-folder awareness, per-language debug-statement patterns, chat-marker detection in fenced code blocks) already covers edge cases - minified files, quoted code fences, language-specific debuggers - that would take real iteration to match.",
+      "risks": [
+        "Emerging - 11 stars but a genuinely active contributor base (100+ forks tied to a structured round-based contribution process, not a bot-farm signature); verify rule coverage matches his actual stack before trusting it as a CI gate",
+        "Heuristic/pattern-based, not semantic - will have false positives/negatives like any diff-based linter"
+      ],
+      "first_seen": "2026-12-31",
+      "last_reviewed": "2026-12-31",
+      "last_meaningful_update": "2026-12-31",
+      "current_version": "1.11.0",
+      "latest_release_date": "Unclear based on available documentation",
+      "source_links": [
+        "https://github.com/tisankanj/slop-check",
+        "https://www.npmjs.com/package/@tisankan/slop-check"
+      ],
+      "aliases": [],
+      "notes": "GitHub API verified: MIT, 11 stars, 113 forks, 0 subscribers, created 2026-11-19. Contributor and issue-author diversity checked directly (10+ distinct contributor logins, issue titles referencing 'round 97' of contributor PRs) to rule out the solo-AI-agent-driven-development signature flagged elsewhere in this catalog. npm registry confirms @tisankan/slop-check@1.11.0, MIT.",
       "acted_on": false
     }
   ]

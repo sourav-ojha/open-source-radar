@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-29",
-  "last_successful_run": "2026-12-29",
-  "run_count": 114,
-  "rotation_slot_last_used": 7,
+  "last_run": "2026-12-31",
+  "last_successful_run": "2026-12-31",
+  "run_count": 115,
+  "rotation_slot_last_used": 2,
   "recent_categories": [
     "developer utilities, debugging, testing (slot 3) \u2014 a self-hosted Datadog-agent-compatible observability platform from the real Replit org (DataCat), a rigorously verified profile-port-to-Rust-and-prove-it-matches CLI (fast-anything, real npm/crates.io packages despite an elevated star ratio), a 165-check deterministic agent-trace eval framework (agentest), a Datadog-Systems-Research agentic property-testing library with a real upstream-bug trophy case (ephyra, Rust-only, STUDY), and a Claude Code context-briefing-plus-verification steering layer (rashomon/AutoSteer) distinct from the already-saturated time-travel-debugging-for-agents niche. schemagate (v1.18.0->v1.23.0) added saved-connection reuse for VS Code/SQL Developer via system keyring storage plus two real bug fixes, score 8.2->8.3. Rejected a 3-repo cluster from one author (cifuse/devrescue/ForgeScope) showing the same inflated-engagement signature (100-plus:1 star:subscriber ratios, near-zero issues/forks) flagged repeatedly in this catalog, and held capture0x/redwitness (AGPL, 7 days old), karaa1122/trailscope and Blinks44/hearth to Worth Watching.",
     "slot 4 (data, search, documents, RAG) \u2014 a permission-aware hybrid RAG engine that puts the access-control fence inside every retrieval SQL statement rather than filtering results after the fact, with a published threat model naming the specific leakage channels (top-k starvation, hidden-document counts/snippets/spelling-suggestions) a naive post-filter RAG setup suffers from (louvain-ai/louvain-engine, Apache-2.0, solo- maintained, PROTOTYPE 8.2), a universal document-to-Markdown converter that backs its format/structure/speed claims with a reproducible benchmark against 6 named competitors including an un-tunable fresh round of PDFs pulled after the comparison was announced (hyeonsang010716/OpenDocKit, MIT, PROTOTYPE 8.0), a legitimate small team's S3-native, disposable-compute Elasticsearch alternative that honestly publishes its own current ~2x latency gap rather than hiding it (decover-tech/kosha, Apache-2.0, STUDY 7.6), and a zero-dependency pure-Go PDF table-extraction library for invoice/statement processing (razvandimescu/gopdf, MIT, USE NOW 7.3). csvql (melihbirim/csvql, MIT, structurally read-only and network-incapable SQL-on-CSV engine with an MCP server and column deny-list) was today's Small but High-Leverage Utility. Two meaningful updates: pdf-mcp (v3.8.0->v3.8.3, added a self-hosted embedding backend plus a security-only filelock fix, score 8.2->8.3) and Markdown Vault MCP (v6.1.1->v7.1.0, OKF 0.3 spec compliance plus a bulk replace_text write tool, score 7.3->7.5). Checked ClickHouse/loom (v1.2.0->v1.4.2) and Dicklesworthstone/frankensearch (v1.10.0->v1.13.0) for meaningful updates \u2014 both routine patch/packaging churn, not flagged. Held codecoradev/uteke (agent-memory tool with unusually rigorous, reproducible LongMemEval-S benchmarking and committed raw outputs) to Worth Watching \u2014 the agent-memory niche is already saturated in this catalog (mcp-memory-service, ctx, CaviraOSS/LongMemory) and uteke showed no clear capability edge over what's tracked, despite genuine rigor. Held daemonp/batdoc (small 'cat for Office documents' Rust CLI with a clever rotated-watermark-stripping feature) to Worth Watching as thin/solo but worth a second look. Rejected a cluster of same-day inflated-star repos (storytold/pdfcraft 22,552\u2605 created 2026-09-30, xerj-org/xerj 23,162\u2605 created 2026-06-30, volcengine/OpenViking 43,223\u2605 created 2026-01-05, virgiliojr94/book-to-skill 39,727\u2605 created 2026-05-01) consistent with the star-inflation pattern flagged repeatedly in this catalog, and reconfirmed the standing rejection of rocketride-org/rocketride-server (19,930\u2605, no corroborating footprint). pipeshub-ai/pipeshub-ai and xberg-io/html-to-markdown resurfaced in discovery but were already catalogued with no new release to check. 'Still Worth Trying' rotated to LibreDB Studio, Destructive Command Guard and NestLens \u2014 none used in the recent rotations. GitHub's search/repositories API across rag/vector-database/document-processing/embeddings/ocr/search-engine/knowledge-graph/data-extraction/full-text-search/markdown-converter/csv topic queries, /repos, /releases, /contributors and /issues lookups, and raw.githubusercontent.com README fetches supplied all of today's signal; WebSearch/WebFetch/HN Algolia were not needed.",
@@ -22,29 +22,10 @@
     "AI agents, MCP, coding productivity (slot 1) \u2014 a security reviewer scanning both code and the calling AI agent's own setup (MCP configs, Claude Code/Codex hooks and skills) with real external contributors (safe-anything, erkamyaman/safe-anything, MIT, USE NOW 8.6), the legitimate, 4-month-old original of a same-week plagiarism dispute over an AI-design-slop filter tuned for Tailwind/shadcn (anti-slop, miqdadbadjuber/anti-slop, MIT, PROTOTYPE 8.0; accused clone mocasus/unprompted rejected), a benchmarked local-first PDF/Office document-retrieval MCP matching PageIndex's FinanceBench accuracy with no model at indexing time (pdfctx, StanislavV01/pdfctx, MIT, PROTOTYPE 7.8), a Lima/QEMU one-VM-per-project sandbox for running coding agents with broad permissions off the host machine (devvm, devvmhq/devvm, MIT, PROTOTYPE 7.6, author is Coding Garden's w3cj), and a coding-agent harness running a blind-judged 'Fast Arena' of competing patches plus an independent test-writer (shift, chen9965/shift, MIT, PROTOTYPE 7.4). Meaningful updates: fast-anything (v1.5.1\u2192v3.2.0, added Rust/Cargo profiling, 8.5\u21928.6) and phonedriver (v0.1.7\u2192v0.2.1, real secret-masking and cancellation-safety fixes, 7.9\u21928.1). Rejected a near-saturated MCP-gateway wave (bifrost-scale and smaller clones, already past the household-name threshold or too thin to vet individually) and noisy agent-observability/context-engineering waves with no standout beyond what's held to Worth Watching (pdd-kit, clara, tastelab). 'Still Worth Trying' rotated to Planning with Files, LibreDB Studio, and Outpost (Hookdeck), avoiding the last three runs' herdr/Xberg/CATS, Agent Toolkit for AWS/Issuerd/Bernstein, and pgschema/agentOS/SkillSpector.",
     "product infrastructure, APIs, backend components (slot 2) \u2014 a Node-native BullMQ-shaped message queue on Valkey/Redis Streams via Rust NAPI bindings with built-in AI-orchestration primitives (cost tracking, token streaming, suspend/resume, fallback chains) and a published throughput benchmark (glide-mq, Apache-2.0, 2 real contributors, PROTOTYPE 8.1), a single-Postgres-only Rust binary unifying email/SMS/WhatsApp/push notifications behind one API call with an MCP server for agent-driven operation (notifyd, MIT, solo-maintained, PROTOTYPE 7.6), and a scoped-token mail gateway unifying IMAP/Graph/JMAP/Gmail behind one REST API plus an MCP server (Mailbox/benethos-hub, MIT, solo-maintained, PROTOTYPE 7.5). Dagu (v2.30.1->v2.31.1) added A2A agent-session continuity and chat.completion steps, score 8.5->8.6; Headroom (v0.41.0->v0.46.0) ported its MCP servers to SDK 2.x and crossed 82k stars, re-confirmed Apache-2.0 end to end. Rejected durable-workflow/server (same solo-author org as the already-rejected durable-workflow/workflow; 100% self-filed issues, 0 subscribers, inflated 3.77.0 version number despite 13 stars), a self-hosted-BaaS-over-Postgres wave (corabase et al., already flagged 2026-12-10), a self-hosted-transactional-email wave (reloop-labs/reloop, already flagged 2026-09-10 as inferior to catalogued posthorn), and getsotto/sotto (solid crypto engineering but a 1-contributor 1821:40 commit ratio with 100% self-filed issues, in an already-crowded secrets-manager niche with 7 catalogued entrants).",
     "developer utilities, debugging, testing (slot 3) - a fork of QuickJS adding durable execution (suspend/resume, heap snapshotting) and native TypeScript (dquickts, MIT despite GitHub's NOASSERTION flag, STUDY), a git-native full-stack E2E testing tool with DB/Kafka assertions and a safety-railed MCP server from a solo but substantively real maintainer (Rigel, PROTOTYPE), a BPF-based signed-micropatch-plus-TPM-attestation security platform relevant to the MSSP context (shirudo, STUDY), and the official NestJS org's own observability agent, which turns out to run on a custom non-OSI license that locks default telemetry to its own hosted SaaS except via a documented OTLP export carve-out (@nestjs/observe, PROTOTYPE with the license flagged loudly). rashomon/AutoSteer advanced v1.0->v1.2.1 with auto-syncing repo-graph hooks and a zero-setup demo command, but Node/TS repo-graph briefing is still unsupported. Reconfirmed the brunnojob/cifuse-devrescue-ForgeScope inflated-engagement cluster and the already-rejected agivanttechnologies/SlopSquatShield as still showing the same signatures.",
-    "slot 5 (self-hosted SaaS alternatives, productivity) \u2014 a single-maintainer self-hosted envelope-budgeting app in one SQLite file with a native read-only/full-access MCP server, from the listmonk maintainer (Worthnook, mr-karan/worthnook, AGPL-3.0, PROTOTYPE 7.6), a zero-infra-cost Calendly alternative deployed as a GitHub template running entirely on Cloudflare's free tier (CloudMeet, dennisklappe/CloudMeet, MIT, PROTOTYPE 7.4), an open-core WhatsApp-Business-API-native CRM designed to be forked and rebranded (wacrm/Fabula CRM, ArnasDon/wacrm, MIT core, PROTOTYPE 7.8), and a heavier enterprise-grade multi-tenant/SSO headless survey API (.NET) distinguished from today's saturated lightweight form-backend wave (Endatix API, endatix/endatix, MIT core + commercial Hub UI, STUDY 7.2). Meaningful updates: It's a Plan crossed into a proven open-core business model (free Community + $240/yr flat Team + $500/yr Pro + hosted Cloud beta, score 8.0->8.3) and NextCRM crossed 1.0 with EU e-invoicing (UBL/EN16931, ISDOC) export (score 8.4->8.5); Keygate got two published security-advisory fixes (CSRF-style write, non-production cross-origin credentialed requests) without a score change. Rejected a same-day wave of near-identical Formspree-style form backends (formlander singled out as Utility of the day, endatix catalogued separately) and a one-day-old 0-star Calendly clone (rendezly). Held zerolimit-es/solid-scheduler (Solid-Pods-based scheduler) to Worth Watching. Still Worth Trying rotated to Agent Toolkit for AWS, Monoscope, and Dagu."
+    "slot 5 (self-hosted SaaS alternatives, productivity) \u2014 a single-maintainer self-hosted envelope-budgeting app in one SQLite file with a native read-only/full-access MCP server, from the listmonk maintainer (Worthnook, mr-karan/worthnook, AGPL-3.0, PROTOTYPE 7.6), a zero-infra-cost Calendly alternative deployed as a GitHub template running entirely on Cloudflare's free tier (CloudMeet, dennisklappe/CloudMeet, MIT, PROTOTYPE 7.4), an open-core WhatsApp-Business-API-native CRM designed to be forked and rebranded (wacrm/Fabula CRM, ArnasDon/wacrm, MIT core, PROTOTYPE 7.8), and a heavier enterprise-grade multi-tenant/SSO headless survey API (.NET) distinguished from today's saturated lightweight form-backend wave (Endatix API, endatix/endatix, MIT core + commercial Hub UI, STUDY 7.2). Meaningful updates: It's a Plan crossed into a proven open-core business model (free Community + $240/yr flat Team + $500/yr Pro + hosted Cloud beta, score 8.0->8.3) and NextCRM crossed 1.0 with EU e-invoicing (UBL/EN16931, ISDOC) export (score 8.4->8.5); Keygate got two published security-advisory fixes (CSRF-style write, non-production cross-origin credentialed requests) without a score change. Rejected a same-day wave of near-identical Formspree-style form backends (formlander singled out as Utility of the day, endatix catalogued separately) and a one-day-old 0-star Calendly clone (rendezly). Held zerolimit-es/solid-scheduler (Solid-Pods-based scheduler) to Worth Watching. Still Worth Trying rotated to Agent Toolkit for AWS, Monoscope, and Dagu.",
+    "slot 2 (product infrastructure, APIs, backend components) \u2014 a one-binary local-dev catch-all server that speaks Sentry/VarDumper/Monolog/SMTP/XHProf/HTTP and exposes it all over MCP (buggregator/server, MIT, 1092 stars, USE NOW 8.3), a one-line admin panel plugin for Better Auth (Tranthanh98/better-auth-dashboard, MIT, PROTOTYPE 7.8), a modular pick-your-packages TypeScript SaaS toolkit (openprim/openprim, Apache-2.0, PROTOTYPE 7.9), a self-hosted image backend that just reached v1.0.0 the same day (dmaiken/konifer, AGPL-3.0 \u2014 flagged loudly, PROTOTYPE 7.6), and a 0-star but architecturally interesting shared-platform-service SaaS toolkit with a documented standalone-or-platform migration path (evomedia-net/evo.platform, MIT, STUDY 7.1). AntelopeJS/dms (already catalogued) jumped v0.21.3->v0.34.0 with a new MCP figures/charts read capability \u2014 meaningful update, score 7.9->8.1. slop-check (tisankanj/slop-check, MIT) was today's Small but High-Leverage Utility pick \u2014 an AI-diff-leftover linter verified to have a genuine multi-contributor base despite a 113:11 fork:star ratio. Rejected dexadata/dexaflow (1919 of ~3249 issues/commits from one account, solo-AI-agent-driven-development signature on a 63-star/6-fork repo). Held GravLabs/cred-prox and CVamsi27/hookledger (both 0 stars, both created within the last ~2.5 months) to Worth Watching. A same-day 'billing for SaaS' wave (quotum, pilo-sh, bymaxone/nest-subscription, bymaxone/nest-ai-tokens) was noted but not individually catalogued beyond openprim/evo.platform. keyorixhq/keyorix and ChronoAIProject/NyxID re-surfaced from prior rejections (solo-AI-dev signature; LLM-gateway wave) and were not re-reviewed. Still Worth Trying rotated to herdr/Agent Toolkit for AWS/Xberg."
   ],
   "evaluated_repos": [
-    "HarnessMD/munder-difflin",
-    "Hedlund4961/uisight",
-    "Jean541/mcp-reticle",
-    "Jerry0022/dotclaude",
-    "Judy883/openclaw-mcp",
-    "Kasempiternal/K-stack",
-    "Kasonaops/kasona-claude-plugin",
-    "KellyHunt05/mcp-shodan",
-    "Kerstin96760/fcp-mcp-server",
-    "KyongSik-Yoon/cc-desktop-mod",
-    "LuckyP86H/Weft",
-    "MichelSanchez40/kodit",
-    "MisaSerra28/applemusic-mcp",
-    "NVIDIA/SkillSpector",
-    "NancyLawson80689/cve-search_mcp",
-    "NormB/sipnab",
-    "Nova-Violet-Role/Moviola-Protocol-MCP",
-    "OrchestratorInc/agent-orchestrator",
-    "Parcha-ai/parcha-skills",
-    "Paritok-official/paritok-4b-v1",
     "Robert35168/editor-mcp-server",
     "RubenSanJuan/roblox-arcade-lab",
     "Sanoma-AI/sanoma",
@@ -1524,14 +1505,29 @@
     "alexsergivan/kwant",
     "spytensor/muster",
     "davidondrej/superbot",
-    "openwaka/openwaka"
+    "openwaka/openwaka",
+    "dmaiken/konifer",
+    "evomedia-net/evo.platform",
+    "Tranthanh98/better-auth-dashboard",
+    "CVamsi27/hookledger",
+    "buggregator/server",
+    "mk3008/rawsql-ts",
+    "tisankanj/slop-check",
+    "musharna/jobd",
+    "dexadata/dexaflow",
+    "AntelopeJS/dms",
+    "aklivity/zilla",
+    "GravLabs/cred-prox",
+    "openprim/openprim",
+    "quotum/quotum",
+    "pilo-sh/pilo",
+    "keyorixhq/keyorix",
+    "ChronoAIProject/NyxID",
+    "DhanushKenkiri/ctrlwhy",
+    "jatinbansal1998/jenkins-cli",
+    "runkids/agents-context-router"
   ],
   "rejected": [
-    {
-      "repo_url": "https://github.com/keploy/keploy",
-      "reason": "already established \u2014 18,453-star API/E2E test-generation-from-traffic platform, no material new development flagged this run",
-      "date": "2026-09-11"
-    },
     {
       "repo_url": "https://github.com/MCPJam/inspector",
       "reason": "already established / overlapping \u2014 2,195-star MCP server testing/debugging platform overlapping with already-catalogued mcpsnoop, no clear differentiation surfaced this run",
@@ -3526,6 +3522,11 @@
       "repo_url": "terminal-coding-agent wave (deepvariance/touchdown, smolkov/sprcode, lightconsen/codape)",
       "reason": "same-shape 1-8 star 'terminal coding agent written in Rust' entrants in an already heavily-saturated niche (herdr/Bernstein/nono/TMA1/oh-my-pi/Pane/etc. already catalogued); none individually differentiated enough to review.",
       "date": "2026-12-29"
+    },
+    {
+      "repo_url": "https://github.com/dexadata/dexaflow",
+      "reason": "solo-AI-agent-driven-development signature \u2014 1919 of the repo's 1963 commits and the overwhelming majority of its 3249 issues from one account (neochaotic), on a 63-star/6-fork repo with 244 open issues; same recurring pattern flagged repeatedly in this catalog.",
+      "date": "2026-12-31"
     }
   ],
   "known_releases": {
@@ -4962,8 +4963,8 @@
       "date": "2026-11-18"
     },
     "AntelopeJS/dms": {
-      "version": "v0.24.0",
-      "date": "2026-11-25"
+      "version": "v0.34.0",
+      "date": "2026-12-28"
     },
     "bablsoft/accessflow": {
       "version": "v2.9.1",
@@ -5568,6 +5569,14 @@
     "czekaj/botmop": {
       "version": "v0.3.25",
       "date": "2026-12-28"
+    },
+    "dmaiken/konifer": {
+      "version": "v1.0.0",
+      "date": "2026-12-31"
+    },
+    "buggregator/server": {
+      "version": "v2.24.0",
+      "date": "2026-12-30"
     }
   },
   "source_health": {
@@ -5576,8 +5585,8 @@
       "note": "openalternative.co and Show HN queries returned mostly generic listing pages with no usable dates; GitHub search API carried discovery volume this run."
     },
     "raw.githubusercontent.com": {
-      "last_ok": "2026-12-29",
-      "note": "Fetched READMEs for tern, 9routerx, botmop, AIDrive, react-uiux-tool to verify architecture/maturity claims not visible in API metadata."
+      "last_ok": "2026-12-31",
+      "note": "Fetched READMEs for konifer, slop-check, buggregator/server, jobd, better-auth-dashboard, evo.platform, openprim to verify architecture/maturity claims not visible in API metadata."
     },
     "api.github.com (Mac shell)": {
       "last_ok": "2026-08-29",
@@ -5592,20 +5601,20 @@
       "note": "UNUSABLE \u2014 returns years-stale cached content, confirmed 2026-08-29. Do not use as a source."
     },
     "api.github.com": {
-      "last_ok": "2026-12-29",
-      "note": "Direct from GitHub Actions runner, GITHUB_TOKEN. ~15 search/repositories queries across mcp/rust-cli/agent-skill/self-hosted-alternative/developer-tools/observability topics, plus /repos, /releases, /contributors, /issues lookups on 10 shortlisted candidates. No rate pressure (~8,800/hr limit, well under 100 calls used)."
+      "last_ok": "2026-12-31",
+      "note": "Direct from GitHub Actions runner, GITHUB_TOKEN. ~25 search/repositories queries across feature-flags/workflow-engine/admin-panel/webhooks/job-queue/api-gateway/self-hosted-backend/mcp-server/notifications/billing/crdt/form-builder/secrets/scheduler/audit-log/agent-skills/llm-observability/code-review/terminal/database-tooling/pdf/screenshot/developer-tools topics, plus /repos, /releases, /contributors, /issues lookups on ~15 shortlisted candidates. No rate pressure (8850/hr limit, ~70 calls used)."
     },
     "hn.algolia.com": {
       "last_ok": "2026-12-29",
       "note": "Show HN last-6-days query returned low-engagement results (1-8 points), nothing surpassing GitHub-search finds this run."
     },
     "pypi.org": {
-      "last_ok": "2026-12-24",
-      "note": "Confirmed benethos-mailbox-service and related packages live."
+      "last_ok": "2026-12-31",
+      "note": "Confirmed jobd@0.5.71 (MIT) directly."
     },
     "registry.npmjs.org": {
-      "last_ok": "2026-12-24",
-      "note": "Confirmed glide-mq 0.20.0 and @durable-workflow/sdk 0.6.2 directly."
+      "last_ok": "2026-12-31",
+      "note": "Confirmed @tisankan/slop-check@1.11.0, better-auth-panel@0.6.1, @openprim/auth@0.8.2 directly."
     },
     "postgresql.org": {
       "last_ok": "2026-09-06",
@@ -5645,12 +5654,6 @@
     }
   },
   "previous_recommendations": [
-    "Bullpane (madmorett/bullpane) \u2014 2026-10-29, USE NOW, 6.5",
-    "Enroute (enroute-sh/enroute) \u2014 2026-10-29, STUDY, 6.2",
-    "Antfly (antflydb/antfly) \u2014 2026-10-31, PROTOTYPE, 8.3",
-    "mcp-memory-service (doobidoo/mcp-memory-service) \u2014 2026-10-31, USE NOW, 8.0",
-    "PII-Shield (pii-shield/pii-shield) \u2014 2026-10-31, PROTOTYPE, 7.0",
-    "PurRDF (Blackcat-Informatics/purrdf) \u2014 2026-10-31, STUDY, 6.8",
     "Hardcount, formerly Velox (gethardcount/hardcount) \u2014 2026-11-01, PROTOTYPE, 8.3 (meaningful update)",
     "Keygate (tabloy/keygate) \u2014 2026-11-01, PROTOTYPE, 8.1 (meaningful update)",
     "HonorBox (Honorboxx/honorbox) \u2014 2026-11-01, PROTOTYPE, 7.8",
@@ -5844,8 +5847,14 @@
     "9RouterX",
     "React UI/UX Tool",
     "AIDrive",
-    "Botmop"
+    "Botmop",
+    "buggregator/server (USE NOW, 8.3)",
+    "Tranthanh98/better-auth-dashboard (PROTOTYPE, 7.8)",
+    "openprim/openprim (PROTOTYPE, 7.9)",
+    "dmaiken/konifer (PROTOTYPE, 7.6)",
+    "evomedia-net/evo.platform (STUDY, 7.1)",
+    "tisankanj/slop-check (USE NOW, 7.7)"
   ],
-  "notes": "2026-12-29 run: slot 7 (experimental projects and hidden gems). 5 new discoveries: Tern (native Rust neoterminal with persistent cross-device sessions, from the already-catalogued oh-my-pi author, PROTOTYPE 8.3), 9RouterX (single-binary MIT LLM gateway with failover + token-saving for coding-agent clients, PROTOTYPE 8.1), React UI/UX Tool (local-first React visual editor + invoice/report designer, PROTOTYPE 7.6), AIDrive (versioned cross-assistant handoff workspace, experimental/open-core, WATCH 7.3), and Botmop (deterministic Claude Code/Codex worktree disk-cleanup CLI, PROTOTYPE 7.7, today's Small but High-Leverage Utility pick). Rejected: every-app/openhawk (single-commit/single-contributor inflated-engagement signature), Garyu-tt/noosphere-lite-mcp (self-filed issues, classic solo-AI-dev signature), a recurring self-hosted-AI-teammate-chat wave, two suspiciously fast-growing but off-axis repos (freefall, sculta), an Alkhasyyatulloh templated-skill-factory cluster, and a saturated terminal-coding-agent wave (touchdown/sprcode/codape). Held caelara-labs/skills (0-star, created same day, package/MCP-server install-time auditor) and kpavlov/spec17 (NOASSERTION license) to Worth Watching. Still Worth Trying rotated to Issuerd/Bernstein/SkillSpector.",
+  "notes": "2026-12-31 run: slot 2 (product infrastructure, APIs, backend components). 5 new discoveries published (buggregator/server USE NOW 8.3, openprim PROTOTYPE 7.9, Tranthanh98/better-auth-dashboard PROTOTYPE 7.8, dmaiken/konifer PROTOTYPE 7.6 - AGPL flagged loudly, evomedia-net/evo.platform STUDY 7.1) plus tisankanj/slop-check (USE NOW 7.7) as the Small but High-Leverage Utility pick. Meaningful update: AntelopeJS/dms v0.21.3->v0.34.0, new MCP figures/charts read capability, score 7.9->8.1. Rejected dexadata/dexaflow (solo-AI-dev signature). Held GravLabs/cred-prox and CVamsi27/hookledger (both too new) to Worth Watching. Still Worth Trying rotated to herdr/Agent Toolkit for AWS/Xberg (away from last run's Issuerd/Bernstein/SkillSpector). Wrote monthly/2026-12.md (last day of December).",
   "updated": "2026-12-23"
 }
