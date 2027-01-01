@@ -107,3 +107,10 @@ scenario this tool exists to protect. Also added prompt-level blocking of regist
 secret values even when the value has no recognizable key shape (e.g. a plain database
 password), replaced with a placeholder before the prompt is saved. Mostly CLI/UX bug
 fixes otherwise. Score 8.3->8.4. Does not change the PROTOTYPE recommendation.
+
+### 2027-01-01
+Meaningful update: v1.84.0->v1.97.1 (13 releases over ~3.5 weeks). Added rolling hourly
+spend limits (budgets), supply-chain manifest/lockfile malware checks on plain installs,
+and structured Antigravity session-transcript traces — real new coverage, not just bug
+fixes. 1239 stars, 146 forks, 6 subscribers at review time. Score 8.4->8.5.
+Recommendation unchanged (PROTOTYPE).

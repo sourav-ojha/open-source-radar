@@ -55,3 +55,14 @@ First catalogued. Discovered via GitHub search while reviewing slot 2 (product i
 
 ### 2026-11-23
 Meaningful update: v3.11.0 -> v3.12.0. Added hosted web search, page reading, and find-in-page tools for selected API keys (with domain allow-lists and a test/diagnostics flow), plus a Codex connection guide with native model-catalog discovery. A real new capability — lets a governed agent browse the web through the same audited gateway instead of a separate, ungoverned browsing tool. Recommendation unchanged (PROTOTYPE).
+
+### 2027-01-01
+Meaningful update: v3.12.0 -> v4.14.0. The v4.0.0 major-version bump (same day as the
+last review, so not caught until now) was a breaking admin-API change: `GET
+/api/admin/security` now returns English rule metadata looked up by ID/slug instead of
+the `name_zh`/`why_zh`/`about_zh` fields it used to return directly — API consumers need
+to migrate. 14 further patch/minor releases followed through 2027-01-01; no other
+specific new capability was independently confirmed this run beyond that API contract
+change. Recommendation unchanged (PROTOTYPE) — re-verify the feature set more thoroughly
+next time this resurfaces, since a ~2-month gap with only a breaking-change note is a
+thin basis for confidence in what else moved.

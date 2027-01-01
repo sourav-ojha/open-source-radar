@@ -38,7 +38,12 @@ AGPL-3.0. For personal/internal use this is unrestricted; embedding keypaste's c
 sallyport, OpenKeylet, vahta, jitpass (same-week wave of "secrets for AI agents" tools, all thinner on documentation and far smaller); 1Password/Bitwarden CLI integrations (no agent-approval workflow); a hand-rolled `.env` + manual review process (what this replaces).
 
 ## Risks / Limitations
-Star/fork/issue ratio (598 / 8 / 0) is an anomaly this review cannot fully explain and should be rechecked in a future run before leaning on it more heavily. Pre-1.0, young, AGPL. The desktop app and share-link CLI command are not yet publicly released, so the full feature set described in the README is partly aspirational as of this review.
+Star count accelerated from 598 (2026-12-07 minus one month) to 1,605 (2026-12-07) to
+3,217 (2027-01-01) while subscribers stayed flat at 3 the whole time — the anomaly flagged
+at the first two reviews has gotten more extreme, not less, and still has no explanation.
+AGPL-3.0. Now past 1.0 with signed/notarized desktop binaries and a browser extension
+shipped, so the "partly aspirational README" caveat from earlier reviews no longer
+applies.
 
 ## Recommendation
 USE NOW as of 2026-12-07 (see Change History) — the 1.0.0 release resolves the two biggest caveats from the initial review: the desktop app and share-link feature are now actually shipped rather than aspirational, and the release is code-signed/notarized. Still worth normal due diligence before storing anything irreplaceable in it, but no longer blocked on "wait and see."
@@ -59,3 +64,18 @@ like any ordinary custom field; they're now refused outright, same as TOTP seeds
 were. Star count also grew substantially (598 at last review -> 1,605), though per section 10
 that alone isn't treated as meaningful. Status upgraded PROTOTYPE -> USE NOW; score
 6.9->7.3.
+
+### 2027-01-01
+Meaningful update: v1.0.0->v1.1.2. Locking now also covers in-flight/pending values (a
+value mid-transfer, a command not yet cleared to start, or a browser login/code in
+progress); `get`, `show --reveal`, and `project export` are now logged before revealing a
+value and log nothing if the reveal fails; a project's one-time-code view no longer shows
+or copies a private key or passkey; `DATABASE_URL` field-building now handles passwords
+containing `/` or `@`, IPv6, and Redis TLS correctly. Real audit/security hardening.
+Separately, the star-count anomaly flagged at the last two reviews has escalated sharply:
+598 (2026-12-07 minus one month) -> 1,605 (2026-12-07) -> 3,217 (2027-01-01) while
+subscribers stayed flat at 3 throughout — a near-5.4x jump in 25 days with zero change in
+the one metric (subscribers/watchers) that's harder to inflate. No explanation for the
+growth was found this run. Score lowered 7.3->7.0 to reflect that unresolved risk; status
+held at USE NOW given the genuine feature/security progress, but treat the popularity
+signal as noise, not validation.
